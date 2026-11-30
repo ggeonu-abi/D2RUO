@@ -34,7 +34,7 @@ A **multi-purpose utility overlay (DUO)** designed to comprehensively enhance yo
 * [✨ Key Features](#features-en)
   * [1. Real-time TZ & DClone Tracker](#feature-tz-en)
   * [2. In-game Item Search Dictionary (OCR, Traderie, Drops & Best Areas, Gamble & Chronicle)](#feature-item-en)
-  * [3. Powerful Buff Overlay (Class Skill Presets, Multi-Client & Exclusive Groups)](#feature-buff-en)
+  * [3. Powerful Buff Overlay (Class Skill Presets, Dual/Wheel/Gamepad Hotkeys, Multi-Client & Groups)](#feature-buff-en)
   * [4. Region & Monster Tracking (Stay-Time TTS, Herald & Worldstone HUD)](#feature-tracker-en)
   * [5. Speedrun Timer](#feature-timer-en)
   * [6. Gear & Skill Build Snapshot Manager](#feature-snapshot-en)
@@ -43,6 +43,7 @@ A **multi-purpose utility overlay (DUO)** designed to comprehensively enhance yo
   * [9. Run Planner & In-Game Progress HUD (Area & Act Targets, Real-time Gauge)](#feature-planner-en)
   * [10. OBS Studio Streaming Support & UI Convenience](#feature-obs-en)
   * [11. Settings Sharing, Backup & Reset (WeakAuras-Style Code Sharing)](#feature-share-en)
+  * [12. Low Ammo / Arrow Alert (Skill Icon Matching, Custom Threshold & 3 Alert Modes)](#feature-ammo-en)
 * [💡 Custom Tips](#custom-tips-en)
 * [📂 File & Folder Descriptions](#files-en)
 * [💻 Tested Environment & Troubleshooting / FAQ](#environment-en)
@@ -121,7 +122,7 @@ A **multi-purpose utility overlay (DUO)** designed to comprehensively enhance yo
 1. Run **Diablo 2: Resurrected**. (Fullscreen Mode recommended).
 2. Run the **D2R Utility Overlay** shortcut created on your Desktop or Start Menu. *(Run as administrator if your D2R client is also running as admin).*
 3. Press **`Ctrl` + `Shift` + `S`** or right-click the system tray icon to open the **`⚙️ Settings`** window.
-4. Paste your **API Key (Token)** into the settings and customize layouts, fonts, and overlay positions.
+4. Paste your **API Key (Token)** into the settings and customize layouts, fonts, and overlay positions. *(Inputs are validated in real time for whitespace, invalid characters, and maximum length to prevent misconfiguration.)*
 
 ---
 
@@ -132,16 +133,17 @@ DUO is built and optimized for **Windows 11 (64-bit)**. On-screen text recogniti
 | Feature | Windows 11 (22H2+ Recommended) | Windows 10 | Notes |
 | :--- | :---: | :---: | :--- |
 | **Terror Zone & DClone Tracker** | ✅ Supported | ✅ Supported | Live API data feed |
-| **Custom Buff Timer** | ✅ Supported | ✅ Supported | Multi-client target / Mutual exclusion |
+| **Custom Buff Timer** | ✅ Supported | ✅ Supported | Dual hotkeys (Wheel/Gamepad) / Multi-client / Mutual exclusion |
 | **Speedrun Timer** | ✅ Supported | ✅ Supported | Game enter/exit auto-sync |
 | **Item Dictionary (Text Search)** | ✅ Supported | ✅ Supported | Unique/Runeword/Alias database search |
 | **Auto Item Tooltip / Drag OCR** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine |
 | **Relay Game Name OCR (`Shift`+`C`)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine |
 | **Monster Attribute & Herald Counter** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine |
+| **Low Ammo / Arrow Alert (OCR)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine & D2R Show Ammo option |
 | **Gear & Build Snapshot Manager** | ✅ Supported | ✅ Supported | Slot capture & image compositing (OCR search Win11 only) |
 | **OBS Studio Dedicated Stream Canvas** | ✅ Supported | ✅ Supported | Window Capture supported (Win10 Compat Mode recommended on Win10) |
 
-> **💡 Note for Windows 10 Users:** Terror Zone and DClone overlays, Buff Timers, Speedrun Timer, and manual Item Search function normally on Windows 10. However, **Windows 11 is required** for automatic on-screen OCR features (Item OCR, Game Name Capture, and Herald Counter).
+> **💡 Note for Windows 10 Users:** Terror Zone and DClone overlays, Buff Timers, Speedrun Timer, and manual Item Search function normally on Windows 10. On Windows 10, **`Capture Entire Screen` is applied by default** (switchable in Settings) alongside hook-free mouse monitoring to prevent mouse/input lag. However, **Windows 11 is required** for automatic on-screen OCR features (Item OCR, Game Name Capture, and Herald Counter).
 
 ---
 
@@ -155,7 +157,7 @@ DUO is built and optimized for **Windows 11 (64-bit)**. On-screen text recogniti
 > * **`Shift` + `C`** : **Auto-capture Relay Game Name** and copy to clipboard
 > * **`Ctrl` + `B`** : Open / Close **Gear & Skill Build Snapshot Manager**
 
-Convenient hotkeys for controlling overlays and features. (Item OCR hotkeys can be changed at the bottom-right of the Item Search window; Buff hotkeys in skill settings)
+Convenient hotkeys for controlling overlays and features. (Item OCR hotkeys can be changed at the bottom-right of the Item Search window; Buff hotkeys in skill settings with support for keyboard, mouse buttons/wheel, and gamepad incl. `LT` combos.)
 
 | Category | Hotkey | Function |
 | :--- | :---: | :--- |
@@ -172,7 +174,7 @@ Convenient hotkeys for controlling overlays and features. (Item OCR hotkeys can 
 | **Run Planner & Progress HUD** | User Defined Keys | 🏃 Open Run Planner Settings Dialog / 📋 Toggle Progress HUD Full List View |
 | **QoL Features** | `Shift` + `C` | Auto-capture relay game name & copy to clipboard |
 | **Buff Overlay** | `PageUp` / `PageDown` | Switch Buff Profiles |
-| | User Defined Keys | Trigger Specific Buff Timer |
+| | User Defined Keys *(Primary / Secondary)* | Trigger Specific Buff Timer *(Keyboard, Mouse Buttons/Wheel Up·Down, Gamepad & `LT` Combos)* |
 | **Speedrun Timer** | `Home` | Start / Pause Timer |
 | | `End` | Record Complete (Save Lap Time) |
 | | `Shift` + `Del` | Reset All Records & Stats |
@@ -250,6 +252,10 @@ Convenient hotkeys for controlling overlays and features. (Item OCR hotkeys can 
   * **`⭐ Recommended` Presets & Common Buffs:** Choosing a class automatically selects its core recommended buffs along with universal buffs (**`[CTA] Battle Command`**, **`[CTA] Battle Orders`**, and **`[Common] Enchant`**). Permanent summons and single-cast direct attacks are excluded so only duration-tracked skills appear in the list.
   * **Inline Hotkey, Duration & Exclusive Group Setup with Duplicate Prevention:** Assign hotkeys, durations (sec), and mutual exclusion groups (`G1`–`G3` pre-assigned for Sorceress armors, Warlock masteries, Burst/Fade, etc.) right inside the preset dialog before batch-adding. Skills already present in the current profile are marked with an **`[Added]`** badge and unchecked automatically to prevent duplicate entries.
 * 📑 **Multi-Profile Management:** Create unlimited profiles for different characters or builds and switch between them on the fly in-game using `PageUp` / `PageDown`.
+* ⌨️ **Dual Hotkeys (Primary/Secondary) & Mouse Wheel / Gamepad Support:**
+  * **Primary & Secondary Hotkeys (Up to 2 per Skill):** Assign both primary and secondary hotkeys to a single buff skill (e.g., keyboard + gamepad), displayed in a clean 2-line hierarchy on the overlay icon and synced in WeakAuras-style share codes (`!DUO:1:...`).
+  * **Mouse Buttons & Wheel Up/Down Hotkeys:** Supports right-click, middle-click, side buttons (`X1`/`X2`), and **`Wheel Up` / `Wheel Down`** (including `Ctrl`/`Shift`/`Alt` modifier combos). Uses non-blocking Win32 Raw Input / `GetAsyncKeyState` instead of low-level mouse hooks (`WH_MOUSE_LL`), eliminating cursor stutter and input lag on Windows 10 and high-polling gaming mice.
+  * **Native Gamepad / Controller Support (Incl. `LT` Combos):** Uses built-in Windows XInput and DirectInput/WinMM APIs without external mappers (such as JoyToKey) to bind Xbox/PlayStation buttons (`A/B/X/Y`, `LB/RB/LT/RT`, `L3/R3`, `D-Pad`, `Start/Back`) and D2R skill bar shift combos (`LT + Button`, etc.). Background polling threads are not started unless mouse, wheel, or gamepad hotkeys are registered.
 * 🎯 **Multi-Client Specific D2R Window Target:**
   * When running 2+ Diablo II: Resurrected clients simultaneously via multi-loader (e.g., Main Character + Shout Barbarian / Enchant Sorceress), you can assign a **[Target Window]** for each buff skill in the skill settings dialog.
   * **All Diablo Windows (Default):** The hotkey activates the timer regardless of which D2R window is active.
@@ -275,10 +281,10 @@ Convenient hotkeys for controlling overlays and features. (Item OCR hotkeys can 
   * **Smart Detection & Intuitive Calibration:** Includes descriptive tooltips, recently active client tagging (`⭐ (Recently Active)`), a refresh (`🔄`) button, offline setting preservation (`[Offline]`), and automatically aligns mouse-drag calibration and coordinate preview with the selected target window.
 * 🗣️ **Previous Area Stay Time Voice Alert (TTS):** When moving between areas, DUO announces your previous area's stay time via natural TTS audio (e.g., "The Chaos Sanctuary 2 minutes 35 seconds") alongside the visual popup. Keep your eyes focused on gameplay while hearing your run times in real time. (Toggle and adjust volume in Settings -> Area Settings).
 * 🧭 **Mini Guide Map:** For areas with fixed exit generation rules, a mini-map pointing to the exit direction appears in the bottom right corner (Toggleable and display time configurable).
-* 👁️ **Monster Attribute Alert (Warlock specific / Win 11 OCR):** When hunting for specific attributes (e.g., for Bind Demon), DUO scans monster attributes on screen in real time and triggers visual popups and sound cues. (Operates using the Windows 11 Snipping Tool OCR engine, identical to Auto Item Recognition.)
+* 👁️ **Monster Attribute Alert (All Classes / Win 11 OCR):** Whether hunting for Warlock's Bind Demon attributes or checking dangerous auras, immunities, and modifiers on any class, DUO scans monster attributes on screen in real time and triggers visual popups and sound cues whenever conditions configured in Settings -> **[👾 Monster OCR]** match. (Operates across **all character class profiles** without restriction, using the Windows 11 Snipping Tool OCR engine identical to Auto Item Recognition.)
 * 👑 **Terror Zone Herald Spawn Alert & Counter (All Classes):**
   * **Real-time Automatic Herald Detection:** Automatically detects Stages 1 to 5 Heralds (Fright, Dread, Fear, Horror, Terror) in real-time when hovering over monsters in Terror Zones, displaying an unobtrusive 1-line banner (e.g. `[Herald Stage 5] (Total 5 | Stg5 2)`) with a chime. (Multi-language support)
-  * **Available for All Character Classes:** Unlike Warlock-only attribute alerts, Herald spawn alerts operate **seamlessly across all character class profiles** without restrictions.
+  * **All-Class Support & Terror Zone Optimization:** Just like monster attribute alerts, Herald spawn alerts operate **seamlessly across all character class profiles**. When the attribute list is left empty with only Herald alerts enabled, non-Terror Zone areas automatically skip high-frequency monster OCR polling to save CPU resources.
   * **Smart Duplicate Prevention:** Prevents repeated chimes or duplicate counts during extended combat, kiting, or re-targeting the same herald.
   * **Session Cumulative Statistics & Room Auto-Sync:** Automatically resets room states on game enter/exit, and tracks total herald encounters and Stage 5 spawns across your session. Settings -> **[👾 Monster OCR]** tab provides dedicated toggle controls, display options, and a manual reset (`↺`) button.
 * 💎 **Worldstone Terror Zone Tracking & Mini HUD:**
@@ -410,6 +416,23 @@ Share your custom overlay layouts and buff profiles effortlessly on Discord, for
   * **Selective Category Reset:** Revert specific sections (e.g., hotkeys, buff display styles) back to factory defaults without affecting the rest of your preferences.
   * **Full Factory Reset:** Cleanly restore the entire overlay to its fresh install state while preserving your personal API token and item history.
 
+### <a id="feature-ammo-en"></a>12. 🏹 Low Ammo / Arrow Alert
+Alerts you visually and audibly during bow/crossbow gameplay whenever your remaining arrows or bolts fall below your configured threshold.
+* ⚙️ **Prerequisite & Location:**
+  * Requires the D2R in-game option **`[Gameplay > User Interface > Show Ammo on Skills]`** to be enabled.
+  * Can be toggled globally ON/OFF in DUO **Settings (`Ctrl + Shift + S`) ➔ Game Detection** tab (bottom-left).
+* 🎯 **Square Skill Icon Capture & Anti-False-Positive Matching (Red-Tint Invariant):**
+  * Capture your primary bow/crossbow skill icon inside a square box. Before reading numbers, DUO verifies **central artwork structural similarity** so weapon swaps or switching to another skill will never trigger false alerts.
+  * Similarity matching is invariant to D2R's red town tint on combat skills, and OCR targets only the **upper-left ammo counter** to ignore bottom skill damage overlays (e.g., `1109-4452`) and right-side hotkey labels.
+* 🔢 **Custom Threshold & Configurable Repeat Interval:**
+  * Customize your low-ammo threshold (default `100 or less`), detection interval (default `0.5s`), and repeat alert interval (default `10s`, or `0` for `Off (Once)`).
+  * Automatically clears active alerts once your ammo is restocked above the threshold.
+* 🔔 **3 Independently Toggleable Alert Modes:**
+  * **Popup Alert:** Blinking popup banner showing remaining ammo and threshold.
+  * **Center Screen Alert:** Non-activating, click-through warning card at the upper center of the game window showing your captured skill icon, remaining count, and pulsing red border.
+  * **Sound Alert:** Choose any `.mp3` / `.wav` file from `sounds/` with adjustable volume.
+* 🛠️ **Easy Calibration Tools:** Includes **`📷 Capture Skill Icon`**, **`👁️ Preview`**, **`🔍 Test`** (live similarity % and ammo count check), and **`↺ Reset`** buttons.
+
 
 
 ---
@@ -436,9 +459,10 @@ Structure inside your installation directory (`C:\Users\<YourUsername>\AppData\L
 | `area.json` | ⚠️ Essential TZ translation data (Do not delete). |
 | `d2r_overlay_config.json` | Auto-saved user preferences. |
 | `data/config_backups/` | Folder where auto/manual setting backup archives (`.zip`) are safely stored (up to 20 rotated backups). |
+| `data/ammo_skill_icon.png` | Captured primary skill icon template image used for Low Ammo / Arrow detection. |
 | `profiles/` | Folder containing your captured buff icons and `skills.json`. |
 | `builds/` | Folder containing gear/skill screenshots and build configuration data (`build_info.json`) per build. |
-| `sounds/` | Place your custom `.mp3` or `.wav` files here for buff alerts. |
+| `sounds/` | Place your custom `.mp3` or `.wav` files here for buff and low ammo alerts. |
 | `item/data/` | Database files used for the item search dictionary. |
 | `fonts/` | Default built-in fonts. You can add your own font files here. |
 | `models/` | Folder where OCR modules required for all recognition features (items, monster attributes, areas, etc.) are stored. |
@@ -488,7 +512,7 @@ As a potential workaround, try going to your **D2R In-game Settings -> Game Play
 ---
 
 ### <a id="ocr-trouble-en"></a>3. ✂️ OCR (Text Recognition: Items, Monster Attributes, etc.) Not Working (Snipping Tool Troubleshooting)
-All on-screen text recognition (OCR) features in DUO—including **Auto Item Recognition** (`Ctrl`+`R`, `Ctrl`+`T`), **Relay Game Name Capture** (`Shift`+`C`), **Monster Attribute Detection** (Warlock utility), **Area Entrance Detection**, and **Build Snapshot Gear OCR**—share and rely on the modern Windows 11 Snipping Tool OCR engine.
+All on-screen text recognition (OCR) features in DUO—including **Auto Item Recognition** (`Ctrl`+`R`, `Ctrl`+`T`), **Relay Game Name Capture** (`Shift`+`C`), **Monster Attribute Detection**, **Area Entrance Detection**, and **Build Snapshot Gear OCR**—share and rely on the modern Windows 11 Snipping Tool OCR engine.
 
 > 💡 **App Name Note:** Depending on your Microsoft Store region and system environment, this app may be named **'Snipping Tool'** or **'Snip & Sketch'** (Korean: 캡처 도구 / 캡처 및 스케치). Both refer to the exact same application, so keep this in mind when searching or uninstalling.
 
@@ -534,17 +558,17 @@ If the automatic monster attribute detection or popup/audio alert is not working
    * If necessary, click **`🎯 Select New Area with Mouse`** and drag across the top-center area of the screen where monster names and attributes appear to recalibrate coordinates.
 3. **Overlapping Text / Overlay Interference (Screen Capture Method):**
    * If other text or overlay UI elements (such as Terror Zone info banners) overlap within the capture box, OCR accuracy may degrade.
-   * 💡 **Recommended Tip:** Set the **`Screen Capture Method`** to **`Capture Diablo Window Only`** in Settings. This captures only the clean game client window without any interference from external overlay layers.
+   * 💡 **Recommended Tip:** Set the **`Screen Capture Method`** to **`Capture Diablo Window Only`** in Settings. This captures only the clean game client window without any interference from external overlay layers. *(Note: On Windows 10, **`Capture Entire Screen`** is applied by default to prevent mouse/input lag and can be changed in Settings if needed.)*
    * ⚠️ **Automatic Fallback Notice:** If window capture (WGC) fails due to system compatibility (OS version, graphics settings, etc.), DUO automatically falls back to **`Capture Entire Screen`** and notifies you via a toast alert. In that case, ensure overlays or popup windows do not overlap the recognition areas.
 4. **Required Attributes (`*`) & Min. Optional Attributes Setting:**
    * In the attribute list, any attribute prefixed with an asterisk (`*`) (e.g. `*Demon`, `*Cursed`) is a **strictly required condition** that must match completely.
    * If the **Min. Optional Attributes** count is set higher than what the monster actually has, the alert will not trigger. (Set it to `0` if you only want alerts triggered by required attributes).
-5. **Character Class in Active Buff Profile (Warlock Only):**
-   * Monster Attribute OCR is designed specifically for the Warlock class ('Bind Demon' skill utility). To eliminate unnecessary CPU overhead, **detection only runs when the currently active Buff Profile is configured as `Warlock` (악마술사)**.
-   * If a profile for another character class (e.g., Sorceress, Paladin) is active, monster detection automatically pauses. Please ensure your active buff profile's class is set to Warlock.
-   * 💡 **Note (Herald Alerts Work for All Classes):** Terror Zone Herald spawn alerts work universally across **all character classes** regardless of the active profile. If Herald alerts do not appear, please verify that the **[Terror Zone Herald Spawn Alert]** option is checked in Settings -> **[👾 Monster OCR]** tab.
+5. **All-Class Support & Attribute List / Interval Verification:**
+   * The previous Warlock-only buff profile restriction has been removed: Monster Attribute OCR and Herald alerts now operate across **all character class profiles** regardless of the active profile's class.
+   * If general monster attribute alerts are not triggering, verify that the **Attribute List** in Settings -> **[👾 Monster OCR]** is not empty and that the monster detection interval is not set to `0` (disabled).
+   * 💡 **Note (Herald Alerts & Terror Zone Condition):** Verify that the **[Terror Zone Herald Spawn Alert]** option is checked in Settings -> **[👾 Monster OCR]**. When the attribute list is empty and only Herald alerts are enabled, detection runs exclusively while inside an active Terror Zone.
 
-*(Easy Explanation: Make sure you are on Windows 11 with the capture region set to your screen, and try switching the capture method to 'Capture Diablo Window Only' to avoid overlay interference. Also check your required attributes (*), optional count, and make sure your active buff profile belongs to a Warlock! Note that Terror Zone Herald alerts work for all classes at all times, so you only need to ensure the Herald alert option is enabled.)*
+*(Easy Explanation: Make sure you are on Windows 11 with the capture region set to your screen, and try switching the capture method to 'Capture Diablo Window Only' to avoid overlay interference. Also check your required attributes (*), optional count, and ensure your attribute list or Herald alert option is enabled—it now works across all character classes!)*
 
 ---
 
