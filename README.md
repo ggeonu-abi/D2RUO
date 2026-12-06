@@ -39,7 +39,7 @@
   * [10. 방송 송출(OBS Studio) 지원 및 UI 편의성](#feature-obs-kr)
   * [11. 환경설정 공유 및 백업 / 복원 (WeakAuras 스타일 코드 공유)](#feature-share-kr)
   * [12. 화살/탄약 부족 알림 (스킬 아이콘 인식 · 맞춤 기준 수량 · 3종 알림)](#feature-ammo-kr)
-  * [13. 아이템 Shift 비교 요약 오버레이 (실시간 옵션 증감 · 4원소 저항 합산 · 3창 비교)](#feature-compare-kr)
+  * [13. 아이템 Shift 비교 요약 오버레이 (실시간 옵션 증감 · 저항/명중률 합산 · 3창 비교)](#feature-compare-kr)
 * [💡 커스텀 꿀팁 (Custom Tips)](#custom-tips-kr)
 * [📂 파일 및 폴더 설명](#files-kr)
 * [💻 테스트 환경 및 문제 해결 / FAQ (Troubleshooting)](#environment-kr)
@@ -445,6 +445,10 @@ WeakAuras 스타일의 압축 텍스트 코드(`!DUO:1:...`)를 통해 자신의
 * 🔥 **4원소 저항 합산 비교 (`저항 합산` 요약 줄):**
   * 이득/손해 열 아래 별도 요약 줄로 **4원소(화염·냉기·번개·독, `모든 저항 × 4`) 합산 차이**를 계산해 표시합니다. *(예: `▲ 저항 합산: +5% (+55% → +60%)`, 음수 저항 반영 포함)*
   * 원소 구성은 다르지만 합산 총량이 동일한 경우(`= 저항 합산: 0%`)도 직관적으로 확인 가능하며, **`모든 저항 vs 모든 저항`**, **단일 동일 원소끼리의 비교**(예: `화염 vs 화염`), 4원소 구성·수치가 완전히 동일한 경우에는 불필요한 중복을 피하기 위해 자동으로 표시를 생략합니다. *(성기사 저항 오라 스킬, 최대 저항, 적 저항 감소, 마법 저항은 집계에서 제외)*
+* 🎯 **명중률 환산 비교 (`명중률 환산` 요약 줄):**
+  * 고정 명중률(`명중률 + (민첩 + 모든 능력치) × 5`, 전 직업 동일·레벨 비례 수치 자동 반영)과 `명중률 보너스 +%`, `대상의 방어력 -%`, `대상의 방어력 무시(잡몹)` 4개 축을 종합 비교합니다.
+  * 모든 변화 축이 한쪽 우세면 **`▲`** / **`▼`**, 환산치가 같으면 **`=`**, 축이 서로 엇갈리면 추정 오차 없이 **`⇄`** 기호와 함께 항목별 증감 색상으로 병기합니다. *(예: `▲ 명중률 환산: +25 (+75 → +100)`, `⇄ 명중률 환산: -50 (+100 → +50) · 보너스 +20% · +방어력 무시(잡몹)`)*
+  * 직접 명중률 옵션 없이 `민첩`·`모든 능력치`만 비교되는 경우(캐스터 장비 등), 단일 동일 옵션 비교(`명중률 vs 명중률`), 구성·수치가 완전히 동일한 경우에는 자동으로 표시를 생략합니다. *(필요 민첩, 악마·언데드 한정 명중률은 집계에서 제외)*
 * 🔁 **스마트 3창 슬롯 판별 & 실시간 `Ctrl` / `Alt` 전환:**
   * 양손/한손 무기·보조장비·반지 1/2처럼 **비교 툴팁이 3개 인식되는 경우** 슬롯 규칙에 맞춰 최적 대상을 우선 비교하며, 오버레이가 표시된 상태에서 **`Ctrl`** 을 누르면 비교 대상(예: 반지 1 ↔ 반지 2, 개별 ↔ 합산)을 즉시 전환할 수 있습니다. *(갑옷·목걸이 등 단일 장착 슬롯은 1:1 비교 고정)*
   * **`Alt`** 를 누르면 핵심 옵션 위주의 **`간단`** 모드와 요구치(힘/민첩/레벨)·로컬 방어/피해%·소켓·내구도까지 모두 표시하는 **`상세`** 모드를 즉시 오갈 수 있습니다.
@@ -726,7 +730,7 @@ A **multi-purpose utility overlay (DUO)** designed to comprehensively enhance yo
   * [10. OBS Studio Streaming Support & UI Convenience](#feature-obs-en)
   * [11. Settings Sharing, Backup & Reset (WeakAuras-Style Code Sharing)](#feature-share-en)
   * [12. Low Ammo / Arrow Alert (Skill Icon Matching, Custom Threshold & 3 Alert Modes)](#feature-ammo-en)
-  * [13. Item Shift Compare Overlay (Live Stat Diffs, 4-Element Total Resist & 3-Pane Switching)](#feature-compare-en)
+  * [13. Item Shift Compare Overlay (Live Stat Diffs, Total Resist / Effective AR & 3-Pane Switching)](#feature-compare-en)
 * [💡 Custom Tips](#custom-tips-en)
 * [📂 File & Folder Descriptions](#files-en)
 * [💻 Tested Environment & Troubleshooting / FAQ](#environment-en)
@@ -1131,6 +1135,10 @@ Holding **`Shift`** over an item in-game triggers Diablo II: Resurrected's side-
 * 🔥 **4-Element Total Resistance Comparison (`Total Resist` Row):**
   * Displays a dedicated summary bar below the gain/loss columns comparing the **4-element resistance total** (Fire + Cold + Lightning + Poison, with `All Resistances × 4`, including negative resist penalties—e.g. `▲ Total Resist: +5% (+55% → +60%)`).
   * Also shows equal-sum cross-element swaps (`= Total Resist: 0%`), while automatically hiding redundant cases such as `All Resist vs All Resist`, single same-element comparisons (`Fire vs Fire`), or identical resistance profiles. *(Excludes Paladin resist skills, Maximum Resist, Enemy Resist reduction, and Magic Resist.)*
+* 🎯 **Effective Attack Rating Comparison (`Effective AR` Row):**
+  * Evaluates 4 accuracy axes together—**Flat AR equivalent** (`Attack Rating + (Dexterity + All Attributes) × 5`, class-independent delta with level-scaled values included automatically), **`+% Bonus to Attack Rating`**, **`-% Target Defense`**, and **`Ignore Target's Defense (Non-Boss)`**.
+  * Shows **`▲`** / **`▼`** when one item strictly dominates across all changed axes, **`=`** on equal totals with different stat compositions, and **`⇄`** with per-axis gain/loss coloring when axes trade off (zero guesswork—e.g. `▲ Effective AR: +25 (+75 → +100)`, `⇄ Effective AR: -50 (+100 → +50) · Bonus +20% · +ITD (Non-Boss)`).
+  * Automatically stays hidden when neither item has a direct AR stat (preventing noise on caster gear with only Dex/All Attributes), for single same-stat comparisons (`AR vs AR`), or when profiles are identical. *(Excludes Required Dexterity and Demon/Undead-only AR.)*
 * 🔁 **Smart 3-Pane Slot Rules & Live `Ctrl` / `Alt` Switching:**
   * When **3 tooltips** are detected (2-handed weapons, 1H + off-hand, or Rings 1 & 2), DUO applies slot-aware defaults and lets you press **`Ctrl`** while the card is visible to cycle targets (Ring 1 ↔ Ring 2, individual ↔ combined). *(Single-equip slots such as Armor and Amulet stay in direct 1:1 comparison.)*
   * Press **`Alt`** anytime while the overlay is open to toggle between **`Compact`** (key combat stats) and **`Detailed`** (including requirements, local enhanced defense/damage %, sockets, and durability).

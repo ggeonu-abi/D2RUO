@@ -44,7 +44,7 @@ A **multi-purpose utility overlay (DUO)** designed to comprehensively enhance yo
   * [10. OBS Studio Streaming Support & UI Convenience](#feature-obs-en)
   * [11. Settings Sharing, Backup & Reset (WeakAuras-Style Code Sharing)](#feature-share-en)
   * [12. Low Ammo / Arrow Alert (Skill Icon Matching, Custom Threshold & 3 Alert Modes)](#feature-ammo-en)
-  * [13. Item Shift Compare Overlay (Live Stat Diffs, 4-Element Total Resist & 3-Pane Switching)](#feature-compare-en)
+  * [13. Item Shift Compare Overlay (Live Stat Diffs, Total Resist / Effective AR & 3-Pane Switching)](#feature-compare-en)
 * [💡 Custom Tips](#custom-tips-en)
 * [📂 File & Folder Descriptions](#files-en)
 * [💻 Tested Environment & Troubleshooting / FAQ](#environment-en)
@@ -449,6 +449,10 @@ Holding **`Shift`** over an item in-game triggers Diablo II: Resurrected's side-
 * 🔥 **4-Element Total Resistance Comparison (`Total Resist` Row):**
   * Displays a dedicated summary bar below the gain/loss columns comparing the **4-element resistance total** (Fire + Cold + Lightning + Poison, with `All Resistances × 4`, including negative resist penalties—e.g. `▲ Total Resist: +5% (+55% → +60%)`).
   * Also shows equal-sum cross-element swaps (`= Total Resist: 0%`), while automatically hiding redundant cases such as `All Resist vs All Resist`, single same-element comparisons (`Fire vs Fire`), or identical resistance profiles. *(Excludes Paladin resist skills, Maximum Resist, Enemy Resist reduction, and Magic Resist.)*
+* 🎯 **Effective Attack Rating Comparison (`Effective AR` Row):**
+  * Evaluates 4 accuracy axes together—**Flat AR equivalent** (`Attack Rating + (Dexterity + All Attributes) × 5`, class-independent delta with level-scaled values included automatically), **`+% Bonus to Attack Rating`**, **`-% Target Defense`**, and **`Ignore Target's Defense (Non-Boss)`**.
+  * Shows **`▲`** / **`▼`** when one item strictly dominates across all changed axes, **`=`** on equal totals with different stat compositions, and **`⇄`** with per-axis gain/loss coloring when axes trade off (zero guesswork—e.g. `▲ Effective AR: +25 (+75 → +100)`, `⇄ Effective AR: -50 (+100 → +50) · Bonus +20% · +ITD (Non-Boss)`).
+  * Automatically stays hidden when neither item has a direct AR stat (preventing noise on caster gear with only Dex/All Attributes), for single same-stat comparisons (`AR vs AR`), or when profiles are identical. *(Excludes Required Dexterity and Demon/Undead-only AR.)*
 * 🔁 **Smart 3-Pane Slot Rules & Live `Ctrl` / `Alt` Switching:**
   * When **3 tooltips** are detected (2-handed weapons, 1H + off-hand, or Rings 1 & 2), DUO applies slot-aware defaults and lets you press **`Ctrl`** while the card is visible to cycle targets (Ring 1 ↔ Ring 2, individual ↔ combined). *(Single-equip slots such as Armor and Amulet stay in direct 1:1 comparison.)*
   * Press **`Alt`** anytime while the overlay is open to toggle between **`Compact`** (key combat stats) and **`Detailed`** (including requirements, local enhanced defense/damage %, sockets, and durability).
