@@ -44,6 +44,7 @@ A **multi-purpose utility overlay (DUO)** designed to comprehensively enhance yo
   * [10. OBS Studio Streaming Support & UI Convenience](#feature-obs-en)
   * [11. Settings Sharing, Backup & Reset (WeakAuras-Style Code Sharing)](#feature-share-en)
   * [12. Low Ammo / Arrow Alert (Skill Icon Matching, Custom Threshold & 3 Alert Modes)](#feature-ammo-en)
+  * [13. Item Shift Compare Overlay (Live Stat Diffs, 4-Element Total Resist & 3-Pane Switching)](#feature-compare-en)
 * [💡 Custom Tips](#custom-tips-en)
 * [📂 File & Folder Descriptions](#files-en)
 * [💻 Tested Environment & Troubleshooting / FAQ](#environment-en)
@@ -140,6 +141,7 @@ DUO is built and optimized for **Windows 11 (64-bit)**. On-screen text recogniti
 | **Relay Game Name OCR (`Shift`+`C`)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine |
 | **Monster Attribute & Herald Counter** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine |
 | **Low Ammo / Arrow Alert (OCR)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine & D2R Show Ammo option |
+| **Item Shift Compare Overlay (OCR)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine |
 | **Gear & Build Snapshot Manager** | ✅ Supported | ✅ Supported | Slot capture & image compositing (OCR search Win11 only) |
 | **OBS Studio Dedicated Stream Canvas** | ✅ Supported | ✅ Supported | Window Capture supported (Win10 Compat Mode recommended on Win10) |
 
@@ -169,6 +171,9 @@ Convenient hotkeys for controlling overlays and features. (Item OCR hotkeys can 
 | | `ESC` | Close Search Window |
 | **Item Recognition** | `Ctrl` + `R` | Drag scan item area manually |
 | | `Ctrl` + `T` | ⚡ Auto-detect item tooltip box *(Note: Multi-loader title bar toggle conflict: see [FAQ #5](#multiloader-en))* |
+| **Item Shift Compare** | `Hold Shift` *(Default `1.0s`)* | Hold Shift over an item to show a live stat diff summary overlay against equipped gear |
+| | `Ctrl` *(While Shown)* | Cycle comparison target (Ring 1/2, Weapon/Off-hand individual or combined 3-pane compare) |
+| | `Alt` *(While Shown)* | Toggle between Compact and Detailed view (Reqs, Local %, Sockets) |
 | **Build Snapshot** | `Ctrl` + `B` | 📷 Open / Close Gear & Skill Build Snapshot Manager |
 | **Farming Report / Mini HUD** | User Defined Keys | 📊 Open Daily Farming Report / ⏱️ Toggle Live Farming Mini HUD |
 | **Run Planner & Progress HUD** | User Defined Keys | 🏃 Open Run Planner Settings Dialog / 📋 Toggle Progress HUD Full List View |
@@ -433,6 +438,24 @@ Alerts you visually and audibly during bow/crossbow gameplay whenever your remai
   * **Sound Alert:** Choose any `.mp3` / `.wav` file from `sounds/` with adjustable volume.
 * 🛠️ **Easy Calibration Tools:** Includes **`📷 Capture Skill Icon`**, **`👁️ Preview`**, **`🔍 Test`** (live similarity % and ammo count check), and **`↺ Reset`** buttons.
 
+### <a id="feature-compare-en"></a>13. ⚖️ Item Shift Compare Overlay
+Holding **`Shift`** over an item in-game triggers Diablo II: Resurrected's side-by-side comparison tooltips—DUO automatically scans those tooltips via Windows 11 OneOCR and renders an instant **Gain / Loss summary card** in open screen space.
+* ⏱️ **Activation & Settings (`⚙️ Settings ➔ Game Detection` Tab):**
+  * **Hold `Shift` over an item** for the configured delay (`0.4`–`3.0s`, default `1.0s`) to display the comparison overlay; releasing `Shift` or moving off the item hides it immediately.
+  * Configure **Enable/Disable**, **`Shift` Hold Time**, default **Detail Level** (**`Compact`** / **`Detailed`**), and **Font Size (`10`–`18px`)** under **`⚖️ Item Shift Compare Overlay`**.
+* 📊 **Two-Column Diff Summary in Exact In-Game Tooltip Order:**
+  * Splits differences into **`▲ Gain / Added`** (left) and **`▼ Loss / Removed`** (right) with delta/transition values (`▲ +10% (20% → 30%)`, `▼ -15`) and semantic colors by stat type (Resistances, FCR/IAS/FRW speeds, Life/Mana Leech, Skills, etc.).
+  * Options stay in the **exact top-to-bottom order shown on the actual item tooltips** for effortless side-by-side verification, and **all diff rows are shown without fixed row truncation** whenever screen height permits. *(Falls back to `... and N more stats` only on very small vertical resolutions to prevent clipping off-screen.)*
+* 🔥 **4-Element Total Resistance Comparison (`Total Resist` Row):**
+  * Displays a dedicated summary bar below the gain/loss columns comparing the **4-element resistance total** (Fire + Cold + Lightning + Poison, with `All Resistances × 4`, including negative resist penalties—e.g. `▲ Total Resist: +5% (+55% → +60%)`).
+  * Also shows equal-sum cross-element swaps (`= Total Resist: 0%`), while automatically hiding redundant cases such as `All Resist vs All Resist`, single same-element comparisons (`Fire vs Fire`), or identical resistance profiles. *(Excludes Paladin resist skills, Maximum Resist, Enemy Resist reduction, and Magic Resist.)*
+* 🔁 **Smart 3-Pane Slot Rules & Live `Ctrl` / `Alt` Switching:**
+  * When **3 tooltips** are detected (2-handed weapons, 1H + off-hand, or Rings 1 & 2), DUO applies slot-aware defaults and lets you press **`Ctrl`** while the card is visible to cycle targets (Ring 1 ↔ Ring 2, individual ↔ combined). *(Single-equip slots such as Armor and Amulet stay in direct 1:1 comparison.)*
+  * Press **`Alt`** anytime while the overlay is open to toggle between **`Compact`** (key combat stats) and **`Detailed`** (including requirements, local enhanced defense/damage %, sockets, and durability).
+* 🛡️ **Loot Filter & Skin Noise Filtering + Smart Open-Space Placement:**
+  * Uses the official D2R stat whitelist and UI/stash/skin badge filtering across **4 languages (`ko`, `en`, `zh-tw`, `zh-cn`)** so custom loot filters or skin headers don't pollute diff results.
+  * Automatically positions the non-activating, click-through card in open screen space (**above → right → below → left**) avoiding tooltips and your cursor, with full **OBS Studio Stream Overlay** support.
+
 
 
 ---
@@ -512,7 +535,7 @@ As a potential workaround, try going to your **D2R In-game Settings -> Game Play
 ---
 
 ### <a id="ocr-trouble-en"></a>3. ✂️ OCR (Text Recognition: Items, Monster Attributes, etc.) Not Working (Snipping Tool Troubleshooting)
-All on-screen text recognition (OCR) features in DUO—including **Auto Item Recognition** (`Ctrl`+`R`, `Ctrl`+`T`), **Relay Game Name Capture** (`Shift`+`C`), **Monster Attribute Detection**, **Area Entrance Detection**, and **Build Snapshot Gear OCR**—share and rely on the modern Windows 11 Snipping Tool OCR engine.
+All on-screen text recognition (OCR) features in DUO—including **Auto Item Recognition** (`Ctrl`+`R`, `Ctrl`+`T`), **Item Shift Compare**, **Relay Game Name Capture** (`Shift`+`C`), **Monster Attribute Detection**, **Area Entrance Detection**, and **Build Snapshot Gear OCR**—share and rely on the modern Windows 11 Snipping Tool OCR engine.
 
 > 💡 **App Name Note:** Depending on your Microsoft Store region and system environment, this app may be named **'Snipping Tool'** or **'Snip & Sketch'** (Korean: 캡처 도구 / 캡처 및 스케치). Both refer to the exact same application, so keep this in mind when searching or uninstalling.
 
