@@ -45,6 +45,7 @@ A **multi-purpose utility overlay (DUO)** designed to comprehensively enhance yo
   * [11. Settings Sharing, Backup & Reset (WeakAuras-Style Code Sharing)](#feature-share-en)
   * [12. Low Ammo / Arrow Alert (Skill Icon Matching, Custom Threshold & 3 Alert Modes)](#feature-ammo-en)
   * [13. Item Shift Compare Overlay (Live Stat Diffs, Total Resist / Effective AR & 3-Pane Switching)](#feature-compare-en)
+  * [14. Live Farming Ranking & Community Web Dashboard (In-Game Marquee HUD, 7-Day/Season Area Meta)](#feature-ranking-en)
 * [💡 Custom Tips](#custom-tips-en)
 * [📂 File & Folder Descriptions](#files-en)
 * [💻 Tested Environment & Troubleshooting / FAQ](#environment-en)
@@ -144,6 +145,7 @@ DUO is built and optimized for **Windows 11 (64-bit)**. On-screen text recogniti
 | **Item Shift Compare Overlay (OCR)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine |
 | **Gear & Build Snapshot Manager** | ✅ Supported | ✅ Supported | Slot capture & image compositing (OCR search Win11 only) |
 | **OBS Studio Dedicated Stream Canvas** | ✅ Supported | ✅ Supported | Window Capture supported (Win10 Compat Mode recommended on Win10) |
+| **Live Farming Ranking & Web Dashboard** | ✅ **Full Support** | ⚠️ Partial Support | Runs, HUD & web viewing supported (Auto drop & Herald sync require Win11 OCR) |
 
 > **💡 Note for Windows 10 Users:** Terror Zone and DClone overlays, Buff Timers, Speedrun Timer, and manual Item Search function normally on Windows 10. On Windows 10, **`Capture Entire Screen` is applied by default** (switchable in Settings) alongside hook-free mouse monitoring to prevent mouse/input lag. However, **Windows 11 is required** for automatic on-screen OCR features (Item OCR, Game Name Capture, and Herald Counter).
 
@@ -460,6 +462,28 @@ Holding **`Shift`** over an item in-game triggers Diablo II: Resurrected's side-
   * Uses the official D2R stat whitelist and UI/stash/skin badge filtering across **4 languages (`ko`, `en`, `zh-tw`, `zh-cn`)** so custom loot filters or skin headers don't pollute diff results.
   * Automatically positions the non-activating, click-through card in open screen space (**above → right → below → left**) avoiding tooltips and your cursor, with full **OBS Studio Stream Overlay** support.
 
+### <a id="feature-ranking-en"></a>14. 🏆 Live Farming Ranking & Community Web Dashboard
+Anonymously aggregates your in-game farming activity (runs, pure hunt time, Heralds, and drops) so you can track live community standings and area metas right from an in-game mini HUD or the web dashboard.
+* 🔒 **Opt-In by Default (OFF) & Strict Anonymity (`⚙️ Settings ➔ General ➔ 🏆 Live Ranking Settings`):**
+  * **Disabled by default (Opt-in):** Nothing is uploaded until you explicitly enable participation and apply a nickname.
+  * Zero personal data, Battle.net accounts, or IPs are collected. A random local UUID (`%LocalAppData%\DUO\ranking_identity.json`) is HMAC-hashed server-side into an anonymous public ID (`pub_...`), and is strictly excluded from settings share codes and `.zip` backups.
+  * Includes real-time nickname validation (2–16 chars, blocking profanity, URLs, and reserved staff names), region selector (`Asia`/`Americas`/`Europe`), and **4-axis filtering (`DLC: RotW·LoD` × `Mode: SC·HC` × `Season: Ladder·Standard` × `Region: Global·Regional`)**.
+* 🖥️ **In-Game Live Ranking Mini HUD (`Show In-Game Live Ranking Mini HUD`):**
+  * **2-Row Independent Overlay:** Row 1 **`[ME]`** shows your live rank/percentile badge, dry streak, session runs/Heralds, and sync status (`⏳`/`✓`); Row 2 **`[LIVE]`** cycles server highlights every `4`–`15s` (24h runs/high runes/Heralds, 2h/24h hot area, fastest RotW Herald area, First Blood, Anti-Perfect, Dry King, and recent drops).
+  * **Fixed Width & Smooth Marquee Sliding:** Keeps a consistent horizontal width so changing ticker messages never wobble the overlay, smoothly scrolling longer lines instead of truncating information.
+  * Supports font size scaling (`11`–`24p`), configurable slide intervals, drag positioning, **OBS Studio Stream Overlay** capture, and reads cached snapshots with zero extra API calls.
+* 🌐 **Community Web Dashboard (`🌐 Web Rank` / 4 Sections · 4-Language UI):**
+  * **1) Today's Sanctuary Pulse ("Am I the only one dry?"):** 24h valid runs and pure hunt time, average high-drop pace (`1 every N runs`), High Rune counter (`Vex`–`Zod`), live recent drop feed (hover/tap for D2R-style stat tooltips rendered in pure CSS with zero Blizzard game assets), Season First Bloods, and Unclaimed Grails.
+  * **2) Farming Rankings (24h / Weekly 7d):** Farming Kings (runs & hunt time across RotW/LoD), Heralds per Hour (RotW), and top S+/S drops.
+  * **3) Area Meta & Efficiency Analytics (Weekly 7d / Season / Live):** Popular areas (run share %, avg clear time, week-over-week trends & Top-3 shifts), High Rune spots (`/h`), High Drop spots (`/h` & `/100 runs`), and Herald Efficiency spots (RotW: Heralds/h, avg spawn time, Stage 5 %).
+  * **4) Luck vs. Pain Rankings:** Fastest Jackpot (fewest runs before drop), Miracle Odds (`1:5,000+`), Dry Streak King (24h/7d longest dry runs), Anti-Perfect S-Tier Hall of Fame (Full OCR verified `≤10%` roll), and Ethereal S-Tier Tragedies.
+  * **`#me=pub_...` Highlight & Localization:** Click **`🔗 Copy My Link`** to copy a shareable URL highlighting your own row, switch between 4 UI languages (`ko`, `en`, `zh-tw`, `zh-cn`), and access language-matched official documentation and community links.
+* 📊 **Daily Farming Report Integration:** Automatically displays your live rank/percentile title badge (`Herald Slayer #N`, `Farming King #N`, `Dry King #N`, `Top X%`) and provides a 1-click copy link to your web ranking highlight.
+* 🛡️ **Fairness Guards, Multi-Client Safety & Local Fallback:**
+  * Only unmodified `ocr_auto` drops count (manual/edited items are excluded), backed by a 20s local delete-cancel buffer, 30-minute duplicate item fingerprint cooldown, and rune rescan debouncing.
+  * **Multi-Client Auto-Pause:** Automatically pauses uploads when 2+ D2R windows are running without a specific target window configured to prevent cross-window data corruption.
+  * **Stale-While-Empty & Circuit Breaker:** Supplements sparse feeds with conditional A-tier drops (without polluting high-drop metrics) and retains the last valid snapshot across quiet 24h windows. On rate limits or server maintenance, a 30-minute circuit breaker gracefully falls back to local mode without interrupting any core DUO features.
+
 
 
 ---
@@ -481,7 +505,7 @@ Structure inside your installation directory (`C:\Users\<YourUsername>\AppData\L
 | File / Folder | Description |
 | :--- | :--- |
 | `DUO.exe` | Main executable file. |
-| `d2r_stats.db` | SQLite database storing your region statistics and item drop history. |
+| `d2r_stats.db` | SQLite database storing your region statistics, item drop history, and ranking upload queue (`ranking_outbox`). |
 | `act_map.json` | ⚠️ Essential TZ area level and Act data (Do not delete). |
 | `area.json` | ⚠️ Essential TZ translation data (Do not delete). |
 | `d2r_overlay_config.json` | Auto-saved user preferences. |
@@ -496,6 +520,8 @@ Structure inside your installation directory (`C:\Users\<YourUsername>\AppData\L
 | `assets\skill_icons\` | Built-in HD skill icons across all 8 classes and preset metadata (`buff_presets.json`) for the Buff Overlay. |
 | `assets\guides\` | Images used for displaying the mini guide map. |
 | `log/` | Folder where operational logs (`.log`) and debug/capture images are stored. |
+
+> **🏆 Anonymous Ranking Identity File:** Your random UUID file for live ranking participation (`%LocalAppData%\DUO\ranking_identity.json`) is stored outside the install directory so it is never leaked in settings shares/backups and persists across updates.
 
 > **📝 Log Files (`.log`)**
 > Log files and debug/capture images are organized inside the `log/` folder. You can easily open this folder anytime by right-clicking the system tray icon and selecting **"📁 Open Log Folder"**.
