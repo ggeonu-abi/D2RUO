@@ -2,8 +2,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
-  site: 'https://ggeonu-abi.github.io', 
-  base: '/D2RUO', 
+  site: 'https://d2rduo.com',
 
   integrations: [
     starlight({
