@@ -4,8 +4,9 @@ description: Diablo 2 Resurrected Utility Overlay (DUO) Manual.
 tableOfContents: false
 ---
 
-# 🛡️ Diablo 2: Resurrected Utility Overlay (DUO)
+# 🛡️ Diablo 2: Resurrected Utility Overlay - DUO
 
+<a href="https://rank.d2rduo.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live%20Ranking-rank.d2rduo.com-D4AF37.svg" alt="Live Ranking" /></a>
 <a href="#compatibility-en"><img src="https://img.shields.io/badge/Platform-Windows%2011%20%7C%2010%20%2864--bit%29-0078D6.svg?logo=windows" alt="Platform" /></a>
 <a href="https://www.virustotal.com/gui/url/95051fedab25f74e85209b25f67705539a1cf935f1387c62e1dad56033eb40f5" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/VirusTotal-Safe%20%26%20Clean-005BBB?logo=virustotal" alt="VirusTotal" /></a>
 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Type-Freeware%20%28CC%20BY--NC--ND%204.0%29-green.svg" alt="License" /></a>
@@ -14,15 +15,18 @@ tableOfContents: false
 
 
 
-A **multi-purpose utility overlay (DUO)** designed to comprehensively enhance your Diablo 2: Resurrected gameplay. In addition to real-time tracking for the upcoming **Terror Zone** and **Diablo Clone** progression across servers, it provides various quality-of-life utilities, such as a highly customizable **Buff Skill Timer**, a **Terror Zone Herald Counter**, and an **In-game Item Search Dictionary**, directly on your game screen.
+A **multi-purpose utility overlay (DUO)** designed to make Diablo 2: Resurrected smoother and more informative.  
+From **Live Farming Rankings & Area Meta** to **Terror Zone / DClone tracking**, **In-Game Item Search & Shift Comparison**, **Custom Buff Timers**, and **Farming Reports & Run Planning**, DUO delivers essential quality-of-life tools directly over your game screen.
 
-> **⚠️ Disclaimer:**
-> 
-> DUO does not read or modify the game client's memory (RAM) or game files, and is designed to operate based on screen capture and OCR—using similar principles as standard streaming and screen-sharing software (such as OBS Studio or Discord). In addition, it does not perform in-game character movement, attacks, skill usage, or any automated actions.
-> 
-> However, DUO is not officially endorsed or provided by Blizzard, and the final judgment regarding Blizzard's Terms of Use and third-party software policies rests with Blizzard. Therefore, DUO does not guarantee account safety or immunity from sanctions.
-> 
-> Users must use this software at their own risk and responsibility.
+> **🚀 Quick Links**
+> * **🏆 Live Farming Ranking & Area Meta:** <a href="https://rank.d2rduo.com" target="_blank" rel="noopener noreferrer">Visit rank.d2rduo.com</a> — Live community standings, recent drop feed, and farming efficiency meta
+> * **📥 Latest Installer:** <a href="https://github.com/ggeonu-abi/D2RUO/releases/latest/download/DUO_Setup.exe" target="_blank" rel="noopener noreferrer">Download DUO_Setup.exe</a> · <a href="https://d2rduo.com/en/" target="_blank" rel="noopener noreferrer">Official Documentation</a>
+
+> **⚠️ Disclaimer**
+>
+> DUO does not read or modify the game client memory (RAM) or game files. It operates solely via screen capture and OCR—similar to OBS Studio or Discord screen sharing—and never automates character movement, attacks, or skill usage.
+>
+> However, DUO is not officially endorsed or provided by Blizzard, and final interpretation of Blizzard Terms of Use rests with Blizzard. Account safety cannot be guaranteed; please use this software at your own responsibility.
 
 ---
 
@@ -32,666 +36,394 @@ A **multi-purpose utility overlay (DUO)** designed to comprehensively enhance yo
 * [💻 System Requirements & Compatibility](#compatibility-en)
 * [⌨️ Hotkeys](#hotkeys-en)
 * [✨ Key Features](#features-en)
-  * [1. Real-time TZ & DClone Tracker](#feature-tz-en)
-  * [2. In-game Item Search Dictionary (OCR, Traderie, Drops & Best Areas, Gamble & Chronicle)](#feature-item-en)
-  * [3. Powerful Buff Overlay (Class Skill Presets, Dual/Wheel/Gamepad Hotkeys, Multi-Client & Groups)](#feature-buff-en)
-  * [4. Region & Monster Tracking (Stay-Time TTS, Herald & Worldstone HUD)](#feature-tracker-en)
-  * [5. Speedrun Timer](#feature-timer-en)
-  * [6. Gear & Skill Build Snapshot Manager](#feature-snapshot-en)
-  * [7. Relay Game Name OCR Capture & Copy](#feature-relay-en)
-  * [8. Daily Farming Report & Live Farming Mini HUD](#feature-report-en)
-  * [9. Run Planner & In-Game Progress HUD (Area & Act Targets, Real-time Gauge)](#feature-planner-en)
-  * [10. OBS Studio Streaming Support & UI Convenience](#feature-obs-en)
-  * [11. Settings Sharing, Backup & Reset (WeakAuras-Style Code Sharing)](#feature-share-en)
-  * [12. Low Ammo / Arrow Alert (Skill Icon Matching, Custom Threshold & 3 Alert Modes)](#feature-ammo-en)
-  * [13. Item Shift Compare Overlay (Live Stat Diffs, Total Resist / Effective AR & 3-Pane Switching)](#feature-compare-en)
-  * [14. Live Farming Ranking & Community Web Dashboard (In-Game Marquee HUD, 7-Day/Season Area Meta)](#feature-ranking-en)
+  * [1. 🏆 Live Farming Ranking & Web Dashboard](#feature-ranking-en)
+  * [2. 😈 Terror Zone & DClone Tracker](#feature-tz-en)
+  * [3. 📖 In-Game Item Search Dictionary](#feature-item-en)
+  * [4. ⚖️ Item Shift Compare Overlay](#feature-compare-en)
+  * [5. 🛡️ Custom Buff Overlay](#feature-buff-en)
+  * [6. 🏹 Low Ammo / Arrow Alert](#feature-ammo-en)
+  * [7. 🗺️ Region, Monster & Worldstone Tracking](#feature-tracker-en)
+  * [8. 📊 Daily Farming Report & Live Mini HUD](#feature-report-en)
+  * [9. 🏃 Run Planner & In-Game Progress HUD](#feature-planner-en)
+  * [10. ⏱️ Speedrun Timer](#feature-timer-en)
+  * [11. 📷 Gear & Skill Build Snapshot Manager](#feature-snapshot-en)
+  * [12. 📋 Relay Game Name Capture & Copy](#feature-relay-en)
+  * [13. 🔗 Settings Sharing, Backup & Reset](#feature-share-en)
+  * [14. 📺 OBS Studio Streaming & UI Convenience](#feature-obs-en)
 * [💡 Custom Tips](#custom-tips-en)
 * [📂 File & Folder Descriptions](#files-en)
-* [💻 Tested Environment & Troubleshooting / FAQ](#environment-en)
-  * [1. Microsoft Edge Download Warning](#edge-download-en)
-  * [2. OLED / HDR Users (Tooltip OCR Issues)](#oled-hdr-en)
-  * [3. OCR Not Working (Snipping Tool Uninstall & Reinstall)](#ocr-trouble-en)
-  * [4. Monster Attribute Detection FAQ](#monster-ocr-en)
-  * [5. Multi-Loader Usage & Admin Privileges / Multi-Client Settings](#multiloader-en)
-  * [6. Security & False Positives (Antivirus)](#antivirus-en)
-  * [7. "Run on Windows Startup" Not Working](#startup-trouble-en)
+* [💻 Tested Environment & FAQ](#environment-en)
+  * [1. 🌐 Microsoft Edge Download Warning](#edge-download-en)
+  * [2. 🖥️ OLED / HDR Tooltip OCR Issues](#oled-hdr-en)
+  * [3. ✂️ OCR Recognition Not Working](#ocr-trouble-en)
+  * [4. 👾 Monster Attribute Detection Issues](#monster-ocr-en)
+  * [5. 👥 Multi-Loader Admin Privileges & Multi-Client Setup](#multiloader-en)
+  * [6. 🛡️ Antivirus False Positives](#antivirus-en)
+  * [7. 🚀 Windows Startup Auto-Run Not Working](#startup-trouble-en)
 * [☕ Contact & Support](#support-en)
 
 ---
 
 ## <a id="screenshots-en"></a>📸 Screenshots
 
-**1. Next Terror Zone & DClone Progress**
+**1. Terror Zone & DClone Overlay**
 ![Terror Zone Screen](/images/tz_eng.png)
 ![Diablo Clone Screen](/images/uber_eng.png)
+> Displays upcoming Terror Zones and countdowns at the top, and regional DClone progress blocks (`■■■□□□`) in the corner.
 
 <br />
 
-**2. Buff Overlay & Profile Management**
+**2. Custom Buff Overlay & Profile Manager**
 ![Buff Overlay Screen](/images/buff-overlay.png)
 ![Buff Profile Settings Screen](/images/buff_profile_eng.png)
-> Select from built-in HD skill icons and 1-click recommended presets across all 8 classes, or capture any custom skill icon directly from the game screen (`🎯 Custom Capture`). Group your skills by profile for different characters or builds using the intuitive settings UI.
+> Includes built-in HD skill icons and 1-click presets for all 8 classes, plus custom screen-captured skill icons organized by profile.
 
 <br />
 
-**3. Real-time Item Search Dictionary, Drop & Gamble Calculator**
+**3. Real-Time Item Dictionary, Drop Rate & Gamble Calculator**
 ![Item Search Screen](/images/item_fav_eng.png)
-> Instantly search for Unique/Runeword/Set/Rune/Base items, check live **Traderie** prices, view real-time **D2R (including RotW) Drop Rate Rankings & Best Farming Areas**, simulate **Gamble Odds & Gold Costs**, and track **Chronicle Remaining Runeword Materials** without leaving the game.
+> Look up Uniques/Runewords/Sets/Runes/Bases, Traderie prices, real-time Drop Rate rankings & Best Areas, Gamble odds, and remaining Chronicle materials in-game.
 
 <br />
 
 **4. Speedrun Timer**
 ![Speedrun Timer Screen](/images/timer_eng.png)
-> Intuitively compare and record how much your clear time has improved after changing your equipment or builds.
+> Automatically syncs with game entry/exit to benchmark build changes and compare run deltas.
 
 <br />
 
 **5. Gear & Skill Build Snapshot Manager**
 ![Gear & Skill Build Snapshot Manager Screen](/images/build_snapshot_eng.png)
-> Capture your character's entire build setup slot-by-slot (Gear, Mercenary, Charms, Stats, and Skill Trees) and merge them into a single, sleek 3-column vertical infographic card image ready for 1-click clipboard pasting (`Ctrl` + `V`) into Discord and gaming communities.
+> Capture gear, mercenary, charms, stats, and skill trees slot-by-slot and merge them into a single shareable infographic image.
 
 <br />
 
 **6. Daily Farming Report**
 ![Daily Farming Report Screen](/images/D2R_Farming_Report_eng.png)
-> Automatically aggregates pure hunting time, run counts, average clear times, Top 7 farming spots, and evaluates looted items by stat rolls (Perfect/Top) and value tiers (`[S+]`, `[S]`, `[A]`) into a high-resolution, Diablo-themed daily infographic report card.
+> Summarizes pure hunting time, run counts, Top 7 areas, and loot roll quality/value tiers (`[S+]`, `[S]`, `[A]`) as a high-res infographic card.
 
 <br />
 
 **7. Run Planner & In-Game Progress HUD**
 ![Run Planner Target Progress HUD Screen](/images/run_planner_hud_eng.png)
-> Set custom run count targets by hunting zone or Act, and track your progress in real time with an on-screen Progress Bar (%), recent lap times, +/- delta from your running average, and pure hunting elapsed stopwatches. (Switch seamlessly between current area Focus View and full Target List View via hotkey)
+> Track custom area/Act run targets with live progress bars, lap times, average deltas, and pure hunting stopwatches on screen.
 
 ---
 
 ## <a id="getting-started-en"></a>🚀 Getting Started
 
 ### <a id="h3-en-5"></a>1. Download & Preparation
-1. Go to the <a href="https://github.com/ggeonu-abi/D2RUO/releases/latest/download/DUO_Setup.exe" target="_blank" rel="noopener noreferrer">👉 Latest Release Page (Click)</a>, download the **installer (`DUO_Setup.exe`)**, and run it.
-   * **Default Installation Path:** `%LocalAppData%\Programs\D2R Utility Overlay` (You can copy & paste this into your file explorer address bar)
-   * 🛡️ **Security & Malware Verification:** Every release installer is scanned and verified clean on VirusTotal. (<a href="https://www.virustotal.com/gui/url/95051fedab25f74e85209b25f67705539a1cf935f1387c62e1dad56033eb40f5" target="_blank" rel="noopener noreferrer">View VirusTotal Scan Report</a>)
-2. Sign up/Login to <a href="https://www.d2tz.info/login" target="_blank" rel="noopener noreferrer">d2tz.info</a> and copy your **API Key (Token)** from the User Profile page.
+1. Download and run `DUO_Setup.exe` from the <a href="https://github.com/ggeonu-abi/D2RUO/releases/latest/download/DUO_Setup.exe" target="_blank" rel="noopener noreferrer">Latest Release Installer</a>.
+   * **Default Install Path:** `%LocalAppData%\Programs\D2R Utility Overlay`
+   * **Security Verification:** Check the installer scan on the <a href="https://www.virustotal.com/gui/file/d5290c41104092fff538bd566a402d8f83dc15fa4cb610c51ecc824d76864267" target="_blank" rel="noopener noreferrer">VirusTotal Scan Report</a>.
+2. Log in to <a href="https://www.d2tz.info/login" target="_blank" rel="noopener noreferrer">d2tz.info</a> and copy your personal **API Key (Token)** from your User Profile page.
 
-> **💡 How to keep your settings when updating:**
-> * **Auto-Update (Recommended):** Simply click the **`⚡ Auto-Update`** button on the overlay when a new version is detected. It will safely download and install the update in the background while preserving all your custom settings and profiles.
-> * **Manual Update:** If you download the new `.exe` installer manually, simply run it. It will safely overwrite the files while preserving your old `d2r_overlay_config.json` and `profiles`.
+> **💡 Keeping Your Settings on Update**
+> * **Auto-Update (Recommended):** Click **`⚡ Auto-Update`** when a new version banner appears to install and relaunch automatically while preserving all settings and profiles.
+> * **Manual Update:** Run the new installer without uninstalling; your configuration and profiles remain intact.
 
 ![Auto-Update button display screen](/images/auto-update_eng.png)
-> 💡 When a new version is detected, the **`⚡ Auto-Update`** button appears at the top of the screen.
+> When an update is available, the **`⚡ Auto-Update`** button appears at the top of the screen.
 
 ### <a id="h3-en-6"></a>2. Run & Configure
-1. Run **Diablo 2: Resurrected**. (Fullscreen Mode recommended).
-2. Run the **D2R Utility Overlay** shortcut created on your Desktop or Start Menu. *(Run as administrator if your D2R client is also running as admin).*
-3. Press **`Ctrl` + `Shift` + `S`** or right-click the system tray icon to open the **`⚙️ Settings`** window.
-4. Paste your **API Key (Token)** into the settings and customize layouts, fonts, and overlay positions. *(Inputs are validated in real time for whitespace, invalid characters, and maximum length to prevent misconfiguration.)*
+1. Launch **Diablo 2: Resurrected**. *(Fullscreen Mode recommended)*
+2. Launch **D2R Utility Overlay** from your Desktop or Start Menu. *(Run as administrator if D2R runs as admin.)*
+3. Press **`Ctrl` + `Shift` + `S`** or right-click the system tray icon to open **`⚙️ Settings`**.
+4. Paste your **API Key (Token)** and customize language, fonts, and overlay positions.
 
 ---
 
 ## <a id="compatibility-en"></a>💻 System Requirements & Compatibility
 
-DUO is built and optimized for **Windows 11 (64-bit)**. On-screen text recognition (OCR) features utilize the Windows 11 built-in Snipping Tool OneOCR engine, resulting in different feature support across OS versions:
+DUO is optimized for **Windows 11 (64-bit)**. Screen text recognition (OCR) features rely on the Windows 11 Snipping Tool OCR engine, so feature support differs by OS version.
 
 | Feature | Windows 11 (22H2+ Recommended) | Windows 10 | Notes |
 | :--- | :---: | :---: | :--- |
+| **Live Farming Ranking & Web Dashboard** | ✅ **Full Support** | ⚠️ Partial Support | Runs, HUD & web viewing supported (auto drop/Herald sync needs Win11) |
 | **Terror Zone & DClone Tracker** | ✅ Supported | ✅ Supported | Live API data feed |
-| **Custom Buff Timer** | ✅ Supported | ✅ Supported | Dual hotkeys (Wheel/Gamepad) / Multi-client / Mutual exclusion |
-| **Speedrun Timer** | ✅ Supported | ✅ Supported | Game enter/exit auto-sync |
-| **Item Dictionary (Text Search)** | ✅ Supported | ✅ Supported | Unique/Runeword/Alias database search |
-| **Auto Item Tooltip / Drag OCR** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine |
-| **Relay Game Name OCR (`Shift`+`C`)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine |
-| **Monster Attribute & Herald Counter** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine |
-| **Low Ammo / Arrow Alert (OCR)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine & D2R Show Ammo option |
-| **Item Shift Compare Overlay (OCR)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool OCR engine |
-| **Gear & Build Snapshot Manager** | ✅ Supported | ✅ Supported | Slot capture & image compositing (OCR search Win11 only) |
-| **OBS Studio Dedicated Stream Canvas** | ✅ Supported | ✅ Supported | Window Capture supported (Win10 Compat Mode recommended on Win10) |
-| **Live Farming Ranking & Web Dashboard** | ✅ **Full Support** | ⚠️ Partial Support | Runs, HUD & web viewing supported (Auto drop & Herald sync require Win11 OCR) |
+| **Item Dictionary (Text Search)** | ✅ Supported | ✅ Supported | Uniques/Runewords/Aliases/Drops/Gamble/Chronicle |
+| **Auto Item Tooltip / Drag OCR** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
+| **Item Shift Compare Overlay** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
+| **Custom Buff Timer** | ✅ Supported | ✅ Supported | Dual hotkeys (Wheel/Gamepad), multi-client, exclusive groups |
+| **Low Ammo / Arrow Alert** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool & D2R Show Ammo option |
+| **Region, Monster, Herald & Worldstone** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
+| **Gear & Build Snapshot Manager** | ✅ Supported | ✅ Supported | Slot capture & image merge (OCR search Win11 only) |
+| **Speedrun Timer & Run Planner** | ✅ Supported | ✅ Supported | Game enter/exit auto-sync |
+| **Relay Game Name OCR (`Shift`+`C`)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
+| **OBS Studio Dedicated Stream Canvas** | ✅ Supported | ✅ Supported | Window Capture supported (Compat Mode recommended on Win10) |
 
-> **💡 Note for Windows 10 Users:** Terror Zone and DClone overlays, Buff Timers, Speedrun Timer, and manual Item Search function normally on Windows 10. On Windows 10, **`Capture Entire Screen` is applied by default** (switchable in Settings) alongside hook-free mouse monitoring to prevent mouse/input lag. However, **Windows 11 is required** for automatic on-screen OCR features (Item OCR, Game Name Capture, and Herald Counter).
+> **💡 Note for Windows 10 Users:** Terror Zone/DClone overlays, Buff Timers, Speedrun Timer, and manual Item Search work normally. **Windows 11 is required** for automated on-screen OCR features (Item OCR, Shift Compare, Game Name Capture, and Monster/Herald/Worldstone detection).
 
 ---
 
 ## <a id="hotkeys-en"></a>⌨️ Hotkeys
 
-> [!TIP]
 > **🎮 Top 5 Most Used Hotkeys**
 > * **`Ctrl` + `Shift` + `S`** : Open **Settings** instantly (in-game)
 > * **`Ctrl` + `F`** : Open **Item Search Dictionary**
-> * **`Ctrl` + `T`** : Superfast **Item Tooltip Auto-OCR** (Traderie price check / DB log)
+> * **`Ctrl` + `T`** : **Auto-OCR hovered item tooltip** (Traderie check / DB log)
 > * **`Shift` + `C`** : **Auto-capture Relay Game Name** and copy to clipboard
 > * **`Ctrl` + `B`** : Open / Close **Gear & Skill Build Snapshot Manager**
 
-Convenient hotkeys for controlling overlays and features. (Item OCR hotkeys can be changed at the bottom-right of the Item Search window; Buff hotkeys in skill settings with support for keyboard, mouse buttons/wheel, and gamepad incl. `LT` combos.)
+Item OCR hotkeys can be rebound at the bottom of the Item Search window, and Buff hotkeys in each skill setting *(supports keyboard, mouse buttons/wheel, and gamepad incl. `LT` combos)*.
 
 | Category | Hotkey | Function |
 | :--- | :---: | :--- |
-| **Global** | `Ctrl` + `Shift` + `S` | Open Settings Instantly |
-| **Item Search** | `Ctrl` + `F` | Open Item Search Window |
-| | `Tab` | (In Search) Cycle Tabs (Unique/Runeword/Set/Rune/Other/Fav) |
-| | `↑` / `↓` | (In Search) Navigate Search Results |
-| | `Ctrl` + `Enter` | (In Search) Instant DB record for rune/item & close window |
-| | `ESC` | Close Search Window |
+| **Global** | `Ctrl` + `Shift` + `S` | Open Settings instantly |
+| **Item Search** | `Ctrl` + `F` | Open Item Search window |
+| | `Tab` | Cycle tabs (Unique/Runeword/Set/Rune/Other/Fav) |
+| | `↑` / `↓` | Navigate search results |
+| | `Ctrl` + `Enter` | Instant DB record for rune/item & close window |
+| | `ESC` | Close Search window |
 | **Item Recognition** | `Ctrl` + `R` | Drag scan item area manually |
-| | `Ctrl` + `T` | ⚡ Auto-detect item tooltip box *(Note: Multi-loader title bar toggle conflict: see [FAQ #5](#multiloader-en))* |
-| **Item Shift Compare** | `Hold Shift` *(Default `1.0s`)* | Hold Shift over an item to show a live stat diff summary overlay against equipped gear |
-| | `Ctrl` *(While Shown)* | Cycle comparison target (Ring 1/2, Weapon/Off-hand individual or combined 3-pane compare) |
-| | `Alt` *(While Shown)* | Toggle between Compact and Detailed view (Reqs, Local %, Sockets) |
-| **Build Snapshot** | `Ctrl` + `B` | 📷 Open / Close Gear & Skill Build Snapshot Manager |
-| **Farming Report / Mini HUD** | User Defined Keys | 📊 Open Daily Farming Report / ⏱️ Toggle Live Farming Mini HUD |
-| **Run Planner & Progress HUD** | User Defined Keys | 🏃 Open Run Planner Settings Dialog / 📋 Toggle Progress HUD Full List View |
-| **QoL Features** | `Shift` + `C` | Auto-capture relay game name & copy to clipboard |
+| | `Ctrl` + `T` | Auto-detect item tooltip box *(see [FAQ #5](#multiloader-en) for multi-loader conflict)* |
+| **Item Shift Compare** | `Hold Shift` *(Default `1.0s`)* | Show live stat diff summary overlay against equipped gear |
+| | `Ctrl` *(While Shown)* | Cycle comparison target (Ring 1/2, Weapon/Off-hand) |
+| | `Alt` *(While Shown)* | Toggle Compact ↔ Detailed view |
+| **Build Snapshot** | `Ctrl` + `B` | Open / Close Gear & Skill Build Snapshot Manager |
+| **Farming Report / HUD** | User Defined Keys | Open Daily Farming Report / Toggle Live Farming Mini HUD |
+| **Run Planner** | User Defined Keys | Open Run Planner / Toggle Progress HUD Full List View |
+| **Relay Game Name** | `Shift` + `C` | Auto-capture game name & copy to clipboard |
 | **Buff Overlay** | `PageUp` / `PageDown` | Switch Buff Profiles |
-| | User Defined Keys *(Primary / Secondary)* | Trigger Specific Buff Timer *(Keyboard, Mouse Buttons/Wheel Up·Down, Gamepad & `LT` Combos)* |
+| | User Defined Keys *(Primary / Secondary)* | Trigger specific Buff Timer |
 | **Speedrun Timer** | `Home` | Start / Pause Timer |
-| | `End` | Record Complete (Save Lap Time) |
-| | `Shift` + `Del` | Reset All Records & Stats |
+| | `End` | Record complete (Save lap time) |
+| | `Shift` + `Del` | Reset all records & stats |
 
 ---
 
 ## <a id="features-en"></a>✨ Key Features
 
-### <a id="feature-tz-en"></a>1. 😈 Real-time TZ & DClone Tracker
-* 🎯 **Custom Favorite Alerts:** Get text blinks and sound notifications when your favorite zones are discovered and 5 mins before they start.
-* 🗺️ **Intuitive Area Ordering:** Terror Zone areas in the favorite selection list are ordered by act town progression so you can find your target zones faster.
-* 🔔 **Uber Alerts & Spawn Detection:** Choose your expansion (LoD/RotW) and get notified when DClone stages increase. Also provides warning chimes and voice alerts if DClone progress drops unexpectedly (spawned and reset between polling cycles).
-* ⚡ **Smart Polling:** Highly optimized API calls to prevent traffic waste, automatically switching to high-speed boost mode upon detecting stage changes.
+| Category | Features Included |
+| :--- | :--- |
+| **Live Info & Rankings** | [1. Live Farming Ranking & Web Dashboard](#feature-ranking-en) · [2. Terror Zone & DClone Tracker](#feature-tz-en) |
+| **Item Analysis** | [3. In-Game Item Search Dictionary](#feature-item-en) · [4. Item Shift Compare Overlay](#feature-compare-en) |
+| **Combat HUDs** | [5. Custom Buff Overlay](#feature-buff-en) · [6. Low Ammo / Arrow Alert](#feature-ammo-en) · [7. Region, Monster & Worldstone Tracking](#feature-tracker-en) |
+| **Farming & Reports** | [8. Daily Farming Report & Live Mini HUD](#feature-report-en) · [9. Run Planner & Progress HUD](#feature-planner-en) · [10. Speedrun Timer](#feature-timer-en) |
+| **Utilities & Streaming** | [11. Build Snapshot Manager](#feature-snapshot-en) · [12. Relay Game Name Copy](#feature-relay-en) · [13. Settings Sharing & Backup](#feature-share-en) · [14. OBS Studio Streaming](#feature-obs-en) |
 
-### <a id="feature-item-en"></a>2. 📖 In-game Item Search Dictionary
-* 🔍 **Powerful & Flexible Search Engine:** Search quickly by English/Korean names, **base items**, required runes, or well-known **aliases**. Use spaces to combine these keywords effortlessly.
-* 🤖 **Auto Recognition (OCR) & Custom Settings (Win 11 Only):** Quickly scan items by dragging (`Ctrl` + `R`) or using the auto-detect box (`Ctrl` + `T`). 
-  * **Precision Variable Stat Auto-Fill:** Offers versatile modes to automatically calculate and populate stat ranges for Traderie searches:
-    * `Value ± %`, `Value ± Val`: Automatically calculates ranges centered around the actual scanned numbers (by percentage or fixed values).
-    * `Min + Val`, `Max - Val`: Fixed integer additions/subtractions from min/max stats.
-    * `Min + %`, `Max - %`: Percentage-based adjustments from min/max stats.
-    * `Min + Max`, `Min Only`, `Max Only`: Fixed bounds.
-    * Intuitive +/- stepper buttons for effortless tweaking, with item roll tiers (Perfect/High) accurately evaluated against the **actual recognized values**.
-  > *(Easy Explanation: You no longer need to manually type item stats. Just press the hotkey, and the program will read the screen to automatically fill in the values for your Traderie search.)*
-* 📈 **Seamless Traderie Integration (Price Check & Quick Listing):**
-  * **🛒 Live Market Search:** Instantly opens the Traderie market page with your configured variable stats pre-applied.
-  * **📝 Quick Listing (Price Check):** Opens the Traderie listing page with all scanned variable stats pre-filled. Simply click 'Create Listing' and enter your price to list items for sale in seconds!
-  * **📦 Category Item Base Auto-Detection & Selector:** When scanning broad categories like 'All Boots' or 'All Gloves', DUO automatically detects the specific base item (e.g., Sharkskin Boots) from OCR text. Live search browses all boots broadly, while the listing button targets the exact base for immediate sale.
-  * **⚡ Instant Tooltips:** Hovering over search/listing buttons or base dropdown displays descriptive tooltips with 0ms delay.
-* ⬆️ **Base Upgrade Preview & Armor Weight Badges:** Switch between `Normal`, `Exceptional`, and `Elite` tiers on Unique, Set, and individual base items to preview updated requirements (Level, Strength, Dexterity), Defense (including base re-roll), Damage, Weapon Speed, and Durability—synced with **Ethereal** status. Armors also show `Light`, `Medium`, or `Heavy` weight badges, including when choosing a Runeword base.
-* 💾 **Item Drop History (Auto DB Logging & Drop History):**
-  * **⚡ Auto DB Logging on OCR:** Scanning an item (`Ctrl` + `T` / `Ctrl` + `R`) while farming automatically logs its full stats, current area, and difficulty directly into the local SQLite database (`d2r_stats.db`).
-  * **⚡ Quick Drop Entry Chips (Runes & Misc):**
-    * **Rune Tab:** 1-click quick chips for High Runes (Vex–Zod) and Mid Runes (Ral, Hel, Lem–Gul). Logs drop to DB instantly with toast notification.
-    * **Misc Tab:** 1-click quick chips for Torch Keys (Terror/Hate/Destruction), Uber Ancient Statues (5 types), and Token/Essences. Smartly resolves destination area (Keys map to Tower 5/Arcane/Vaught; Essences/Statues map to their respective boss rooms).
-  * **🏘️ Smart Logging While in Town (Use Last Field & Town Selection):**
-    * **`Use Last Field` Option (Default ON):** When scanning items (`Ctrl + T`) or clicking `[💾 Save DB]` in town after batch Cain identification, drops are automatically logged under your **last visited hunting area** with a toast alert without interrupting modal dialogs.
-    * **Town Selection for Crafted Items (Runewords/Charms):** For items crafted in town (Runewords, Horadric Cube recipes), the manual DB dialog provides a **`[🏰 Current Town]`** 1-click quick chip, and town hubs are pinned at the top of each act list in the area dropdown for effortless selection.
-  * **⌨️ Instant Save via `Ctrl` + `Enter`:** Enter a rune number (e.g. `30`) or item name in the search bar and press `Ctrl` + `Enter` to log the drop to DB instantly and return to game.
-  * **🖱️ Smart [💾 Save DB] Button:** Regular click instantly records based on current area or last field in town; `Shift` + Click opens the detailed entry dialog (Area/Difficulty/Monster).
-  * **📋 Auto-Copy to Clipboard & Clean Bottom Controls:** Supports **`Auto-Copy`** to automatically copy item info (image/text) to the clipboard upon OCR recognition, alongside neatly organized bottom controls (`Auto-Chronicle`, `Auto-Copy`, `Auto-Popup Drawer`, `Auto-DB Record`, `Use Last Field`).
-  * **🛡️ Per-Piece Set Bonuses, Chronicle Filter & Patch 3.4 Updates:** Displays per-piece Set Item bonuses, immediately removes items from the uncollected Chronicle filter list upon registration, and includes Patch 3.4 item data (e.g., updated Runewords) and loot tier evaluation rules.
-  * **📜 History Drawer & Region Stats Integration:** Compare previously found rolls of the same item in the **[History]** side drawer, and explore drop breakdowns and top farming spots in the **[Region Stats]** settings tab.
-* 🎯 **Real-Time Item Drop Rate Calculator & Best Farming Areas (`🎯 Drops` View & Redesigned UI):**
-  * **Streamlined View Switching & Settings Modal:** Switch cleanly between **`📋 Item Info` / `🎯 Drops` / `🎲 Gamble` / `📜 Chronicle`**, collapse/expand the left search results list (`◀` / `▶`) for wider tables, and manage OCR/automation/hotkey options neatly via the slim footer bar and **`⚙` Settings Modal** without cluttering the main window.
-  * **Accurate Offline Engine Built from Official D2R Data (Full RotW Support):** Powered by a lightweight compiled database (`drop_calc_db.json`) built directly from D2R game tables (`TreasureClassEx`, `ItemRatio`, `MonStats`, `Levels`, `LvlMaze`, `DesecratedZones`, etc.) for instant (< 15 ms) drop ranking updates with zero web latency.
-  * **Compact Basic Bar + Collapsible `⚙ Detailed` Filters:**
-    * **Core Controls (Always Visible):** Adjust **`Char Lvl`** (linked to TZ scaling), **`MF`** (with D2R diminishing returns), **`Players (P1–P8)`**, and **`Terror Zone (TZ)`** with responsive `+/-` stepper buttons and instant recalculation.
-    * **Advanced Filters (Collapsible):** Expand **`⚙ Detailed`** to fine-tune **`Difficulty`** (Normal / Nightmare / Hell), **`Party in Area`** (Effective Players `NoDrop` scaling), **`Herald (RotW T1–T5)`**, and **Monster Tier filter chips** (`Boss`, `Superunique`, `Unique`, `Champion`, `Normal`, `Herald`).
-  * **Faithful D2R Mechanics & Farming Convenience:**
-    * **Integrated Quest Drops & 6-Drop Cap Simulation:** Quest-drop variants (`Baal (Quest)`, `Diablo (Quest)`, `Mephisto (Quest)`, `Duriel (Quest)`) appear directly alongside regular bosses *(with Andariel properly unified as permanently quest-bugged in D2R)*, while exact 6-drop-per-kill DP accurately captures `Picks = 7` bosses and Countess `P1 > P8` rune behavior.
-    * **Full RotW Support:** Calculates Hell Terror Zone **Heralds (`T1–T5`)**, **Latent Sunder Charms**, **Colossal Jewels**, **Worldstone Shards**, and Warlock bases (`Grimoires`).
-    * **Category-Aware Rules & Runeword Shortcuts:** Equipment bases in the **Other** tab (`Monarch`, `Archon Plate`, etc.) automatically calculate Normal/Socketed (white/grey) drop odds (`0% MF` favored; `Magic+`-only monsters like Bosses/Champions/Uniques excluded), whereas Misc drops (`Charms`, `Keys`, `Essences`, `Worldstone Shards`) rank across all eligible monsters. Selecting a **Runeword** displays clickable **Required Rune shortcuts** to jump straight to each rune's drop rates.
-    * **Clean Table & Hover Tooltips:** Toggle Detailed columns to inspect **`mLvl`** and Monster Tiers, and hover any row for concise area summaries and the exact `TreasureClass` drop path.
-  * 🗺 **Best Farming Areas (`👾 By Monster` / `🗺 Best Areas` Toggle):**
-    * **Shared Inputs & Live Terror Zone (TZ) Integration:** Shares your `Char Lvl`, `MF`, `Players`, `Party in Area`, `Difficulty`, `TZ`, and `Herald` settings across views while displaying the currently active TZ in a live banner. Click **`Use Active TZ`** to apply the live zone in one click, toggle between **`Active TZ` / `All TZ`** scope, and filter with **`Active TZ Only`** to evaluate eligible areas at your current level.
-    * **Per-Run Drop Odds & Expected Runs by Hunting Style:** Choose between **`Boss/SU`** (fixed spawns), **`Elite Packs`** (Bosses, Superuniques, Uniques/Champions & minions — recommended farming meta), or **`Full Clear(Est.)`** (adds estimated normal monster counts from map size/room tables) to compute **per-run drop probability (`1 : N`)**, **average expected runs**, and **50% / 90% milestones**. Strictly filters out impossible zero-drop sources with zero floating-point noise, merges **`Area Lv`** compactly into the Area column in detailed view, and reveals top monster contributors plus RNG/map-seed caveats in row tooltips.
-    * **Sub-area Grouping Matching Run Planner (`Group Sub-areas`):** Groups multi-level and sub-dungeons into a unified parent run or inspects individual floors separately, keeping independent farming zones (such as The Pit, Ancient Tunnels, and Durance of Hate) distinct just like Run Planner.
-    * **Personal Clear Time & Reliability Assessment (`My Clear Time`):** Integrates recorded average clear times via a 3-tier fallback (**`Current Profile → Recent 30d (All Profiles) → All-Time`**) plus a **`+15s` game creation/loading overhead** to compute **mean, 50%, and 90% estimated farming times**. Automatically excludes **same-Act quick pass-throughs (`< 25s` followed within `3s` by another zone in the same Act)**, **`< 5s` quick exits / `> 15m` AFKs**, and per-area distribution outliers (**IQR & median-ratio guard for 5+ runs; median for 3–4 runs**), while flagging **`⚠ Possible partial clear`**, **`⚠ Partial sub-areas only (< 60%)`**, and **`⚠ Low samples (< 3 runs)`** and sorting **`By Est. Time`** cleanly into **3 tiers (`Reliable → Flagged → No Record`)**.
-    * **Right-Click Manual Time Override & Exclusion:** Right-click any area row to **`Set Clear Time Manually (✎)`**, **`Exclude This Area`**, or **`Reset to Recorded Avg`**, persisted safely in your config.
-* 🎲 **Real-Time Gamble Odds & Gold Calculator (`🎲 Gamble` View):**
-  * **Character Level & Vendor Discount Integration:** Adjust **`Char Lvl (cLvl)`** (displaying the rolled `iLvl` range `cLvl-5`–`cLvl+4`), **`Edge (-15%)`**, and **`Gheed's (10–15%)`** to accurately apply up to **30% max vendor discount** and calculate per-roll gold costs in real time.
-  * **4-Card KPI Dashboard & Budget Simulator:** For the selected item or preset, displays **Cost per Try & Discount Savings**, **Exact Odds (`1 : N`) & 50%/90% Expected Attempts**, **Mean & 90% Expected Gold (plus `2.5M` stash equivalents)**, and an interactive **Budget Simulator** with quick presets (`2.5M`, `10M`, `50M`, `100M`) showing affordable tries, cumulative success probability, and extra gold needed for 90% confidence.
-  * **Quick Gamble Presets & Multi-Base Comparison:** Offers 1-click presets for **`💍 Ring`**, **`📿 Amulet`**, **`👑 Circlet`**, **`👑 Coronet`**, **`👢 Boots`**, and **`🧤 Gloves`** (click again or use **`↩ Selected Item`** to return), compares eligible NPC gamble bases with a **`[Best]`** recommendation badge factoring in Normal/Exceptional/Elite upgrade odds, and calculates the **Best `cLvl`** for target Uniques and Sets.
-  * **Key Affix Unlock Status & Full Outcome Table:** Tracks **Req `aLvl`, Unlock % at your `cLvl`, and 100% Recommended `cLvl`** for key affixes (`+2 Class Skills`, `20% FCR`, `3os Tiara/Diadem`, `6% Mana Leech`, etc.), alongside a complete outcome table of **all possible Unique, Set, Rare, and Magic rolls** (Normal/Exceptional/Elite) with exact odds and mean gold. *(Clearly indicates non-gambleable items such as Runes, Runewords, and Class-Specific gear.)*
-* 📜 **Chronicle Remaining Runeword Materials Summary (`📜 Chronicle` View):**
-  * **Collection Progress & Material Dashboard:** Tracks your Runeword Chronicle completion (`Collected / Total (%) · Left`) via a top progress bar and automatically aggregates every rune and base item needed to finish your remaining Runewords. *(Multi-slot shared Runewords such as `Spirit`, `Fortitude`, `Phoenix`, `Dragon`, and `Dream` are automatically linked as a single Chronicle entry matching in-game behavior.)*
-  * **🪨 Required Runes Grid & Click-to-Filter:** Displays every required rune with its icon and total count needed, supporting **`High Rune First`** and **`By Count`** sorting. Clicking any rune card instantly filters the remaining Runewords list below to items using that rune.
-  * **🛡️ Required Base Items & Socket Grouping:** Groups required bases by socket count (`3os`, `4os`, etc.) and allowed item types with representative icons, **`By Count`** / **`By Sockets`** sorting, prioritized preferred bases with **`Show all` / `Collapse`** toggles, and click-to-filter support. *(Broad weapon/missile groups like `All Weapons`, `Melee Weapons`, and `Bows / Crossbows` are cleanly summarized for readability.)*
-  * **📜 Remaining Runewords List & 1-Click Completion:** Shows required level, socket/base tags, and visual rune recipes for each uncollected Runeword. Click any Runeword name to **jump directly to its Item Info view**, or click **`[⬜ Done]`** to mark it collected in your Chronicle and update remaining material totals in real time.
+---
 
-### <a id="feature-buff-en"></a>3. 🛡️ Powerful Buff Overlay
-* ⚡ **Built-in 8-Class Skill Icons & 1-Click Recommended Buff Presets (`⚡ Add Skill Preset`):**
-  * **61 Curated HD Skill Icons Pre-Bundled:** Extracted directly from Diablo II: Resurrected data files across all 8 classes (Amazon, Sorceress, Necromancer, Paladin, Barbarian, Druid, Assassin, and Warlock), allowing you to select and register duration buffs, timed summons, traps/sentries, and charge-up skills without manual screen capturing. (Manual region capture via **`🎯 Custom Capture`** is also supported.)
-  * **`⭐ Recommended` Presets & Common Buffs:** Choosing a class automatically selects its core recommended buffs along with universal buffs (**`[CTA] Battle Command`**, **`[CTA] Battle Orders`**, and **`[Common] Enchant`**). Permanent summons and single-cast direct attacks are excluded so only duration-tracked skills appear in the list.
-  * **Inline Hotkey, Duration & Exclusive Group Setup with Duplicate Prevention:** Assign hotkeys, durations (sec), and mutual exclusion groups (`G1`–`G3` pre-assigned for Sorceress armors, Warlock masteries, Burst/Fade, etc.) right inside the preset dialog before batch-adding. Skills already present in the current profile are marked with an **`[Added]`** badge and unchecked automatically to prevent duplicate entries.
-* 📑 **Multi-Profile Management:** Create unlimited profiles for different characters or builds and switch between them on the fly in-game using `PageUp` / `PageDown`.
-* ⌨️ **Dual Hotkeys (Primary/Secondary) & Mouse Wheel / Gamepad Support:**
-  * **Primary & Secondary Hotkeys (Up to 2 per Skill):** Assign both primary and secondary hotkeys to a single buff skill (e.g., keyboard + gamepad), displayed in a clean 2-line hierarchy on the overlay icon and synced in WeakAuras-style share codes (`!DUO:1:...`).
-  * **Mouse Buttons & Wheel Up/Down Hotkeys:** Supports right-click, middle-click, side buttons (`X1`/`X2`), and **`Wheel Up` / `Wheel Down`** (including `Ctrl`/`Shift`/`Alt` modifier combos). Uses non-blocking Win32 Raw Input / `GetAsyncKeyState` instead of low-level mouse hooks (`WH_MOUSE_LL`), eliminating cursor stutter and input lag on Windows 10 and high-polling gaming mice.
-  * **Native Gamepad / Controller Support (Incl. `LT` Combos):** Uses built-in Windows XInput and DirectInput/WinMM APIs without external mappers (such as JoyToKey) to bind Xbox/PlayStation buttons (`A/B/X/Y`, `LB/RB/LT/RT`, `L3/R3`, `D-Pad`, `Start/Back`) and D2R skill bar shift combos (`LT + Button`, etc.). Background polling threads are not started unless mouse, wheel, or gamepad hotkeys are registered.
-* 🎯 **Multi-Client Specific D2R Window Target:**
-  * When running 2+ Diablo II: Resurrected clients simultaneously via multi-loader (e.g., Main Character + Shout Barbarian / Enchant Sorceress), you can assign a **[Target Window]** for each buff skill in the skill settings dialog.
-  * **All Diablo Windows (Default):** The hotkey activates the timer regardless of which D2R window is active.
-  * **Target Specific D2R Window:** Choose a specific client from the list of running windows (`[D2R #1]`, `[D2R #2]`, or custom window titles). The buff timer will **only trigger when that specific window is currently in the foreground (focused)**, completely preventing accidental buff triggers while controlling other game windows. In the skill list table, target window names are cleanly abbreviated (e.g. `F1 (#1)`, `F1 (#2:Sorc…)`) to prevent text clipping while retaining full details in tooltips.
-  * **Smart Detection & Safe Fallback:** Recently active clients are highlighted with a `⭐ (Recently Active)` tag, and a refresh (`🔄`) button is provided. If the designated target client is closed or not found, DUO automatically falls back to all-window mode with an on-screen toast alert, ensuring you never miss a recast.
-* 🔀 **Exclusive Buff Groups (Mutual Exclusion):**
-  * Group mutually exclusive skills that cannot be active simultaneously into dedicated groups (`G1`–`G5`), such as Sorceress Armors (Frozen / Shiver / Chilling Armor), Paladin Auras (Fanaticism / Holy Freeze / Conviction), Assassin Burst of Speed / Fade, or Necromancer Golems.
-  * Activating any buff in a group will **automatically and instantly cancel other running buff timers within the same group**.
-  * The Buff Manager table features a dedicated **[Group]** column with distinct colored badges (`[G1]`, `[G2]`, etc.) for viewing and reconfiguring grouped skills at a glance.
-* 🚨 **Center Screen Countdown:** Check important skills to trigger a flashing countdown right in the center of your screen when the buff is about to expire, ensuring you never miss a recast during intense fights.
-* 🔄 **Smart Reset & Ignore System:**
-  * **Auto-Reset:** Automatically resets your buff timers upon entering or leaving a game.
-  * **Ignore Keys:** Prevent accidental buff resets by registering keys like your inventory hotkey as 'Ignore if Prev Key'.
-* 🎨 **Highly Customizable:** Adjust icon sizes, text sizes/positions, and formats. Assign custom audio files (`.wav`, `.mp3`) to individual skills using the `sounds` folder.
+### <a id="feature-ranking-en"></a>1. 🏆 Live Farming Ranking & Web Dashboard
 
-### <a id="feature-tracker-en"></a>4. 🗺️ Region & Monster Tracking
-* ⏱️ **Region Entry & Statistics:** Tracks the exact time spent in each area and compiles statistics. Provides a popup for the previous area's time and links with the 'Item Drop DB' to analyze your most profitable farming spots.
-* 🎯 **Multi-Client Specific D2R Window Target (Game State & Region Tracking):**
-  * When running multiple D2R clients simultaneously via multi-loader, you can designate a **[Target Window]** in Settings -> **[📍 Area Settings]**.
-  * **All Diablo Windows (Default):** Game enter/exit detection, area transitions, stay-time popups, and TTS announcements operate across all D2R windows.
-  * **Target Specific D2R Window:** Select a specific client (`[D2R #1]`, `[D2R #2]`, or custom title) so that **game enter/exit detection, area transitions, and stay-time tracking only run when that specific window is active (focused)**.
-  * **Preserves Buff Timers & Farming Stats:** Completely prevents secondary account actions (e.g., buff barbs or chant sorceresses idling in the lobby or town) from accidentally triggering a lobby exit that would reset your main character's buff timers, disrupt the speedrun timer, or contaminate farming statistics.
-  * **Smart Detection & Intuitive Calibration:** Includes descriptive tooltips, recently active client tagging (`⭐ (Recently Active)`), a refresh (`🔄`) button, offline setting preservation (`[Offline]`), and automatically aligns mouse-drag calibration and coordinate preview with the selected target window.
-* 🗣️ **Previous Area Stay Time Voice Alert (TTS):** When moving between areas, DUO announces your previous area's stay time via natural TTS audio (e.g., "The Chaos Sanctuary 2 minutes 35 seconds") alongside the visual popup. Keep your eyes focused on gameplay while hearing your run times in real time. (Toggle and adjust volume in Settings -> Area Settings).
-* 🧭 **Mini Guide Map:** For areas with fixed exit generation rules, a mini-map pointing to the exit direction appears in the bottom right corner (Toggleable and display time configurable).
-* 👁️ **Monster Attribute Alert (All Classes / Win 11 OCR):** Whether hunting for Warlock's Bind Demon attributes or checking dangerous auras, immunities, and modifiers on any class, DUO scans monster attributes on screen in real time and triggers visual popups and sound cues whenever conditions configured in Settings -> **[👾 Monster OCR]** match. (Operates across **all character class profiles** without restriction, using the Windows 11 Snipping Tool OCR engine identical to Auto Item Recognition.)
-* 👑 **Terror Zone Herald Spawn Alert & Counter (All Classes):**
-  * **Real-time Automatic Herald Detection:** Automatically detects Stages 1 to 5 Heralds (Fright, Dread, Fear, Horror, Terror) in real-time when hovering over monsters in Terror Zones, displaying an unobtrusive 1-line banner (e.g. `[Herald Stage 5] (Total 5 | Stg5 2)`) with a chime. (Multi-language support)
-  * **All-Class Support & Terror Zone Optimization:** Just like monster attribute alerts, Herald spawn alerts operate **seamlessly across all character class profiles**. When the attribute list is left empty with only Herald alerts enabled, non-Terror Zone areas automatically skip high-frequency monster OCR polling to save CPU resources.
-  * **Smart Duplicate Prevention:** Prevents repeated chimes or duplicate counts during extended combat, kiting, or re-targeting the same herald.
-  * **Session Cumulative Statistics & Room Auto-Sync:** Automatically resets room states on game enter/exit, and tracks total herald encounters and Stage 5 spawns across your session. Settings -> **[👾 Monster OCR]** tab provides dedicated toggle controls, display options, and a manual reset (`↺`) button.
-* 💎 **Worldstone Terror Zone Tracking & Mini HUD:**
-  * **Automatic Worldstone Act Detection:** When using Worldstone items in town, DUO automatically scans active Terror Zone Acts (e.g. Act 2, Act 4) from the minimap text via OCR and tracks them in real time. (Full multi-language support: Korean, English, Traditional/Simplified Chinese)
-  * **Freely Draggable Mini HUD & Sub-Progress Indicator:** Displays currently active Worldstone Acts and visit progress via a clean, compact HUD badge (`[ 💎 Worldstone | Act 2 ✔ | Act 4 ❌ ]`). Under the Favorites Criteria mode, sub-progress for multiple hunting spots is displayed (e.g., `Act 1 ❌ [Pending 1/2]`). Unlock overlay positions in Settings to drag it anywhere on screen. Supports an option to display exclusively in town so it never obscures combat fields.
-  * **Completion Criteria Toggle (Final Boss vs Terror Zone Favorites):** Freely toggle between two completion criteria in Settings:
-    * **Final Boss per Act (Default):** Completed upon reaching each Act's designated final boss area (Catacombs L4, Tal Rasha's Tomb/Chamber, Durance of Hate L3, Chaos Sanctuary, Throne of Destruction/Worldstone Chamber).
-    * **Terror Zone Favorites Integration:** Completed when all favorite hunting grounds checked for that specific Act are visited (e.g., if only The Pit and Cathedral are checked in Act 1, visiting both completes Act 1 without needing to visit Catacombs). Multi-level dungeon floors (Pit L1/L2, etc.) are hierarchically matched to their parent zones automatically, and Acts without any favorites configured will safely fallback to the final boss.
-  * **Target Area Arrival & Departure TTS Voice Alerts (Unified Control):** Reaching a criteria hunting area announces completion and lists remaining targets (e.g., "Act 4 cleared. Remaining: Act 2") via natural TTS and on-screen popups, while warning if departing without full completion—all conveniently toggled under a single checkbox.
-  * **Unvisited Act Reminder on Town Return / Game Exit:** Returning to town from combat or exiting the game with unvisited target Acts triggers a voice reminder (e.g., "Act 2 has not been visited yet."), ensuring you never leave games with unused Worldstone acts.
+**<a href="https://rank.d2rduo.com" target="_blank" rel="noopener noreferrer">🏆 Open Live Farming Ranking Web Dashboard — rank.d2rduo.com</a>**
 
-### <a id="feature-timer-en"></a>5. ⏱️ Speedrun Timer
-* 🔄 **Game Enter/Exit Auto-Sync:**
-  * **Auto Start & Lap Recording:** When enabled in the Settings -> Timer tab, the timer automatically starts upon entering a game and stops/records your lap time upon exit. Seamlessly tracks consecutive runs without touching manual hotkeys.
-  * **Pause while in Town:** Automatically pauses the timer while in town, starting when entering hunting grounds and pausing upon town return. Accurately benchmark pure field and boss combat clear times.
-* 📊 **Record Comparison:** Optimized for measuring clear time variations due to equipment swaps or build changes. It intuitively displays the time difference (+/-) from the previous run using color coding.
-* 📌 **Real-time Statistics:** Provides a clean, fixed-size UI that displays your current elapsed time alongside runs, average clear time, and your best record.
+Anonymously aggregates your in-game farming activity (runs, hunting time, Heralds, and drops) so you can view live community standings and area metas from an in-game mini HUD or the web dashboard.
 
-### <a id="feature-snapshot-en"></a>6. 📷 Gear & Skill Build Snapshot Manager
-* 🛡️ **Comprehensive Slot-by-Slot Capture:** Manage and capture your entire build setup by individual slots — Character Gear (12 slots: Helm, Armor, Main/Swap Weapons & Shields, Gloves, Belt, Boots, Amulet, Rings 1 & 2), Mercenary Gear (3 slots: Helm, Armor, Weapon), Charms, and Character Stats & Skill Trees (Tabs 1–4).
-* ⚡ **Smart Auto & Drag Capture Modes:**
-  * **⚡ Auto Capture:** Click 'Auto' on any slot, hover over the item in-game, and press **`Space`** to automatically detect and cleanly crop the item tooltip. (Cancel: `ESC`)
-  * **⌨ Drag Capture:** Click 'Drag' on any slot and press **`Space`** to open the drag selection window to manually capture any screen region. (Cancel: `ESC`)
-* 📜 **Dynamic Custom Charms:** Add, name, and manage unlimited custom charm slots (e.g., Sunder Charms, Hellfire Torch, Annihilus, Small Charms).
-* 🔍 **OCR Item Dictionary & Traderie Sync:** Click the `🔍` button on any captured gear/charm card to instantly recognize item stats via OCR, search in the DUO Item Dictionary, and check live market prices on Traderie with a single click.
-* 🖼️ **Clean Batch Image Compositing & 1-Click Clipboard Copy:**
-  * **🛡️ Merge Gear & Charms:** Automatically combines character gear, mercenary setup, and charms into a single clean 3-column vertical image.
-  * **🌟 Merge Full Build:** Merges your entire setup — gear, mercenary, charms, stats, and skill trees — into one comprehensive build snapshot image.
-  * **📋 Copy to Clipboard:** In addition to the final merged image, **individual slot images (via the zoom preview dialog)** can also be copied directly to your clipboard with one click for effortless sharing (`Ctrl` + `V`) in Discord and gaming communities.
-* 📂 **Individual File Saving & Multi-Build Management:**
-  * **Direct Folder Access:** Click the **`📂 Open Folder`** button to view and manage individual captured image files (`.png`) saved cleanly for each slot.
-  * **Multi-Build Management & Zoom Viewer:** Create, clone, rename, and search multiple build setups. Click any card thumbnail to open a high-resolution viewer with smooth mouse drag panning.
+* **🔒 Opt-In by Default & Strict Anonymity:** Disabled by default—nothing is shared until you enable participation and set a nickname in `⚙️ Settings ➔ General ➔ 🏆 Live Ranking Settings`. No personal info, Battle.net accounts, or IPs are collected, and 4-axis filters (`DLC: RotW·LoD` × `Mode: SC·HC` × `Season: Ladder·Standard` × `Region: Global·Regional`) are supported.
+* **🖥️ In-Game Live Ranking Mini HUD:** Separates Row 1 **`[ME]`** (live rank/percentile, dry streak, session runs/Heralds) and Row 2 **`[LIVE]`** (24h totals, hot/fastest areas, recent drops) in a fixed-width, smooth-scrolling overlay.
+* **🌐 Community Web Dashboard (4 Sections · 4 Languages):**
+  * **Today's Sanctuary Pulse:** 24h valid runs/hunt time, average high-drop pace, High Rune count, live drop feed with stat tooltips, Season First Bloods, and Unclaimed Grails
+  * **Sanctuary Farming Rankings (24h / 7d):** Farming Kings (runs & hunt time), Heralds per Hour, and top S+/S drops
+  * **Area Meta & Efficiency Analytics:** Weekly/season/live popular areas, top High Rune & High Drop spots, and Herald efficiency spots
+  * **Luck vs. Pain Rankings:** Fastest Jackpot, Miracle Odds, Dry Streak King, Anti-Perfect S-Tier Hall of Fame, and Ethereal S-Tier Tragedies
+  * **Personal Highlight Share Link:** Use **`🔗 Copy My Link`** to share a URL highlighting your row; rank badges also sync into your Daily Farming Report card.
+* **🛡️ Fair Counting & Resilience:** Counts only automatically recognized drops, auto-pauses when multiple untargeted D2R windows are detected, and keeps all local features running smoothly during server maintenance.
 
-### <a id="feature-relay-en"></a>7. 📋 Relay Game Name OCR Capture & Copy
-* ⚡ **1-Click High-Speed Game Name OCR & Copy (Auto +1 Increment Supported):**
-  * During sequential relay runs (e.g., Baal-01, Chaos-02, Cow-03), press the hotkey (`Shift` + `C`) to instantly scan the top-right game name area via OCR and copy the room name directly to your clipboard.
-  * **Auto-Increment Ending Number (+1):** Enable **`Increment ending number (+1) when copying`** in Settings to automatically increment the trailing number before copying (e.g., `baal-09` ➔ `baal-10`), letting you simply paste (`Ctrl` + `V`) in the lobby for seamless consecutive runs.
-  * An on-screen toast alert confirms the copied name (e.g., `Game Name Copied : Cow-02`) so you can visually verify the exact room name captured.
-* 🎯 **Interactive Mouse Drag Area Selection:**
-  * In Settings -> **[📍 Area Settings]** -> **[Game Name OCR Region]**, click **`🎯 Select New Area with Mouse`** to easily calibrate the OCR detection box to match your display resolution and custom UI scaling by dragging directly on the game screen.
-  * One-click reset restores the default recommended region (top-right 25% width, 8% height) at any time.
-* 🎛️ **Pixel-Level Coordinate Tuning & Live Preview:**
-  * Fine-tune the detection box using X, Y, W, and H spinboxes, and visualize the scanning boundary via the real-time semi-transparent preview overlay.
-* ⌨️ **Full Hotkey Customization:**
-  * Customize the hotkey to any key combination (default: `Shift` + `C`), or quickly reset (`↺`) or disable (`✖`) it via the dedicated UI controls.
+### <a id="feature-tz-en"></a>2. 😈 Terror Zone & DClone Tracker
+Tracks upcoming Terror Zones (TZ) and regional Diablo Clone progression in real time directly on your screen.
 
-### <a id="feature-report-en"></a>8. 📊 Daily Farming Report & Live Farming Mini HUD
-* ⏱️ **Live Session Farming Mini HUD (`⏱️ Farming HUD`):**
-  * **Real-Time In-Game Farming Dashboard:** A compact, draggable overlay that displays your current session's hunting pace, Terror Zone Herald encounters, and top drops right on the game screen without opening separate windows.
-  * **Row 1 — Top 2 Hunting Areas, Live Field Timer & Herald Counter:**
-    * **Hierarchical Area Consolidation for Multi-Level & Sub-Dungeons:** Multi-floor dungeons and sub-areas—such as Forgotten Tower (Tower Cellar L1–5), The Pit (L1–2), Catacombs (L1–4), Durance of Hate (L1–3), Worldstone Keep (L1–3 + Throne/Chamber), and Tal Rasha's Tombs (7 Tombs + Duriel's Lair)—are **automatically grouped and tracked under their primary parent hunting zone** (e.g., 'Forgotten Tower', 'Pit', 'Worldstone Keep'). Transitions between dungeon floors do not fragment your run count or clear times, tracking the entire clear as a single unified run with true average times and active timers.
-    * Tracks your **Top 2 most-farmed areas** in the current session with **completed run counts (`12`)**, **average clear times (`01:38`)**, and a **live elapsed timer (`⏱00:45`)** while actively farming in a field (displays `🏰 Waiting in Town` before your first run, and stacks 2+ areas vertically to keep horizontal width compact).
-    * Displays a live session **Terror Zone Herald counter (`👾 Total (Stage 5)`)** on the right.
-  * **Row 2 — High-Value Drop Highlights (Equipment & Runes Separated):**
-    * Highlights your **Top 2 high-tier session drops (`[S+]`, `[S]`, `[A]`)**, visually separated into **Equipment (`🏆 Shako (S)`)** and **Runes (`🔶 Jah x1`)** with tier-colored chips. Automatically collapses into a slim 1-row bar when no major drops have been logged yet.
-  * **1-Click Toggle & Customization:** Toggle anytime via the **`[⏱️ Farming HUD]`** button in Settings (**[General]**, **[📍 Area Settings]**, or **[📈 Region Stats]** tabs) or via a **custom hotkey**. Supports font size scaling (`12px`–`36px`), drag positioning, auto-hide in lobby, and OBS Stream Overlay capture.
-* 📈 **Comprehensive Farming Infographic Card (Daily Farming Report):**
-  * Automatically aggregates your farming data over Today, Yesterday, Last 3 Days, or Last 7 Days into a sleek, Diablo-themed high-resolution infographic card image.
-  * Accessible anytime via the system tray right-click menu **[📊 Daily Farming Report]**, the buttons in Settings (**[General]** / **[📈 Region Stats]** tabs), or your custom hotkey.
-* ⏱️ **Accurate Hunting & Lap Analytics:**
-  * Accurately isolates town downtime to measure **pure field combat time**, **total runs**, and **average clear times**.
-  * Visualizes your most visited zones and clear times via clean horizontal ratio bars highlighting your Top 7 farming spots.
-* 🎁 **Loot Value Tiers & Terror Zone Herald Summary:**
-  * Automatically evaluates scanned (`Ctrl + T`) items and assigns **`[S+]`, `[S]`, `[A]`, `[B]`, `[C]` Tier Badges** based on base rarity (High Runes, top Uniques, Sets, elite Bases) and roll perfection.
-  * Toggle between **`[🏆 By Value]`** and **`[⏱️ By Time]`** sorting to highlight your most valuable drops (Jah/Ber runes, Shako, Griffon's Eye, perfect rolls) right at the top of the report card.
-  * Displays roll quality badges such as **`👑 Perfect (100%)`** and **`🟢 Top`** with key variable stats, and supports 1-click drop deletion (🗑️) to clean up duplicate/test scans.
-  * Displays Terror Zone Herald encounters across all stages (1–5), highlighting Stage 5 Terror Herald spawns.
-* 📋 **1-Click Clipboard Copy & Image Export:**
-  * Click **[📋 Copy Image to Clipboard]** to immediately copy the full report image to your clipboard for effortless pasting (`Ctrl` + `V`) into Discord, forums, and gaming communities.
-  * Export clean PNG files anytime with **[💾 Save Image to File]** for archiving.
+* **🎯 Smart Favorite Alerts:** Notifies you with blinking text and sound both when a favorite zone is discovered and 5 minutes before it begins.
+* **🗺️ Town-Progression Area Ordering:** Favorite zone lists are ordered by Act town progression for fast selection.
+* **🔔 DClone Alerts & Spawn Detection:** Supports LoD/RotW selection and triggers audio/TTS alerts on stage changes, boost polling, or unexpected stage resets.
 
-### <a id="feature-planner-en"></a>9. 🏃 Run Planner & In-Game Progress HUD (Area & Act Targets, Real-time Gauge)
-![Run Planner Target Progress HUD Screen](/images/run_planner_hud_eng.png)
-* 🎯 **Tailored Area, Act & Herald Targets:**
-  * Configure custom target run counts (`1`–`9,999` runs) across all major hunting zones (ordered by act town progression), acts (Act 1 through Act 5), and **`👾 Terror Zone Herald Target`**.
-  * **Real-Time Smart Search & Quick Act Filters:** Supports instant multilingual keyword search and Act quick-filter buttons (`[ALL]`, `[Act 1]`–`[Act 5]`), alongside a **`[✓] Show Selected Only`** toggle and 1-click **`[Deselect All]`** to manage complex farming routines in seconds.
-  * **Mutually Exclusive Parent & Sub-Dungeon Selection:** Prevents duplicate selection between parent areas and their sub-dungeons when `Consolidate Sub-Dungeons` is active.
-* 🏰 **Hierarchical Multi-Level & Sub-Dungeon Consolidation:**
-  * **`Consolidate Sub-Dungeons` Option (Default ON):** Multi-level dungeons (Forgotten Tower L1–5, The Pit L1–2, Catacombs L1–4, Worldstone Keep L1–3 + Throne) and secondary sub-areas (Frozen River, Drifter Cavern, etc.) are unified into their parent hunting zones, counting and timing the run as one seamless clear.
-* ⏱️ **Continuous Hunting Time Accumulation (Until Game Exit):**
-  * Teleporting back to town to stash/repair or transitioning between dungeon floors in the same game session will never reset your hunting timer. Field time accumulates continuously until you exit the game, yielding true 1-run clear benchmarks.
-* 🖥️ **Live In-Game Progress HUD Overlay:**
-  * **Visual Progress Bar & Analytics:** Visualizes your target goal completion rate (%) with a sleek progress bar gauge, displaying your last lap time, running average time, +/- delta difference, and a live field stopwatch.
-  * **Herald Mini Badge & Multi-Target Priority:** When multiple targets (Area, Act, Herald) are configured, the HUD prioritizes display based on your active context and can show a **`Herald Mini Badge (👾)`** in Row 1.
-  * **Focus View ↔ Full Target List View Toggle:** Automatically highlights the currently active hunting area or act in a compact **Focus View**, and lets you expand the overlay into a comprehensive **Full Target List View** on the fly with a single hotkey press.
-  * **Full Customization:** Adjust HUD width (`320`–`500px`), font size (`12`–`20px`), progress bar visibility, and +/- delta display. Fully draggable to any screen position.
-* 🔄 **Safe Progress Reset & WeakAuras-Style Code Sharing:**
-  * Safely reset completed run counts and lap history without losing your configured target counts via 1-click reset (`🗑️`).
-  * Easily export and import your Run Planner targets and HUD appearance via lightweight WeakAuras-style compressed text codes (`!DUO:1:...`).
-* 🚪 **Effortless Access:** Access anytime from the Settings window (**[General]** tab), system tray right-click menu (**[🏃 Run Planner & HUD]**), or your custom global hotkeys.
+### <a id="feature-item-en"></a>3. 📖 In-Game Item Search Dictionary
+Search items, run OCR Traderie price checks, calculate drop rates & best areas, simulate gambling, and track Chronicle materials without leaving the game.
 
-### <a id="feature-obs-en"></a>10. 📺 OBS Studio Streaming Support & UI Convenience
-* 🎥 **Dedicated OBS Stream Overlay (Window Capture):**
-  * Enable **`OBS Stream Capture`** in Settings to register a dedicated `DUO - Stream Overlay` window for OBS Studio **[Window Capture]**.
-  * All active overlays (Terror Zone, Uber Diablo, Buff Timers, etc.) are rendered 1:1 onto a dedicated canvas, providing a smooth, flicker-free stream overlay.
-  * **Standard Mode (Windows 11 Recommended — WGC Transparent Capture):**
-    1. Enable **`OBS Stream Capture`** in DUO Settings.
-    2. Add a **[Window Capture]** source in OBS Studio ➔ Window: **`[DUO.exe]: DUO - Stream Overlay`**, Capture Method: **`Windows 10 (1903 and up)`**. *(No extra filter required; maintains output even when alt-tabbed.)*
-  * **Windows 10 Compat Mode (BitBlt + Color Key):**
-    * Use this if OBS WGC capture on Windows 10 shows an empty overlay or if overlays disappear in-game.
-    1. Enable **`OBS Stream Capture`** in DUO Settings ➔ check **`↳ Win10 Compat Mode (BitBlt + Color Key)`**.
-    2. Add a **[Window Capture]** source in OBS Studio ➔ Window: **`[DUO.exe]: DUO - Stream Overlay`**, Capture Method: **`BitBlt (Windows 7 and up)`**.
-    3. Right-click the OBS source ➔ **[Filters]** ➔ add **[Color Key]** ➔ set Key Color Type to **`Magenta`**.
-    *(Keeps standard overlays visible on your game screen while the `#FF00FF` chroma-key canvas stays behind D2R without obstructing your view.)*
-* 🖱️ **Click-through:** Mouse clicks pass right through the overlay, ensuring uninterrupted gameplay.
-* 🛡️ **Administrator Privilege Detection & 1-Click Relaunch Helper:** When Diablo II is running with administrator privileges (e.g., multi-loader), DUO automatically detects it and displays a prompt dialog. Click the **[Restart as Administrator]** button to elevate and restart DUO in one click without manually hunting down shortcuts.
-* 💬 **Smart Chat Hotkey Block:** Opening the chat window with `Enter` safely disables overlay hotkeys (buffs, item search) to prevent misclicks and accidental triggers.
-* 🔔 **Smart Item Display Reminder:** If you use the 'Toggle Item Display' option in-game and forget to turn it on after joining a room (especially with loot filters), a helpful reminder message will appear at the top of the screen.
-* 🔄 **Free Layout & Auto-Update:** Drag and drop panels anywhere. Enjoy seamless background updates with a simple 1-click update button.
+* **🔍 Flexible Multi-Keyword Search:** Combine English/Korean names, base items, runes, and common aliases (e.g., `Shako`, `HotO`) separated by spaces.
+* **🤖 Auto Item OCR & Traderie Integration (Win11 Only):**
+  * Hover-scan tooltips (`Ctrl` + `T`) or drag-capture (`Ctrl` + `R`) to auto-fill variable stats and open **Live Market Search** or **Quick Listing** pages.
+  * Automatically identifies specific bases on broad category items (e.g., Boots/Gloves), calculates customizable search ranges (`±%`, `±Val`), and evaluates roll quality.
+* **⬆️ Base Upgrade Preview & Armor Weight:** Preview Normal/Exceptional/Elite upgrades (Level, Str/Dex requirements, Defense, Damage) synced with Ethereal status, alongside `Light`/`Medium`/`Heavy` armor badges.
+* **💾 Instant Drop DB Logging:** Automatically records OCR drops (or 1-click Rune/Key/Essence quick chips & `Ctrl` + `Enter`), smartly attributes town-scanned drops to your last hunting area, and integrates with the **[History]** drawer and **[Region Stats]** tab.
+* **📑 4 Built-In Dictionary Views:**
 
-### <a id="feature-share-en"></a>11. 🔗 Settings Sharing, Backup & Reset (WeakAuras-Style Code Sharing)
-Share your custom overlay layouts and buff profiles effortlessly on Discord, forums, or community boards using lightweight WeakAuras-style compressed text codes (`!DUO:1:...`), and import other players' setups with a single click.
+| Tab | Capabilities |
+| :--- | :--- |
+| **`📋 Item Info`** | Item stats, per-piece Set bonuses, upgrade preview, and Traderie search/listing |
+| **`🎯 Drops & Best Areas`** | Real-time rankings by Char Lvl, MF, Players, TZ, and Herald (incl. RotW), plus per-run odds and estimated clear times *(integrates your clear times & right-click overrides)* |
+| **`🎲 Gamble`** | Roll cost, 1:N odds, budget simulator, and key affix unlock % with Edge/Gheed's discounts (up to 30%) |
+| **`📜 Chronicle`** | Runeword collection progress, aggregated missing runes & socketed bases, click-to-filter, and 1-click completion |
 
-* 📤 **Simple Code Generation & Export (.duo files):**
-  * Open Settings (`Ctrl + Shift + S`) ➔ **Common Settings** ➔ click **[🔗 Settings Share, Backup & Reset]**.
-  * Choose exactly which categories to include—select from 17 modular sections such as Display/Fonts, Global Hotkeys, TZ/Uber Overlays, Monster OCR, Session HUD, Run Planner HUD Options, Run Planner Target Runs (Areas & Acts), Buff Overlay options, Buff Skill Profiles, and coordinate layouts.
-  * Click **[📋 Generate Share Code & Copy]** to copy the code to your clipboard instantly, or save it as a standalone `.duo` / `.txt` file via **[💾 Save to File]**.
-  * ⚠️ **Zero-Leak Security & Privacy Guarantee:** Private information such as your personal **API Token**, game window target process, favorite items, chronicle drop logs, and custom-captured images are strictly excluded from export. Only verified built-in HD skill preset icons are shared, preventing malicious file exploits.
-* 📥 **1-Click Import with Live Diff Preview:**
-  * Paste a share code or load a `.duo` file to instantly view the author's screen resolution, game aspect ratio, and contained settings.
-  * **Pre-Apply Diff Preview:** Review all incoming changes in detail (e.g., new buff profiles, changed keys) before applying them.
-  * **Smart Resolution Scaling:** Automatically scales overlay coordinates to match your monitor's display resolution and aspect ratio (16:9, 16:10, 21:9 ultrawide, etc.), with an option to keep original coordinates intact.
-  * **Duplicate Profile Protection:** If an imported buff profile shares the same name as an existing profile, DUO safely appends a suffix (e.g., `Profile_1`) rather than overwriting your custom profiles.
-* ⏪ **Safety Net: Automatic Pre-Backups & 1-Click Undo / Restore:**
-  * Before any import or reset action is performed, DUO automatically creates a safety backup (`pre_import`, `pre_reset`, `pre_factory`).
-  * If you dislike an imported layout or make a mistake, simply switch to the **[Backup / Undo]** tab and restore your previous configuration with a single click.
-  * Up to 20 rotated backups are archived in `data/config_backups/` with timestamps and reasons, and you can also create named manual backups anytime.
-* 🔄 **Flexible Settings Reset (Selective & Factory Reset):**
-  * **Selective Category Reset:** Revert specific sections (e.g., hotkeys, buff display styles) back to factory defaults without affecting the rest of your preferences.
-  * **Full Factory Reset:** Cleanly restore the entire overlay to its fresh install state while preserving your personal API token and item history.
+### <a id="feature-compare-en"></a>4. ⚖️ Item Shift Compare Overlay
+Hold **`Shift`** over an item in-game to display a clean 2-column **Gain / Loss** summary card comparing it against your equipped gear. *(Win11 Only)*
 
-### <a id="feature-ammo-en"></a>12. 🏹 Low Ammo / Arrow Alert
-Alerts you visually and audibly during bow/crossbow gameplay whenever your remaining arrows or bolts fall below your configured threshold.
-* ⚙️ **Prerequisite & Location:**
-  * Requires the D2R in-game option **`[Gameplay > User Interface > Show Ammo on Skills]`** to be enabled.
-  * Can be toggled globally ON/OFF in DUO **Settings (`Ctrl + Shift + S`) ➔ Game Detection** tab (bottom-left).
-* 🎯 **Square Skill Icon Capture & Anti-False-Positive Matching (Red-Tint Invariant):**
-  * Capture your primary bow/crossbow skill icon inside a square box. Before reading numbers, DUO verifies **central artwork structural similarity** so weapon swaps or switching to another skill will never trigger false alerts.
-  * Similarity matching is invariant to D2R's red town tint on combat skills, and OCR targets only the **upper-left ammo counter** to ignore bottom skill damage overlays (e.g., `1109-4452`) and right-side hotkey labels.
-* 🔢 **Custom Threshold & Configurable Repeat Interval:**
-  * Customize your low-ammo threshold (default `100 or less`), detection interval (default `0.5s`), and repeat alert interval (default `10s`, or `0` for `Off (Once)`).
-  * Automatically clears active alerts once your ammo is restocked above the threshold.
-* 🔔 **3 Independently Toggleable Alert Modes:**
-  * **Popup Alert:** Blinking popup banner showing remaining ammo and threshold.
-  * **Center Screen Alert:** Non-activating, click-through warning card at the upper center of the game window showing your captured skill icon, remaining count, and pulsing red border.
-  * **Sound Alert:** Choose any `.mp3` / `.wav` file from `sounds/` with adjustable volume.
-* 🛠️ **Easy Calibration Tools:** Includes **`📷 Capture Skill Icon`**, **`👁️ Preview`**, **`🔍 Test`** (live similarity % and ammo count check), and **`↺ Reset`** buttons.
+* **📊 Two-Column Diff in Exact Tooltip Order:** Displays **`▲ Gain / Added`** (left) and **`▼ Loss / Removed`** (right) keeping the exact top-to-bottom order of in-game tooltips.
+* **🔥 Total Resist & 🎯 Effective AR Rows:** Automatically summarizes 4-element Total Resistance differences and multi-axis Attack Rating comparisons (AR, Dex/Stats, %AR, -% Target Defense, ITD).
+* **🔁 3-Pane Target Cycling (`Ctrl`) & View Toggle (`Alt`):** Press `Ctrl` when 3 tooltips appear (Rings 1/2, Weapon/Off-hand) to switch targets, and `Alt` to toggle Compact vs. Detailed view.
+* **🛡️ Loot Filter Compatible & Smart Placement:** Works across 4 languages (`ko`, `en`, `zh-tw`, `zh-cn`) with custom skins/filters, placing a click-through card in open screen space with OBS support.
 
-### <a id="feature-compare-en"></a>13. ⚖️ Item Shift Compare Overlay
-Holding **`Shift`** over an item in-game triggers Diablo II: Resurrected's side-by-side comparison tooltips—DUO automatically scans those tooltips via Windows 11 OneOCR and renders an instant **Gain / Loss summary card** in open screen space.
-* ⏱️ **Activation & Settings (`⚙️ Settings ➔ Game Detection` Tab):**
-  * **Hold `Shift` over an item** for the configured delay (`0.4`–`3.0s`, default `1.0s`) to display the comparison overlay; releasing `Shift` or moving off the item hides it immediately.
-  * Configure **Enable/Disable**, **`Shift` Hold Time**, default **Detail Level** (**`Compact`** / **`Detailed`**), and **Font Size (`10`–`18px`)** under **`⚖️ Item Shift Compare Overlay`**.
-* 📊 **Two-Column Diff Summary in Exact In-Game Tooltip Order:**
-  * Splits differences into **`▲ Gain / Added`** (left) and **`▼ Loss / Removed`** (right) with delta/transition values (`▲ +10% (20% → 30%)`, `▼ -15`) and semantic colors by stat type (Resistances, FCR/IAS/FRW speeds, Life/Mana Leech, Skills, etc.).
-  * Options stay in the **exact top-to-bottom order shown on the actual item tooltips** for effortless side-by-side verification, and **all diff rows are shown without fixed row truncation** whenever screen height permits. *(Falls back to `... and N more stats` only on very small vertical resolutions to prevent clipping off-screen.)*
-* 🔥 **4-Element Total Resistance Comparison (`Total Resist` Row):**
-  * Displays a dedicated summary bar below the gain/loss columns comparing the **4-element resistance total** (Fire + Cold + Lightning + Poison, with `All Resistances × 4`, including negative resist penalties—e.g. `▲ Total Resist: +5% (+55% → +60%)`).
-  * Also shows equal-sum cross-element swaps (`= Total Resist: 0%`), while automatically hiding redundant cases such as `All Resist vs All Resist`, single same-element comparisons (`Fire vs Fire`), or identical resistance profiles. *(Excludes Paladin resist skills, Maximum Resist, Enemy Resist reduction, and Magic Resist.)*
-* 🎯 **Effective Attack Rating Comparison (`Effective AR` Row):**
-  * Evaluates 4 accuracy axes together—**Flat AR equivalent** (`Attack Rating + (Dexterity + All Attributes) × 5`, class-independent delta with level-scaled values included automatically), **`+% Bonus to Attack Rating`**, **`-% Target Defense`**, and **`Ignore Target's Defense (Non-Boss)`**.
-  * Shows **`▲`** / **`▼`** when one item strictly dominates across all changed axes, **`=`** on equal totals with different stat compositions, and **`⇄`** with per-axis gain/loss coloring when axes trade off (zero guesswork—e.g. `▲ Effective AR: +25 (+75 → +100)`, `⇄ Effective AR: -50 (+100 → +50) · Bonus +20% · +ITD (Non-Boss)`).
-  * Automatically stays hidden when neither item has a direct AR stat (preventing noise on caster gear with only Dex/All Attributes), for single same-stat comparisons (`AR vs AR`), or when profiles are identical. *(Excludes Required Dexterity and Demon/Undead-only AR.)*
-* 🔁 **Smart 3-Pane Slot Rules & Live `Ctrl` / `Alt` Switching:**
-  * When **3 tooltips** are detected (2-handed weapons, 1H + off-hand, or Rings 1 & 2), DUO applies slot-aware defaults and lets you press **`Ctrl`** while the card is visible to cycle targets (Ring 1 ↔ Ring 2, individual ↔ combined). *(Single-equip slots such as Armor and Amulet stay in direct 1:1 comparison.)*
-  * Press **`Alt`** anytime while the overlay is open to toggle between **`Compact`** (key combat stats) and **`Detailed`** (including requirements, local enhanced defense/damage %, sockets, and durability).
-* 🛡️ **Loot Filter & Skin Noise Filtering + Smart Open-Space Placement:**
-  * Uses the official D2R stat whitelist and UI/stash/skin badge filtering across **4 languages (`ko`, `en`, `zh-tw`, `zh-cn`)** so custom loot filters or skin headers don't pollute diff results.
-  * Automatically positions the non-activating, click-through card in open screen space (**above → right → below → left**) avoiding tooltips and your cursor, with full **OBS Studio Stream Overlay** support.
+### <a id="feature-buff-en"></a>5. 🛡️ Custom Buff Overlay
+Monitor buff durations, timed summons, traps, and charges so you never miss a recast.
 
-### <a id="feature-ranking-en"></a>14. 🏆 Live Farming Ranking & Community Web Dashboard
-Anonymously aggregates your in-game farming activity (runs, pure hunt time, Heralds, and drops) so you can track live community standings and area metas right from an in-game mini HUD or the web dashboard.
-* 🔒 **Opt-In by Default (OFF) & Strict Anonymity (`⚙️ Settings ➔ General ➔ 🏆 Live Ranking Settings`):**
-  * **Disabled by default (Opt-in):** Nothing is uploaded until you explicitly enable participation and apply a nickname.
-  * Zero personal data, Battle.net accounts, or IPs are collected. A random local UUID (`%LocalAppData%\DUO\ranking_identity.json`) is HMAC-hashed server-side into an anonymous public ID (`pub_...`), and is strictly excluded from settings share codes and `.zip` backups.
-  * Includes real-time nickname validation (2–16 chars, blocking profanity, URLs, and reserved staff names), region selector (`Asia`/`Americas`/`Europe`), and **4-axis filtering (`DLC: RotW·LoD` × `Mode: SC·HC` × `Season: Ladder·Standard` × `Region: Global·Regional`)**.
-* 🖥️ **In-Game Live Ranking Mini HUD (`Show In-Game Live Ranking Mini HUD`):**
-  * **2-Row Independent Overlay:** Row 1 **`[ME]`** shows your live rank/percentile badge, dry streak, session runs/Heralds, and sync status (`⏳`/`✓`); Row 2 **`[LIVE]`** cycles server highlights every `4`–`15s` (24h runs/high runes/Heralds, 2h/24h hot area, fastest RotW Herald area, First Blood, Anti-Perfect, Dry King, and recent drops).
-  * **Fixed Width & Smooth Marquee Sliding:** Keeps a consistent horizontal width so changing ticker messages never wobble the overlay, smoothly scrolling longer lines instead of truncating information.
-  * Supports font size scaling (`11`–`24p`), configurable slide intervals, drag positioning, **OBS Studio Stream Overlay** capture, and reads cached snapshots with zero extra API calls.
-* 🌐 **Community Web Dashboard (`🌐 Web Rank` / 4 Sections · 4-Language UI):**
-  * **1) Today's Sanctuary Pulse ("Am I the only one dry?"):** 24h valid runs and pure hunt time, average high-drop pace (`1 every N runs`), High Rune counter (`Vex`–`Zod`), live recent drop feed (hover/tap for D2R-style stat tooltips rendered in pure CSS with zero Blizzard game assets), Season First Bloods, and Unclaimed Grails.
-  * **2) Farming Rankings (24h / Weekly 7d):** Farming Kings (runs & hunt time across RotW/LoD), Heralds per Hour (RotW), and top S+/S drops.
-  * **3) Area Meta & Efficiency Analytics (Weekly 7d / Season / Live):** Popular areas (run share %, avg clear time, week-over-week trends & Top-3 shifts), High Rune spots (`/h`), High Drop spots (`/h` & `/100 runs`), and Herald Efficiency spots (RotW: Heralds/h, avg spawn time, Stage 5 %).
-  * **4) Luck vs. Pain Rankings:** Fastest Jackpot (fewest runs before drop), Miracle Odds (`1:5,000+`), Dry Streak King (24h/7d longest dry runs), Anti-Perfect S-Tier Hall of Fame (Full OCR verified `≤10%` roll), and Ethereal S-Tier Tragedies.
-  * **`#me=pub_...` Highlight & Localization:** Click **`🔗 Copy My Link`** to copy a shareable URL highlighting your own row, switch between 4 UI languages (`ko`, `en`, `zh-tw`, `zh-cn`), and access language-matched official documentation and community links.
-* 📊 **Daily Farming Report Integration:** Automatically displays your live rank/percentile title badge (`Herald Slayer #N`, `Farming King #N`, `Dry King #N`, `Top X%`) and provides a 1-click copy link to your web ranking highlight.
-* 🛡️ **Fairness Guards, Multi-Client Safety & Local Fallback:**
-  * Only unmodified `ocr_auto` drops count (manual/edited items are excluded), backed by a 20s local delete-cancel buffer, 30-minute duplicate item fingerprint cooldown, and rune rescan debouncing.
-  * **Multi-Client Auto-Pause:** Automatically pauses uploads when 2+ D2R windows are running without a specific target window configured to prevent cross-window data corruption.
-  * **Stale-While-Empty & Circuit Breaker:** Supplements sparse feeds with conditional A-tier drops (without polluting high-drop metrics) and retains the last valid snapshot across quiet 24h windows. On rate limits or server maintenance, a 30-minute circuit breaker gracefully falls back to local mode without interrupting any core DUO features.
+* **⚡ 61 Built-In HD Icons & 1-Click Presets:** Covers all 8 classes plus universal buffs (CTA Battle Command/Orders, Enchant), alongside custom screen-region capture.
+* **⌨️ Dual Hotkeys, Mouse Wheel & Gamepad Support:** Bind primary and secondary hotkeys per skill using keyboard, mouse buttons/wheel, or native gamepad buttons (incl. `LT` combos).
+* **🎯 Multi-Client Target Window & Exclusive Groups:** Restrict triggers to a specific D2R window when multi-boxing, and group mutually exclusive buffs (`G1`–`G5`) so activating one cancels others in the same group.
+* **🚨 Center Countdown & Smart Reset:** Flashes critical buffs in the center of your screen before expiry, auto-resets on game enter/exit, and ignores menu-closing keys.
+
+### <a id="feature-ammo-en"></a>6. 🏹 Low Ammo / Arrow Alert
+Alerts you visually and audibly when arrows or bolts drop below your chosen threshold during bow/crossbow play. *(Win11 Only · Requires D2R `Show Ammo on Skills` enabled)*
+
+* **🎯 Accurate Skill Icon Matching:** Captures your primary bow/crossbow skill icon and reads only the ammo counter without false alerts on weapon swaps or in town.
+* **🔔 3 Alert Modes & Custom Thresholds:** Customize threshold (default `100`), check/repeat intervals, and toggle Popup, Center Warning Card, or custom Sound alerts.
+
+### <a id="feature-tracker-en"></a>7. 🗺️ Region, Monster & Worldstone Tracking
+Tracks hunting area stay times, dangerous monster modifiers, Terror Zone Heralds, and Worldstone Act progress.
+
+* **🗣️ Stay-Time Stats & TTS Voice Alerts:** Announces previous area clear times via popup and TTS audio upon transition, and shows exit mini guide maps for fixed-layout zones. *(Supports per-client Target Window selection in Multi-Client setups)*
+* **👁️ Monster Attribute & 👑 Herald Counter (Win11 Only):** Scans configured monster modifiers across all classes and tracks Terror Zone Herald encounters (Stages 1–5) with a compact banner and session counter.
+* **💎 Worldstone Terror Zone Mini HUD (Win11 Only):** Detects active Worldstone Acts from the minimap, tracks completion (Final Boss or TZ Favorites), and gives TTS reminders if leaving unvisited Acts behind.
+
+### <a id="feature-report-en"></a>8. 📊 Daily Farming Report & Live Mini HUD
+Keep track of your session pace and share polished daily/weekly farming summaries.
+
+* **⏱️ Live Session Farming Mini HUD:** Consolidates multi-level dungeons into parent areas to show your Top 2 zones (runs, avg time, live timer), Herald counter, and `[S+]`/`[S]`/`[A]` drops & High Runes on screen.
+* **📈 Daily Farming Report Card:** Aggregates Today / 3-Day / 7-Day pure hunt time, total runs, Top 7 areas, and loot roll quality/tier badges into a high-resolution card with 1-click clipboard copy and PNG export.
+
+### <a id="feature-planner-en"></a>9. 🏃 Run Planner & In-Game Progress HUD
+Set target run counts by area, Act, or Herald and monitor completion right on your screen.
+
+* **🎯 Custom Targets & Sub-Dungeon Consolidation:** Filter/search areas across Acts 1–5 and consolidate multi-level dungeons into unified runs that accumulate pure hunting time until you exit the game.
+* **🖥️ Focus View ↔ Full List View:** Shows a compact progress gauge (%, last/avg lap, +/- delta) for your current zone and expands to the full target list via hotkey.
+
+### <a id="feature-timer-en"></a>10. ⏱️ Speedrun Timer
+Benchmark gear upgrades and build tweaks with automatic run timing.
+
+* **🔄 Game Auto-Sync & Pause in Town:** Automatically starts on game entry, pauses while in town (optional), and saves lap times on exit.
+* **📊 Run-over-Run Comparison:** Displays +/- delta vs. your previous run alongside run count, average, and best record in a compact fixed UI.
+
+### <a id="feature-snapshot-en"></a>11. 📷 Gear & Skill Build Snapshot Manager
+Capture your character setup slot-by-slot and combine everything into a single shareable build image.
+
+* **🛡️ Auto & Drag Slot Capture:** Capture 12 gear slots, 3 mercenary slots, custom charms, stats, and skill trees using `Space`-triggered tooltip auto-capture or manual drag.
+* **🖼️ 1-Click Composite & Dictionary Lookup:** Merge gear/charms or your entire build into one card for instant clipboard sharing (`Ctrl` + `V`), or click `🔍` on any captured item to check Traderie prices.
+
+### <a id="feature-relay-en"></a>12. 📋 Relay Game Name Capture & Copy
+Quickly copy sequential game names during Baal, Chaos, or Cow relay runs. *(Win11 Only)*
+
+* **⚡ 1-Click OCR & Auto `+1` Increment:** Press `Shift` + `C` to copy the room name to clipboard—with an optional **`+1` trailing number increment** (`baal-09` ➔ `baal-10`) for effortless lobby pasting.
+* **🎯 Custom Region & Hotkey:** Calibrate the top-right capture box by mouse drag or pixel coordinates with live preview.
+
+### <a id="feature-share-en"></a>13. 🔗 Settings Sharing, Backup & Reset
+Export and import layouts, hotkeys, buff profiles, and Run Planner targets via WeakAuras-style share codes or `.duo` files.
+
+* **📤 Modular Export & Zero-Leak Privacy:** Pick any of 17 setting categories to share; your personal **API Key (Token)**, game window targets, favorites, and drop history are strictly excluded.
+* **📥 Diff Preview & Smart Resolution Scaling:** Preview incoming changes before applying and automatically scale overlay coordinates to match your monitor resolution/aspect ratio.
+* **⏪ Automatic Pre-Backup & 1-Click Undo:** Automatically archives up to 20 backups before imports or resets so you can revert safely anytime.
+
+### <a id="feature-obs-en"></a>14. 📺 OBS Studio Streaming & UI Convenience
+Stream cleanly with a dedicated overlay canvas and smooth in-game ergonomics.
+
+* **🎥 Dedicated OBS Window Capture (`DUO - Stream Overlay`):**
+  * **Windows 11 Standard Mode:** Enable **`OBS Stream Capture`** in Settings ➔ add OBS **[Window Capture]** for `[DUO.exe]: DUO - Stream Overlay` with Capture Method **`Windows 10 (1903 and up)`** for filter-free transparency.
+  * **Windows 10 Compat Mode:** Check **`↳ Win10 Compat Mode (BitBlt + Color Key)`** ➔ use **`BitBlt (Windows 7 and up)`** in OBS and apply a **`Magenta`** **[Color Key]** filter.
+* **🛡️ Built-In QoL:** Click-through overlays, 1-click administrator relaunch helper, automatic hotkey blocking while chatting (`Enter`), item-display reminder, drag layout, and 1-click auto-update.
 
 
 
 ---
 
 ## <a id="custom-tips-en"></a>💡 Custom Tips
-* **Open Install Folder:** Right-click the DUO icon in the system tray (bottom right) and select **`📂 Open Install Folder`** to instantly access the directory. Use this convenient feature for the customizations below!
-* **Custom Fonts:** Place your font files inside the `fonts` folder located in the install folder, and they will be available for selection in the settings.
-* **Custom Alert Sounds:** Place your desired audio files (`.wav`, `.mp3`) inside the `sounds` folder to use them as custom alerts.
-* **Settings & Profile Sharing:** Click the **[🔗 Settings Share, Backup & Reset]** button in the Settings window to easily share your setup and buff profiles via WeakAuras-style share codes or undo changes anytime.
-* **Profile Sharing & Backup:** Copy the `profiles` folder within the install directory to easily back up your custom buff profiles or share them with others.
-* **Build Snapshot Backup & Sharing:** You can back up or share individual build folders inside the `builds` directory to keep or transfer your captured gear setups and composite images.
+* **Open Install Folder:** Right-click the DUO tray icon ➔ **`📂 Open Install Folder`** for quick access.
+* **Custom Fonts & Sounds:** Drop font files into `fonts/` or `.wav`/`.mp3` files into `sounds/` to select them in Settings.
+* **Backup & Sharing:** Use **`[🔗 Settings Share, Backup & Reset]`** in Settings, or copy the `profiles/` and `builds/` folders directly.
 
 ---
 
 ## <a id="files-en"></a>📂 File & Folder Descriptions
 
-Structure inside your installation directory (`C:\Users\<YourUsername>\AppData\Local\Programs\D2R Utility Overlay`):
+Key user files and directories inside `%LocalAppData%\Programs\D2R Utility Overlay`. *(Do not delete bundled `.json` data files required by the app.)*
 
 | File / Folder | Description |
 | :--- | :--- |
-| `DUO.exe` | Main executable file. |
-| `d2r_stats.db` | SQLite database storing your region statistics, item drop history, and ranking upload queue (`ranking_outbox`). |
-| `act_map.json` | ⚠️ Essential TZ area level and Act data (Do not delete). |
-| `area.json` | ⚠️ Essential TZ translation data (Do not delete). |
-| `d2r_overlay_config.json` | Auto-saved user preferences. |
-| `data/config_backups/` | Folder where auto/manual setting backup archives (`.zip`) are safely stored (up to 20 rotated backups). |
-| `data/ammo_skill_icon.png` | Captured primary skill icon template image used for Low Ammo / Arrow detection. |
-| `profiles/` | Folder containing your captured buff icons and `skills.json`. |
-| `builds/` | Folder containing gear/skill screenshots and build configuration data (`build_info.json`) per build. |
-| `sounds/` | Place your custom `.mp3` or `.wav` files here for buff and low ammo alerts. |
-| `item/data/` | Database files used for the item search dictionary. |
-| `fonts/` | Default built-in fonts. You can add your own font files here. |
-| `models/` | Folder where OCR modules required for all recognition features (items, monster attributes, areas, etc.) are stored. |
-| `assets\skill_icons\` | Built-in HD skill icons across all 8 classes and preset metadata (`buff_presets.json`) for the Buff Overlay. |
-| `assets\guides\` | Images used for displaying the mini guide map. |
-| `log/` | Folder where operational logs (`.log`) and debug/capture images are stored. |
+| `DUO.exe` | Main executable file |
+| `d2r_overlay_config.json` | Saved user preferences |
+| `d2r_stats.db` | Local SQLite database for region stats and item drop history |
+| `data/config_backups/` | Automatic and manual setting backup archives (up to 20 rotated) |
+| `profiles/` | Custom buff profiles and captured skill icons |
+| `builds/` | Build snapshot images and gear/skill setup data |
+| `sounds/` | Custom `.mp3` / `.wav` alert sounds |
+| `fonts/` | Custom user fonts |
+| `log/` | Operational logs (`.log`) and debug captures |
 
-> **🏆 Anonymous Ranking Identity File:** Your random UUID file for live ranking participation (`%LocalAppData%\DUO\ranking_identity.json`) is stored outside the install directory so it is never leaked in settings shares/backups and persists across updates.
+> **📝 Log Files:** Right-click the tray icon ➔ **`📁 Open Log Folder`** to access `log/`. Attaching `app_debug.log` or `ocr_debug.log` when reporting issues helps diagnose problems quickly.
 
-> **📝 Log Files (`.log`)**
-> Log files and debug/capture images are organized inside the `log/` folder. You can easily open this folder anytime by right-clicking the system tray icon and selecting **"📁 Open Log Folder"**.
-> These files record the operational status of the program. When a file's size grows, it is automatically backed up with a `_backup` suffix (e.g., `app_debug_backup.log`), while the latest information is continuously written to the `.log` file. **If you encounter any issues, providing the log files and debug images inside the `log/` folder when submitting an issue will enable much faster and more accurate analysis.**
-> * `app_debug.log` : Default overarching log file.
-> * `api_usage.log` : d2tzinfo data request logs (Terror Zone, DClone).
-> * `ocr_debug.log` : Text recognition (OCR) operation logs.
-> * `area_debug.log` : Region name recognition operation logs.
-> * `monster_debug.log` : Monster recognition operation logs.
+> **⚖️ Third-Party Notices & Licenses**
+> * This program dynamically links **PySide6**, licensed under LGPLv3.
+> * On-screen text recognition (OCR) features interface with the Windows 11 Snipping Tool OCR engine.
 
 ---
 
-> **⚖️ Third-Party Notices & Licenses:**
-> * This program dynamically links **PySide6**, which is licensed under LGPLv3. 
-> * On-screen text recognition (OCR) features interface with the Windows 11 built-in Snipping Tool OneOCR engine module.
-
----
-
-## <a id="environment-en"></a>💻 Tested Environment & Troubleshooting / FAQ
+## <a id="environment-en"></a>💻 Tested Environment & FAQ
 
 * **OS:** Windows 11 Pro 26H2 (64-bit)
 * **Display:** 2560x1440 (QHD)
-* **Game:** Diablo 2: Resurrected (Recommended: Fullscreen Mode)
-* **Build:** Python 3.12 (PySide6)
+* **Game:** Diablo 2: Resurrected *(Fullscreen Mode recommended)*
 
-### <a id="edge-download-en"></a>1. 🌐 Microsoft Edge "is not commonly downloaded" Warning
-If Microsoft Edge or Windows SmartScreen blocks the download, it is simply because the file is newly released and has not yet built up a download reputation history with Microsoft. It is safe to bypass.
-1. Open the Edge download list (`Ctrl` + `J`).
-2. Click the **three dots (...)** next to the blocked file and select **[Keep]**.
-3. In the pop-up warning, click **[Show more]** and then select **[Keep anyway]** to complete the download.
-*(Easy Explanation: This is a preventative warning triggered because the software is from an independent developer. The file is safe, so you can confidently click 'Keep anyway' to proceed.)*
+### <a id="edge-download-en"></a>1. 🌐 Microsoft Edge Download Warning
+If Edge or SmartScreen flags the download as "not commonly downloaded," it is simply because the release has not yet built up download volume.
+1. Open Edge Downloads (`Ctrl` + `J`).
+2. Click **`...`** next to the file ➔ **[Keep]**.
+3. Click **[Show more]** ➔ **[Keep anyway]** to complete the download.
 
 ---
 
-### <a id="oled-hdr-en"></a>2. 🖥️ For OLED / HDR Users (Tooltip Auto-Detection Issues)
-If you are playing on a high-resolution OLED/HDR monitor and the automatic item detection consistently fails, it might be due to Windows HDR screen capture distortion making the item tooltip background too transparent for the OCR to read. 
-
-As a potential workaround, try going to your **D2R In-game Settings -> Game Play -> Accessibility -> and enable "Large Font Mode"**. This setting may increase the tooltip's background opacity, which could significantly improve the text recognition contrast. While this has proven helpful for some users, please note that results may vary depending on your specific display configuration.
-*(Easy Explanation: Due to how HDR rendering works, captured screenshots can sometimes make the item description background too see-through, blending the text into the game world. Enabling Large Font Mode thickens and darkens the background, making it much easier for the program to scan the text clearly.)*
+### <a id="oled-hdr-en"></a>2. 🖥️ OLED / HDR Tooltip OCR Issues
+On OLED/HDR displays, Windows screen capture can render item tooltip backgrounds too transparent for reliable OCR.
+* Try enabling **D2R Settings ➔ Gameplay ➔ Accessibility ➔ Large Font Mode** to darken tooltip backgrounds and improve text contrast.
 
 ---
 
-### <a id="ocr-trouble-en"></a>3. ✂️ OCR (Text Recognition: Items, Monster Attributes, etc.) Not Working (Snipping Tool Troubleshooting)
-All on-screen text recognition (OCR) features in DUO—including **Auto Item Recognition** (`Ctrl`+`R`, `Ctrl`+`T`), **Item Shift Compare**, **Relay Game Name Capture** (`Shift`+`C`), **Monster Attribute Detection**, **Area Entrance Detection**, and **Build Snapshot Gear OCR**—share and rely on the modern Windows 11 Snipping Tool OCR engine.
+### <a id="ocr-trouble-en"></a>3. ✂️ OCR Recognition Not Working
+All OCR features (Item Auto-OCR, Shift Compare, Relay Game Name, Monster/Worldstone detection) rely on the **Windows 11 Snipping Tool (Snip & Sketch)** OCR engine.
 
-> 💡 **App Name Note:** Depending on your Microsoft Store region and system environment, this app may be named **'Snipping Tool'** or **'Snip & Sketch'** (Korean: 캡처 도구 / 캡처 및 스케치). Both refer to the exact same application, so keep this in mind when searching or uninstalling.
+Even on a fresh Windows 11 install, an older bundled Snipping Tool lacking OCR may be installed without showing an Update button in Microsoft Store. **Uninstall and reinstall** to fix it:
+1. **Uninstall:** Right-click **Start** ➔ **[Installed apps]** ➔ find **Snipping Tool** (or **Snip & Sketch**) ➔ **`...` ➔ [Uninstall]**.
+2. **Reinstall:** Reinstall the latest version from **Microsoft Store** or via the <a href="https://support.microsoft.com/en-us/windows/uninstall-and-reinstall-paint-and-snipping-tool-d21261f8-1c3a-4776-9262-2d34928b1962" target="_blank" rel="noopener noreferrer">Microsoft Snipping Tool reinstall guide</a>.
+3. **Verify:** Relaunch DUO and test OCR recognition.
 
-#### ❓ Why Text Recognition Fails Even on a Fresh/Clean Windows 11 Install
-* **Early Bundled Version Lacks OCR:** Even after a fresh clean install of Windows 11, or when PowerShell reports version 11, the pre-installed version bundled with Windows is often an **early build from before Microsoft introduced the OCR (text actions/extraction) engine**. (A specific modern build of Snipping Tool is required for the OCR engine to function.)
-* **No "Update" Option in Microsoft Store:** When an older pre-installed version is already registered in the system, the Microsoft Store page often only displays an **[Open]** button instead of an **[Update]** button, preventing it from updating automatically.
-* **The Solution:** You **must completely uninstall the existing app first**, and then reinstall it from the Microsoft Store. This forces the Store to deliver the newest build containing the full OCR engine.
-
-#### 💡 Quickest & Recommended Solution: Uninstall and Reinstall from Microsoft Store
-When recognition errors occur, uninstalling the existing app and reinstalling it from the Store will immediately resolve the issue in nearly all cases without needing complex configuration.
-
-1. **Uninstall Existing App (Most Critical):**
-   * Right-click the Windows **[Start]** button -> open **[Installed apps]** (or Control Panel / Settings -> Apps -> Installed apps).
-   * Search for **'Snipping Tool'** or **'Snip & Sketch'** in the list.
-   * Click the **three dots (...)** button and select **[Uninstall]** to completely remove it from your system.
-2. **Reinstall Latest Version from Store:**
-   * Open the **Microsoft Store** app and search for **'Snipping Tool'** or **'Snip & Sketch'**, or visit the <a href="https://support.microsoft.com/en-us/windows/uninstall-and-reinstall-paint-and-snipping-tool-d21261f8-1c3a-4776-9262-2d34928b1962" target="_blank" rel="noopener noreferrer">Microsoft troubleshooting and download page</a> to download and install the latest version.
-3. **Restart DUO & Verify:**
-   * Once reinstalled, relaunch DUO and test if Item Recognition and Monster Attribute Detection work properly.
-
-#### 🔍 Reference: Check Snipping Tool Version via PowerShell
-If recognition still fails or you want to technically verify your installed Snipping Tool package, you can run the following check:
-1. Search for `PowerShell` in Windows search and open it.
-2. Enter the command:
-   ```powershell
-   (Get-AppxPackage -Name Microsoft.ScreenSketch).InstallLocation
-   ```
-3. **Review Output:**
-   * If the output path displays version 10 (e.g., `10.xxx...`) instead of 11, an outdated Windows 10 package is still present.
-   * Even if the path displays version 11, if recognition fails, it is an early build lacking OCR support or corrupted package files. Follow the **[Uninstall and Reinstall]** steps above.
-
-*(Easy Explanation: Even if you just cleanly installed Windows 11, the default Snipping Tool bundled with it may be an outdated version that cannot read text. Because the Microsoft Store won't show an "Update" button while the old version is installed, you must first uninstall 'Snipping Tool' (or 'Snip & Sketch') from [Installed apps] and then reinstall it from the Store to receive the latest OCR engine. The PowerShell command is only for secondary version reference.)*
+*(Reference: Running `(Get-AppxPackage -Name Microsoft.ScreenSketch).InstallLocation` in PowerShell shows `10.xxx` if an outdated Windows 10 package remains.)*
 
 ---
 
-### <a id="monster-ocr-en"></a>4. 👾 Auto Monster Attribute OCR / Detection Troubleshooting (FAQ)
-If the automatic monster attribute detection or popup/audio alert is not working properly, please review the following checklist:
-
-1. **Windows 11 OS & Snipping Tool Updates (Most Critical):**
-   * All screen text recognition (OCR) features in DUO—both Item Recognition and Monster Attribute Detection—share the Windows 11 Snipping Tool OCR engine. If monster attributes are not being detected at all, please refer to the **[✂️ 3. OCR Not Working (Snipping Tool Troubleshooting)]** section right above to uninstall and reinstall your Snipping Tool.
-2. **OCR Detection Area Settings:**
-   * Open Settings (`Ctrl` + `Shift` + `S`) -> **[👾 Monster OCR]** tab and verify that the detection region coordinates match your current display resolution and game layout.
-   * If necessary, click **`🎯 Select New Area with Mouse`** and drag across the top-center area of the screen where monster names and attributes appear to recalibrate coordinates.
-3. **Overlapping Text / Overlay Interference (Screen Capture Method):**
-   * If other text or overlay UI elements (such as Terror Zone info banners) overlap within the capture box, OCR accuracy may degrade.
-   * 💡 **Recommended Tip:** Set the **`Screen Capture Method`** to **`Capture Diablo Window Only`** in Settings. This captures only the clean game client window without any interference from external overlay layers. *(Note: On Windows 10, **`Capture Entire Screen`** is applied by default to prevent mouse/input lag and can be changed in Settings if needed.)*
-   * ⚠️ **Automatic Fallback Notice:** If window capture (WGC) fails due to system compatibility (OS version, graphics settings, etc.), DUO automatically falls back to **`Capture Entire Screen`** and notifies you via a toast alert. In that case, ensure overlays or popup windows do not overlap the recognition areas.
-4. **Required Attributes (`*`) & Min. Optional Attributes Setting:**
-   * In the attribute list, any attribute prefixed with an asterisk (`*`) (e.g. `*Demon`, `*Cursed`) is a **strictly required condition** that must match completely.
-   * If the **Min. Optional Attributes** count is set higher than what the monster actually has, the alert will not trigger. (Set it to `0` if you only want alerts triggered by required attributes).
-5. **All-Class Support & Attribute List / Interval Verification:**
-   * The previous Warlock-only buff profile restriction has been removed: Monster Attribute OCR and Herald alerts now operate across **all character class profiles** regardless of the active profile's class.
-   * If general monster attribute alerts are not triggering, verify that the **Attribute List** in Settings -> **[👾 Monster OCR]** is not empty and that the monster detection interval is not set to `0` (disabled).
-   * 💡 **Note (Herald Alerts & Terror Zone Condition):** Verify that the **[Terror Zone Herald Spawn Alert]** option is checked in Settings -> **[👾 Monster OCR]**. When the attribute list is empty and only Herald alerts are enabled, detection runs exclusively while inside an active Terror Zone.
-
-*(Easy Explanation: Make sure you are on Windows 11 with the capture region set to your screen, and try switching the capture method to 'Capture Diablo Window Only' to avoid overlay interference. Also check your required attributes (*), optional count, and ensure your attribute list or Herald alert option is enabled—it now works across all character classes!)*
+### <a id="monster-ocr-en"></a>4. 👾 Monster Attribute Detection Issues
+1. **Update Snipping Tool:** Follow [FAQ #3](#ocr-trouble-en) first if OCR fails altogether.
+2. **Verify Detection Area:** In **`Ctrl` + `Shift` + `S` ➔ [👾 Monster OCR]`**, use **`🎯 Select New Area with Mouse`** to align with the top-center monster name/attribute banner.
+3. **Avoid UI Overlap:** Set **`Screen Capture Method`** to **`Capture Diablo Window Only`** so overlays like Terror Zone banners do not interfere with OCR.
+4. **Check Filter Conditions:** Attributes prefixed with `*` are strictly required; lower **Min. Optional Attributes** if alerts never fire. Herald-only mode runs exclusively inside active Terror Zones.
 
 ---
 
-### <a id="multiloader-en"></a>5. 👥 Overlay Not Working When Using Multi-Loader (Run as Administrator & Multi-Client Target Windows)
-When using a multi-loader, the game is usually run with administrator privileges. In this case, you **must also run this overlay program (DUO) as an administrator** for it to work properly.
-* **💡 1-Click Relaunch Helper:** DUO automatically detects when D2R runs with administrator privileges and displays a **helpful prompt**. Simply click **`[Restart as Administrator]`** in the dialog to elevate and restart immediately via UAC.
-* To run manually, right-click the DUO desktop shortcut and select 'Run as administrator'. *(⚠️ Note: Avoid checking 'Run this program as an administrator' permanently under Properties ➔ Compatibility, as Windows UAC policy will block 'Run on Windows Startup' at boot. Use DUO's 1-click elevation button instead.)*
-* **💡 Tailored Multi-Client Buff & Game State/Area Tracking Targets:** When running multiple game clients (e.g., main char + buff barb), use the **[Target Window]** option in each skill's settings dialog as well as the **[Target Window]** selector in the **[📍 Area Settings]** tab. Designating specific clients ensures that buff hotkeys, game enter/exit triggers, and area stay-time tracking only operate on your intended character, eliminating cross-window conflicts and premature buff resets.
-* **💡 Game Title Bar Disappears When Using Multi-Loader (`Ctrl` + `T` Hotkey Conflict):**
-  * **Cause:** Certain Diablo 2 multi-loader programs have a built-in hotkey assigned to **`Ctrl` + `T` to toggle/hide the window title bar** in windowed mode.
-  * **Notice:** DUO **does not contain any feature or code to remove or alter the game window's title bar.** When you press DUO's default Item Tooltip Recognition hotkey (`Ctrl` + `T`), the multi-loader intercepts the same hotkey combination and toggles off the title bar.
-  * **Solution:**
-    1. Press **`Ctrl` + `T`** again to toggle the title bar back on via the multi-loader.
-    2. To prevent hotkey interference, open the **Item Search Dictionary (`Ctrl` + `F`) and rebind the Item Tooltip Recognition hotkey at the bottom-right** from `Ctrl` + `T` to another key combination (e.g., `Ctrl` + `G` or `Ctrl` + `E`).
-*(Easy Explanation: If the game is running with higher (administrator) privileges, the overlay app also needs the exact same privileges to display things on top of the game window and detect your hotkeys. DUO now detects this automatically and lets you relaunch with one click! Also, if your window title bar disappears, it is not caused by DUO, but by the multi-loader's own title bar toggle shortcut (Ctrl + T). Pressing Ctrl + T again will restore it, or you can change DUO's hotkey at the bottom of the Item Search window (Ctrl + F).)*
+### <a id="multiloader-en"></a>5. 👥 Multi-Loader Admin Privileges & Multi-Client Setup
+* **Matching Admin Privileges:** When D2R runs as administrator via multi-loader, DUO must also run as administrator. Click **`[Restart as Administrator]`** on DUO's automatic prompt to elevate in one click. *(Avoid permanently checking 'Run as administrator' in File Properties so Windows Startup auto-run still works.)*
+* **Multi-Client Target Window:** Assign **[Target Window]** in both individual buff settings and **[📍 Area Settings]** to your main client so secondary accounts never reset your main character's timers or skew stats.
+* **Disappearing Title Bar (`Ctrl` + `T` Conflict):** Some multi-loaders bind `Ctrl` + `T` to hide the window title bar. Press `Ctrl` + `T` again to restore it, and rebind DUO's tooltip scan hotkey at the bottom-right of Item Search (`Ctrl` + `F`) to avoid conflicts.
 
 ---
 
-### <a id="antivirus-en"></a>6. 🛡️ Security & False Positives (Antivirus Blocks/Deletions)
-This program uses the `keyboard` module to detect your in-game hotkeys. Although switching to a standard installer (`.exe`) distribution significantly reduces false positives, some antivirus software may still incorrectly flag and block its execution. 
-*(Easy Explanation: Intercepting keyboard input is a method frequently used by malicious programs, so it is a natural phenomenon for antivirus software to be suspicious and block it by default.)*
-
-> 🛡️ **VirusTotal Pre-scan Verification:** The distributed `DUO_Setup.exe` installer is thoroughly scanned against major antivirus engines to ensure clean execution and complete transparency. You can inspect the live results at <a href="https://www.virustotal.com/gui/file/d5290c41104092fff538bd566a402d8f83dc15fa4cb610c51ecc824d76864267" target="_blank" rel="noopener noreferrer">VirusTotal Scan Report (Click)</a>.
-
-If the program won't run or the shortcut does not work, please try the following steps:
-
-1. **Add to Exclusions (Recommended):** Add the installation folder (`C:\Users\<YourUsername>\AppData\Local\Programs\D2R Utility Overlay`) to your antivirus **exclusion/exception list**.
-2. **Keep the Default Path:** Installing the program in the default `AppData\Local` directory helps reduce false positives, as it is a standard system directory for application data. It is recommended not to change this path.
-3. **Disable Smart App Control:** If you are using Windows 11, you may need to turn off **Smart App Control** if it blocks execution.
-4. **Star the GitHub Repo:** Leaving a Star ⭐ on this GitHub repository helps build the software's reputation metric over time, which may help reduce false positives from reputation-based filters.
+### <a id="antivirus-en"></a>6. 🛡️ Antivirus False Positives
+Because DUO listens for global hotkeys, some antivirus engines may trigger false positives (e.g., `Program:Win32/Contebrew.A!ml`). Every release installer is verified on the <a href="https://www.virustotal.com/gui/file/d5290c41104092fff538bd566a402d8f83dc15fa4cb610c51ecc824d76864267" target="_blank" rel="noopener noreferrer">VirusTotal Scan Report</a>.
+1. Add `%LocalAppData%\Programs\D2R Utility Overlay` to your antivirus **exclusion list**.
+2. Keep the default `AppData\Local` installation path.
+3. On Windows 11, **Smart App Control** may need to be turned off if it blocks execution.
 
 ---
 
-### <a id="startup-trouble-en"></a>7. 🚀 "Run on Windows Startup" Not Working (Administrator Privileges & Task Manager FAQ)
-If DUO does not launch automatically when Windows boots even though **[Run on Windows Startup]** is enabled, please check the following causes and solutions:
-
-#### ❓ 1. Executable is Configured with "Run this program as an administrator" (Most Common)
-* **Cause**: Due to Windows UAC security architecture, Windows logon cannot display UAC prompts during startup. If an application is configured with **"Run this program as an administrator"** in its file Properties, **Windows silently drops/blocks it from launching at boot** without any warning.
-* **💡 Recommended Solution (Easiest & Best)**:
-  1. Right-click `DUO.exe` in `%LocalAppData%\Programs\D2R Utility Overlay\` (or its desktop shortcut) ➔ **[Properties]** ➔ **[Compatibility]** tab.
-  2. **Uncheck `[Run this program as an administrator]`**, then click Apply and OK.
-  3. Re-enable **[Run on Windows Startup]** in DUO Settings.
-  > **Q. D2R (or multi-loader) runs as admin. Will DUO still work if started with normal privileges?**  
-  > **A. Yes, absolutely!** DUO starts quietly in the system tray with normal privileges upon boot. When D2R is running with admin privileges, DUO automatically detects the permission mismatch and displays a **1-click `[Restart as Administrator]` prompt**. Simply click the button to elevate smoothly on-demand, giving you both boot automation and effortless admin integration.
-
-#### ❓ 2. Always Running as Admin on Boot via Windows Task Scheduler
-* If you want DUO to start as Administrator immediately upon boot without any prompts, use **Windows Task Scheduler** (the only official method supported by Windows to bypass UAC at startup):
-  1. Search for **Task Scheduler** in the Windows Start menu.
-  2. Click **Create Task** in the Actions panel on the right.
-  3. **General tab**: Name it `DUO` and check **`Run with highest privileges`**.
-  4. **Triggers tab**: Click New ➔ Begin the task: **`At log on`** ➔ Click OK.
-  5. **Actions tab**: Click New ➔ Action: `Start a program`, browse to `DUO.exe` (Default path: `C:\Users\<YourUsername>\AppData\Local\Programs\D2R Utility Overlay\DUO.exe`).
-  6. **Conditions tab**: Uncheck `Start the task only if the computer is on AC power` (recommended for laptops) ➔ Click OK to save.
-
-#### ❓ 3. Disabled in Windows Task Manager Startup Tab
-* **Cause**: If DUO was disabled in the Windows Task Manager Startup tab, Windows stores a disabled flag in the registry (`StartupApproved`) and skips it during boot.
-* **Solution**: Press `Ctrl + Shift + Esc` (Task Manager) ➔ **[Startup apps]** tab ➔ Locate **DUO** (or D2R Utility Overlay) ➔ If the status is 'Disabled', right-click and select **Enable**.
+### <a id="startup-trouble-en"></a>7. 🚀 Windows Startup Auto-Run Not Working
+1. **Uncheck "Run as administrator" (Most Common):** In `DUO.exe` **Properties ➔ Compatibility**, uncheck **`[Run this program as an administrator]`** and re-enable startup auto-run in DUO Settings. *(DUO will prompt for 1-click elevation whenever an admin D2R window is detected.)*
+2. **Always Launch as Admin at Boot:** Create a task in **Windows Task Scheduler** with **`Run with highest privileges`**, trigger **`At log on`**, and action starting `DUO.exe`.
+3. **Check Task Manager:** Press `Ctrl + Shift + Esc` ➔ **[Startup apps]** and ensure **DUO** is **Enabled**.
 
 ---
 
 ## <a id="support-en"></a>☕ Contact & Support
 
-### <a id="h3-en-7"></a>💡 Bug Reports & Feature Requests (Feedback)
-If you encounter any **bugs** or have ideas for **new features**, please feel free to let me know using the methods below!
-* **GitHub Issues (Recommended):** Please leave a post on the <a href="https://github.com/ggeonu-abi/D2RUO/issues" target="_blank" rel="noopener noreferrer">GitHub Issues page (Click)</a>.
-* **Email:** You can always send an email to `miabohoja1@gmail.com`.
+### <a id="h3-en-7"></a>💡 Bug Reports & Feature Requests
+* **GitHub Issues (Recommended):** <a href="https://github.com/ggeonu-abi/D2RUO/issues" target="_blank" rel="noopener noreferrer">Open an Issue</a>
+* **Email:** `miabohoja1@gmail.com`
 
-### <a id="h3-en-8"></a>☕ Support (Donation)
-**This program is 100% free to use for everyone!**
-However, if you found this tool helpful for your gameplay and wish to support its ongoing development, you can optionally buy the developer a coffee. Your support is always greatly appreciated!
+### <a id="h3-en-8"></a>☕ Support
+**DUO is 100% free for everyone.** If it makes your Sanctuary runs smoother, buying a coffee helps support ongoing updates!
 
 <a href='https://ko-fi.com/mrtunnelvision' target='_blank' rel='noopener noreferrer'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi2.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
