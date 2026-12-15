@@ -7,6 +7,17 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'DUO',
+      // --- AUTO-BRANDING-START ---
+      logo: { src: './src/assets/duo-logo.png', alt: 'DUO' },
+      favicon: '/favicon.ico',
+      head: [
+        { tag: 'link', attrs: { rel: 'icon', type: 'image/png', sizes: '1024x1024', href: '/duo-icon.png' } },
+        { tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/duo-og.jpg' } },
+        { tag: 'meta', attrs: { property: 'og:image', content: 'https://d2rduo.com/duo-og.jpg' } },
+        { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary' } },
+        { tag: 'meta', attrs: { name: 'twitter:image', content: 'https://d2rduo.com/duo-og.jpg' } },
+      ],
+      // --- AUTO-BRANDING-END ---
       
       locales: {
         root: {

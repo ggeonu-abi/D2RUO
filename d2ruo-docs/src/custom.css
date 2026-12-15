@@ -9,6 +9,11 @@ html[lang="ko"] .en-menu { display: none !important; }
   padding-left: 1.5rem !important; 
 }
 
+/* 헤더 로고 아이콘 비율 유지 */
+.site-title img {
+  flex-shrink: 0;
+}
+
 /* 📱 모바일 화면(50rem 이하) 상단 헤더 우측 메뉴(언어/테마) 강제 표시 */
 @media (max-width: 50rem) {
   /* 상단 헤더 영역(.right-group)을 숨기지 않고 다시 나타나게 함 */
