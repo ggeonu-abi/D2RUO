@@ -426,7 +426,7 @@ Windows 11 클린 설치 직후에도 구버전 번들이 탑재되어 있거나
 ---
 
 <div style="display: flex; align-items: center; flex-wrap: wrap;">
-  <span style="margin-right: 6px;"><a href="https://lifemoneyhub.com">D2RUO</a> © 2026 by <a href="https://lifemoneyhub.com">Vellen</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span>
+  <span style="margin-right: 6px;"><a href="https://d2rduo.com/">DUO (D2RUO)</a> © 2026 by Vellen is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span>
   <div style="display:flex; align-items:center; gap:2px; line-height:0;">
    <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="height: 1.2em; margin:0; display:block;">
    <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="height: 1.2em; margin:0; display:block;">
@@ -868,7 +868,7 @@ Because DUO listens for global hotkeys, some antivirus engines may trigger false
 ---
 
 <div style="display: flex; align-items: center; flex-wrap: wrap;">
-  <span style="margin-right: 6px;"><a href="https://lifemoneyhub.com">D2RUO</a> © 2026 by <a href="https://lifemoneyhub.com">Vellen</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span>
+  <span style="margin-right: 6px;"><a href="https://d2rduo.com/en/">DUO (D2RUO)</a> © 2026 by Vellen is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span>
   <div style="display:flex; align-items:center; gap:2px; line-height:0;">
    <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="height: 1.2em; margin:0; display:block;">
    <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="height: 1.2em; margin:0; display:block;">

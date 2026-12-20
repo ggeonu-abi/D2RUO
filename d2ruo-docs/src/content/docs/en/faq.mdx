@@ -1,0 +1,65 @@
+---
+title: "Tested Environment & FAQ"
+description: "Troubleshooting guide for download warnings, HDR/OLED tooltip OCR, multi-loader permissions, antivirus false positives, and startup auto-run."
+tableOfContents: true
+---
+
+## <a id="environment-en"></a>💻 Tested Environment & FAQ
+
+* **OS:** Windows 11 Pro 26H2 (64-bit)
+* **Display:** 2560x1440 (QHD)
+* **Game:** Diablo 2: Resurrected *(Fullscreen Mode recommended)*
+
+### <a id="edge-download-en"></a>1. 🌐 Microsoft Edge Download Warning
+If Edge or SmartScreen flags the download as "not commonly downloaded," it is simply because the release has not yet built up download volume.
+1. Open Edge Downloads (`Ctrl` + `J`).
+2. Click **`...`** next to the file ➔ **[Keep]**.
+3. Click **[Show more]** ➔ **[Keep anyway]** to complete the download.
+
+---
+
+### <a id="oled-hdr-en"></a>2. 🖥️ OLED / HDR Tooltip OCR Issues
+On OLED/HDR displays, Windows screen capture can render item tooltip backgrounds too transparent for reliable OCR.
+* Try enabling **D2R Settings ➔ Gameplay ➔ Accessibility ➔ Large Font Mode** to darken tooltip backgrounds and improve text contrast.
+
+---
+
+### <a id="ocr-trouble-en"></a>3. ✂️ OCR Recognition Not Working
+All OCR features (Item Auto-OCR, Shift Compare, Relay Game Name, Monster/Worldstone detection) rely on the **Windows 11 Snipping Tool (Snip & Sketch)** OCR engine.
+
+Even on a fresh Windows 11 install, an older bundled Snipping Tool lacking OCR may be installed without showing an Update button in Microsoft Store. **Uninstall and reinstall** to fix it:
+1. **Uninstall:** Right-click **Start** ➔ **[Installed apps]** ➔ find **Snipping Tool** (or **Snip & Sketch**) ➔ **`...` ➔ [Uninstall]**.
+2. **Reinstall:** Reinstall the latest version from **Microsoft Store** or via the <a href="https://support.microsoft.com/en-us/windows/uninstall-and-reinstall-paint-and-snipping-tool-d21261f8-1c3a-4776-9262-2d34928b1962" target="_blank" rel="noopener noreferrer">Microsoft Snipping Tool reinstall guide</a>.
+3. **Verify:** Relaunch DUO and test OCR recognition.
+
+*(Reference: Running `(Get-AppxPackage -Name Microsoft.ScreenSketch).InstallLocation` in PowerShell shows `10.xxx` if an outdated Windows 10 package remains.)*
+
+---
+
+### <a id="monster-ocr-en"></a>4. 👾 Monster Attribute Detection Issues
+1. **Update Snipping Tool:** Follow [FAQ #3](#ocr-trouble-en) first if OCR fails altogether.
+2. **Verify Detection Area:** In **`Ctrl` + `Shift` + `S` ➔ [👾 Monster OCR]`**, use **`🎯 Select New Area with Mouse`** to align with the top-center monster name/attribute banner.
+3. **Avoid UI Overlap:** Set **`Screen Capture Method`** to **`Capture Diablo Window Only`** so overlays like Terror Zone banners do not interfere with OCR.
+4. **Check Filter Conditions:** Attributes prefixed with `*` are strictly required; lower **Min. Optional Attributes** if alerts never fire. Herald-only mode runs exclusively inside active Terror Zones.
+
+---
+
+### <a id="multiloader-en"></a>5. 👥 Multi-Loader Admin Privileges & Multi-Client Setup
+* **Matching Admin Privileges:** When D2R runs as administrator via multi-loader, DUO must also run as administrator. Click **`[Restart as Administrator]`** on DUO's automatic prompt to elevate in one click. *(Avoid permanently checking 'Run as administrator' in File Properties so Windows Startup auto-run still works.)*
+* **Multi-Client Target Window:** Assign **[Target Window]** in both individual buff settings and **[📍 Area Settings]** to your main client so secondary accounts never reset your main character's timers or skew stats.
+* **Disappearing Title Bar (`Ctrl` + `T` Conflict):** Some multi-loaders bind `Ctrl` + `T` to hide the window title bar. Press `Ctrl` + `T` again to restore it, and rebind DUO's tooltip scan hotkey at the bottom-right of Item Search (`Ctrl` + `F`) to avoid conflicts.
+
+---
+
+### <a id="antivirus-en"></a>6. 🛡️ Antivirus False Positives
+Because DUO listens for global hotkeys, some antivirus engines may trigger false positives (e.g., `Program:Win32/Contebrew.A!ml`). Every release installer is verified on the <a href="https://www.virustotal.com/gui/file/d5290c41104092fff538bd566a402d8f83dc15fa4cb610c51ecc824d76864267" target="_blank" rel="noopener noreferrer">VirusTotal Scan Report</a>.
+1. Add `%LocalAppData%\Programs\D2R Utility Overlay` to your antivirus **exclusion list**.
+2. Keep the default `AppData\Local` installation path.
+3. On Windows 11, **Smart App Control** may need to be turned off if it blocks execution.
+
+---
+
+### <a id="startup-trouble-en"></a>7. 🚀 Windows Startup Auto-Run Not Working
+1. **Uncheck "Run as administrator" (Most Common):** In `DUO.exe` **Properties ➔ Compatibility**, uncheck **`[Run this program as an administrator]`** and re-enable startup auto-run in DUO Settings. *(DUO will prompt for 1-click elevation whenever an admin D2R window is detected.)*
+2. **Always Launch as Admin at Boot:** Create a task in **Windows Task Scheduler** with **`Run with highest privileges`**, trigger **`At log on`**, and action starting `DUO.exe`.
+3. **Check Task Manager:** Press `Ctrl + Shift + Esc` ➔ **[Startup apps]** and ensure **DUO** is **Enabled**.

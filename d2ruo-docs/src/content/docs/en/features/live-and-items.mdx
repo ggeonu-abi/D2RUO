@@ -1,0 +1,72 @@
+---
+title: "Live Rankings, TZ & Item Tools"
+description: "Live farming rankings, Terror Zone and DClone tracking, in-game item search, and Shift item comparison."
+tableOfContents: true
+---
+
+## <a id="features-en"></a>Feature Overview
+
+| Category | Features Included |
+| :--- | :--- |
+| **Live Info & Rankings** | [1. Live Farming Ranking & Web Dashboard](#feature-ranking-en) · [2. Terror Zone & DClone Tracker](#feature-tz-en) |
+| **Item Analysis** | [3. In-Game Item Search Dictionary](#feature-item-en) · [4. Item Shift Compare Overlay](#feature-compare-en) |
+| **Combat HUDs** | [5. Custom Buff Overlay](/en/features/combat-and-farming/#feature-buff-en) · [6. Low Ammo / Arrow Alert](/en/features/combat-and-farming/#feature-ammo-en) · [7. Region, Monster & Worldstone Tracking](/en/features/combat-and-farming/#feature-tracker-en) |
+| **Farming & Reports** | [8. Daily Farming Report & Live Mini HUD](/en/features/combat-and-farming/#feature-report-en) · [9. Run Planner & Progress HUD](/en/features/combat-and-farming/#feature-planner-en) · [10. Speedrun Timer](/en/features/combat-and-farming/#feature-timer-en) |
+| **Utilities & Streaming** | [11. Build Snapshot Manager](/en/features/utilities-and-streaming/#feature-snapshot-en) · [12. Relay Game Name Copy](/en/features/utilities-and-streaming/#feature-relay-en) · [13. Settings Sharing & Backup](/en/features/utilities-and-streaming/#feature-share-en) · [14. OBS Studio Streaming](/en/features/utilities-and-streaming/#feature-obs-en) |
+
+---
+
+## <a id="feature-ranking-en"></a>1. 🏆 Live Farming Ranking & Web Dashboard
+
+**<a href="https://rank.d2rduo.com" target="_blank" rel="noopener noreferrer">🏆 Open Live Farming Ranking Web Dashboard — rank.d2rduo.com</a>**
+
+Anonymously aggregates your in-game farming activity (runs, hunting time, Heralds, and drops) so you can view live community standings and area metas from an in-game mini HUD or the web dashboard.
+
+* **🔒 Opt-In by Default & Strict Anonymity:** Disabled by default—nothing is shared until you enable participation and set a nickname in `⚙️ Settings ➔ General ➔ 🏆 Live Ranking Settings`. No personal info, Battle.net accounts, or IPs are collected, and 4-axis filters (`DLC: RotW·LoD` × `Mode: SC·HC` × `Season: Ladder·Standard` × `Region: Global·Regional`) are supported.
+* **🖥️ In-Game Live Ranking Mini HUD:** Separates Row 1 **`[ME]`** (live rank/percentile, dry streak, session runs/Heralds) and Row 2 **`[LIVE]`** (24h totals, hot/fastest areas, recent drops) in a fixed-width, smooth-scrolling overlay.
+* **🌐 Community Web Dashboard (4 Sections · 4 Languages):**
+  * **Today's Sanctuary Pulse:** 24h valid runs/hunt time, average high-drop pace, High Rune count, live drop feed with stat tooltips, Season First Bloods, and Unclaimed Grails
+  * **Sanctuary Farming Rankings (24h / 7d):** Farming Kings (runs & hunt time), Heralds per Hour, and top S+/S drops
+  * **Area Meta & Efficiency Analytics:** Weekly/season/live popular areas, top High Rune & High Drop spots, and Herald efficiency spots
+  * **Luck vs. Pain Rankings:** Fastest Jackpot, Miracle Odds, Dry Streak King, Anti-Perfect S-Tier Hall of Fame, and Ethereal S-Tier Tragedies
+  * **Personal Highlight Share Link:** Use **`🔗 Copy My Link`** to share a URL highlighting your row; rank badges also sync into your Daily Farming Report card.
+* **🛡️ Fair Counting & Resilience:** Counts only automatically recognized drops, auto-pauses when multiple untargeted D2R windows are detected, and keeps all local features running smoothly during server maintenance.
+
+---
+
+## <a id="feature-tz-en"></a>2. 😈 Terror Zone & DClone Tracker
+Tracks upcoming Terror Zones (TZ) and regional Diablo Clone progression in real time directly on your screen.
+
+* **🎯 Smart Favorite Alerts:** Notifies you with blinking text and sound both when a favorite zone is discovered and 5 minutes before it begins.
+* **🗺️ Town-Progression Area Ordering:** Favorite zone lists are ordered by Act town progression for fast selection.
+* **🔔 DClone Alerts & Spawn Detection:** Supports LoD/RotW selection and triggers audio/TTS alerts on stage changes, boost polling, or unexpected stage resets.
+
+---
+
+## <a id="feature-item-en"></a>3. 📖 In-Game Item Search Dictionary
+Search items, run OCR Traderie price checks, calculate drop rates & best areas, simulate gambling, and track Chronicle materials without leaving the game.
+
+* **🔍 Flexible Multi-Keyword Search:** Combine English/Korean names, base items, runes, and common aliases (e.g., `Shako`, `HotO`) separated by spaces.
+* **🤖 Auto Item OCR & Traderie Integration (Win11 Only):**
+  * Hover-scan tooltips (`Ctrl` + `T`) or drag-capture (`Ctrl` + `R`) to auto-fill variable stats and open **Live Market Search** or **Quick Listing** pages.
+  * Automatically identifies specific bases on broad category items (e.g., Boots/Gloves), calculates customizable search ranges (`±%`, `±Val`), and evaluates roll quality.
+* **⬆️ Base Upgrade Preview & Armor Weight:** Preview Normal/Exceptional/Elite upgrades (Level, Str/Dex requirements, Defense, Damage) synced with Ethereal status, alongside `Light`/`Medium`/`Heavy` armor badges.
+* **💾 Instant Drop DB Logging:** Automatically records OCR drops (or 1-click Rune/Key/Essence quick chips & `Ctrl` + `Enter`), smartly attributes town-scanned drops to your last hunting area, and integrates with the **[History]** drawer and **[Region Stats]** tab.
+* **📑 4 Built-In Dictionary Views:**
+
+| Tab | Capabilities |
+| :--- | :--- |
+| **`📋 Item Info`** | Item stats, per-piece Set bonuses, upgrade preview, and Traderie search/listing |
+| **`🎯 Drops & Best Areas`** | Real-time rankings by Char Lvl, MF, Players, TZ, and Herald (incl. RotW), plus per-run odds and estimated clear times *(integrates your clear times & right-click overrides)* |
+| **`🎲 Gamble`** | Roll cost, 1:N odds, budget simulator, and key affix unlock % with Edge/Gheed's discounts (up to 30%) |
+| **`📜 Chronicle`** | Runeword collection progress, aggregated missing runes & socketed bases, click-to-filter, and 1-click completion |
+
+---
+
+## <a id="feature-compare-en"></a>4. ⚖️ Item Shift Compare Overlay
+Hold **`Shift`** over an item in-game to display a clean 2-column **Gain / Loss** summary card comparing it against your equipped gear. *(Win11 Only)*
+
+* **📊 Two-Column Diff in Exact Tooltip Order:** Displays **`▲ Gain / Added`** (left) and **`▼ Loss / Removed`** (right) keeping the exact top-to-bottom order of in-game tooltips.
+* **🔥 Total Resist & 🎯 Effective AR Rows:** Automatically summarizes 4-element Total Resistance differences and multi-axis Attack Rating comparisons (AR, Dex/Stats, %AR, -% Target Defense, ITD).
+* **🔁 3-Pane Target Cycling (`Ctrl`) & View Toggle (`Alt`):** Press `Ctrl` when 3 tooltips appear (Rings 1/2, Weapon/Off-hand) to switch targets, and `Alt` to toggle Compact vs. Detailed view.
+* **🛡️ Loot Filter Compatible & Smart Placement:** Works across 4 languages (`ko`, `en`, `zh-tw`, `zh-cn`) with custom skins/filters, placing a click-through card in open screen space with OBS support.

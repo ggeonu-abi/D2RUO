@@ -1,0 +1,83 @@
+---
+title: "Privacy Policy"
+description: "Privacy Policy covering d2rduo.com, the DUO desktop app, and rank.d2rduo.com, including cookies, third-party services, and user rights."
+tableOfContents: true
+---
+
+**Effective Date:** 2026-12-20
+
+This Privacy Policy explains how information is processed across the **DUO Official Documentation Site (<a href="https://d2rduo.com">https://d2rduo.com</a>)**, the **DUO Desktop Application**, and the **DUO Live Sanctuary Farming Rankings Dashboard (<a href="https://rank.d2rduo.com" target="_blank" rel="noopener noreferrer">https://rank.d2rduo.com</a>)** (collectively, the "Service").
+
+---
+
+## 1. Overview
+
+Both `d2rduo.com` and `rank.d2rduo.com` are public documentation and statistics websites accessible free of charge without account registration.
+
+We minimize data collection and do not require or collect real names, passwords, payment details, or Battle.net credentials.
+
+---
+
+## 2. Desktop App Local Operation & Information We Process
+
+### DUO Desktop Application (Local-First Design)
+* **Screen Capture & OCR Only:** DUO does not read or modify game client memory (RAM) or game files. It operates solely via screen capture and OCR.
+* **Local Storage on Your PC:** Buff profiles, settings (`d2r_overlay_config.json`), regional and drop statistics (`d2r_stats.db`), and build snapshots are stored locally on your device.
+* **Opt-In Ranking Upload:** Live ranking upload is **OFF by default**. Anonymous farming metrics are transmitted only when you explicitly enable participation and apply a nickname inside the app settings.
+
+### Information Processed
+* **Opt-In DUO App Telemetry:** Anonymous public record ID (`pub_...`), optional nickname, DLC/mode/season/region tags, and aggregated hunting run, hunt time, Herald, and high-drop statistics
+* **Community Interactions (`rank.d2rduo.com`):** Item tier proposals, magic/rare suggestions, and web Agree/Disagree or upvote reactions (including anonymized hash/token checks to prevent duplicate voting)
+* **Security & Access Metadata:** Standard request metadata processed for abuse prevention, DDoS protection, rate limiting, and service availability
+
+---
+
+## 3. Browser Local Storage (`localStorage`) & Cookies
+
+Instead of user login sessions, the Service stores convenience preferences locally in your browser's `localStorage`:
+
+* **`d2rduo.com`:** Basic UI preferences such as selected documentation theme (dark/light)
+* **`rank.d2rduo.com`:** Preferred display language (`duo_rank_lang`), public record ID manually entered for lookup (`duo_rank_me`), filter collapse state, and local tier-proposal reaction state
+
+This information remains on your device and can be cleared at any time via your browser's site data settings.
+
+---
+
+## 4. Third-Party Services, Analytics & Advertising Cookies
+
+The Service uses or integrates with the following third-party providers for analytics, advertising, security, and game schedule feeds:
+
+* **Google Analytics 4 (GA4):** Uses cookies to measure aggregate traffic and page usage. You can opt out using the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics Opt-out Browser Add-on</a>.
+* **Google AdSense:** Third-party vendors, including Google, may use cookies to serve ads based on a user's prior visits to this website or other websites. You may opt out of personalized advertising by visiting <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>, or opt out of a third-party vendor's use of cookies for personalized advertising by visiting <a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>.
+* **Cloudflare & Cloudflare Turnstile:** Provides static asset delivery, DDoS protection, and bot verification for interactive actions (such as tier proposal reactions). See the <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare Privacy Policy</a> for details.
+* **d2tz.info:** Used to fetch Terror Zone (TZ) and Uber Diablo (Diablo Clone) schedules. The web dashboard queries d2tz.info server-side only without sending visitor personal data; the desktop app connects directly using the personal API Key (Token) you configure.
+
+---
+
+## 5. Data Retention & Automatic Purging
+
+Aggregated anonymous telemetry stored in the `rank.d2rduo.com` server database (Cloudflare D1) is automatically purged on fixed schedules:
+
+* **Hourly raw buckets & batch deduplication keys:** Purged roughly 25 hours after daily rollup
+* **Individual drop events:** Retained for 7 days, then deleted
+* **Daily user summary stats:** Retained for 14 days, then deleted
+* **Daily area meta stats:** Retained for 90 days, then deleted
+* **Season First Bloods & tier proposals/votes:** Retained for the active season/patch lifecycle or removed upon verified request
+
+---
+
+## 6. Your Rights & Deletion Requests
+
+* You can stop sending telemetry at any time by disabling ranking upload inside the DUO desktop application settings.
+* You can block or delete cookies and `localStorage` data directly through your browser settings.
+* To request deletion or correction of records associated with your public record ID (`pub_...`), please contact us using the channels below with your public ID.
+
+---
+
+## 7. Policy Updates & Contact
+
+We may update this Privacy Policy as the Service or applicable regulations evolve. Any revisions will be posted on this page with an updated effective date.
+
+* **Email:** <a href="mailto:miabohoja1@gmail.com">miabohoja1@gmail.com</a>
+* **GitHub Issues:** <a href="https://github.com/ggeonu-abi/D2RUO/issues" target="_blank" rel="noopener noreferrer">https://github.com/ggeonu-abi/D2RUO/issues</a>
+* **Naver Cafe:** <a href="https://cafe.naver.com/dia2duo" target="_blank" rel="noopener noreferrer">https://cafe.naver.com/dia2duo</a>

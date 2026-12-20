@@ -1,0 +1,83 @@
+---
+title: "개인정보처리방침"
+description: "d2rduo.com, DUO 데스크톱 앱 및 rank.d2rduo.com의 개인정보 처리, 쿠키, 제3자 서비스 및 이용자 권리를 안내합니다."
+tableOfContents: true
+---
+
+**시행일:** 2026-12-20
+
+본 개인정보처리방침은 **DUO 공식 문서 사이트(<a href="https://d2rduo.com">https://d2rduo.com</a>)**, **DUO 데스크톱 애플리케이션**, 그리고 **실시간 파밍 랭킹 웹 대시보드(<a href="https://rank.d2rduo.com" target="_blank" rel="noopener noreferrer">https://rank.d2rduo.com</a>)**(이하 통칭 "서비스")를 이용하는 과정에서 처리되는 정보와 이용자의 권리를 투명하게 안내합니다.
+
+---
+
+## 1. 개요
+
+DUO 공식 문서 사이트(`d2rduo.com`)와 실시간 파밍 랭킹 대시보드(`rank.d2rduo.com`)는 별도의 회원가입이나 로그인 없이 누구나 무료로 열람할 수 있는 공개 정보·통계 서비스입니다.
+
+운영자는 방문자 및 이용자의 개인정보 수집을 최소화하며, 실명·주민등록번호·비밀번호·결제정보·배틀넷 계정 정보 등 직접적인 신원 정보를 요구하거나 수집하지 않습니다.
+
+---
+
+## 2. 데스크톱 앱 동작 원칙 및 수집·처리 정보
+
+### DUO 데스크톱 앱 (로컬 동작 원칙)
+* **화면 캡처 및 OCR 기반 동작:** DUO는 게임 클라이언트의 메모리(RAM)나 게임 파일을 읽거나 수정하지 않으며, 화면 캡처 및 문자 인식(OCR) 기반으로만 동작합니다.
+* **로컬 데이터 저장:** 버프 프로필, 환경설정(`d2r_overlay_config.json`), 지역 통계 및 아이템 기록(`d2r_stats.db`), 빌드 캡처 이미지는 사용자의 PC에만 로컬로 저장됩니다.
+* **외부 전송 기본 비활성(Opt-in):** 실시간 랭킹 업로드 기능은 **기본값 OFF**입니다. 사용자가 앱 설정에서 직접 활성화를 켜고 닉네임을 적용한 경우에만 익명 통계가 전송됩니다.
+
+### 처리하는 항목
+* **DUO 앱 랭킹 연동 정보(옵트인 시):** 익명 공개 기록 ID(`pub_...`), 선택적 닉네임, 게임 모드·시즌·서버 구분(DLC/SC·HC/래더·스탠다드/대륙), 사냥 런 수·순수 사냥 시간·전령 및 고급 득템 통계
+* **커뮤니티 참여 정보(`rank.d2rduo.com`):** 아이템 티어 제안, 매직·레어 제보 및 웹에서의 찬반·공감 반응(중복 방지를 위한 익명 해시·토큰 검증 포함)
+* **보안 및 접속 메타데이터:** 비정상 트래픽 차단, DDoS 방어 및 레이트 리밋 처리를 위한 표준 웹 요청 메타데이터(IP 기반 보안 검증 포함)
+
+---
+
+## 3. 브라우저 로컬 저장소 (`localStorage`) 및 쿠키
+
+서비스는 로그인 세션 대신 이용자 편의를 위해 브라우저의 `localStorage`에 다음 설정값만 저장합니다.
+
+* **`d2rduo.com`:** 문서 사이트의 테마(다크/라이트) 등 기본 UI 표시 설정
+* **`rank.d2rduo.com`:** 표시 언어(`duo_rank_lang`), 사용자가 직접 입력한 내 공개 기록 ID(`duo_rank_me`), 필터 패널 접힘 여부 및 티어표 찬반·공감 표시 상태
+
+이 정보는 이용자의 브라우저에만 보관되며, 브라우저 설정 또는 사이트 데이터 삭제를 통해 언제든지 직접 삭제할 수 있습니다.
+
+---
+
+## 4. 제3자 서비스 및 광고·분석 쿠키 안내
+
+서비스는 방문 통계 분석, 광고 제공, 보안 검증 및 게임 일정 연동을 위해 다음 제3자 서비스를 사용하거나 연동할 수 있습니다.
+
+* **Google Analytics 4 (GA4):** 방문자 통계 및 페이지 이용 흐름 분석을 위해 쿠키를 사용할 수 있습니다. 이용자는 <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google 애널리틱스 차단 브라우저 부가기능</a>을 통해 데이터 수집을 거부할 수 있습니다.
+* **Google AdSense:** 서비스 운영을 위해 Google을 포함한 제3자 공급업체가 쿠키를 사용하여 이전 방문 기록 등을 기반으로 맞춤형 또는 비맞춤형 광고를 게재할 수 있습니다. 이용자는 <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google 광고 설정</a>에서 맞춤형 광고를 해제하거나 <a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">aboutads.info</a>를 방문하여 제3자 공급업체의 맞춤형 광고 쿠키 사용을 거부할 수 있습니다.
+* **Cloudflare 및 Cloudflare Turnstile:** 정적 웹 에셋 전송, DDoS 방어 및 자동화 봇 방지 검증(티어표 투표·공감 요청 등)에 사용됩니다. 자세한 내용은 <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare 개인정보처리방침</a>에서 확인할 수 있습니다.
+* **d2tz.info:** 실시간 공포의 영역(TZ) 및 우버 디아블로(Diablo Clone) 진행 상태 조회를 위해 사용됩니다. 웹 대시보드는 서버 간 조회만 수행하여 방문자의 개인정보를 d2tz.info로 전송하지 않으며, 데스크톱 앱에서는 사용자가 직접 발급·입력한 개인 API Key(Token)를 통해 조회합니다.
+
+---
+
+## 5. 데이터 보관 기간 및 자동 파기
+
+`rank.d2rduo.com` 서버 데이터베이스(Cloudflare D1)에 집계된 익명 파밍 통계는 운영 정책에 따라 일정 기간 경과 후 자동으로 삭제됩니다.
+
+* **시간별 원시 집계 및 중복 방지 키:** 일별 집계 완료 후 약 25시간 내외 경과 시 자동 삭제
+* **개별 드랍 이벤트 기록:** 수집 후 7일 보관 후 자동 삭제
+* **일별 유저 통계:** 14일 보관 후 자동 삭제
+* **일별 사냥터 메타 통계:** 90일 보관 후 자동 삭제
+* **시즌 First Blood 및 티어 제안·투표 데이터:** 해당 시즌·패치 주기 동안 보관하거나 확인된 삭제 요청 시 파기
+
+---
+
+## 6. 이용자의 권리 및 삭제 요청
+
+* 이용자는 언제든지 DUO 데스크톱 앱 설정에서 랭킹 업로드 기능을 꺼서 추가 전송을 중단할 수 있습니다.
+* 브라우저의 쿠키 및 `localStorage` 데이터는 브라우저 설정에서 직접 차단·삭제할 수 있습니다.
+* 이미 업로드된 본인의 공개 기록 ID(`pub_...`) 관련 통계 기록의 삭제 또는 정정이 필요한 경우, 아래 문의처로 해당 공개 기록 ID와 요청 내용을 보내주시면 확인 후 신속히 처리합니다.
+
+---
+
+## 7. 방침 변경 및 개인정보 문의처
+
+본 개인정보처리방침은 관련 법령 또는 서비스 변경에 따라 갱신될 수 있으며, 변경 사항은 시행일과 함께 본 페이지에 게시됩니다.
+
+* **이메일:** <a href="mailto:miabohoja1@gmail.com">miabohoja1@gmail.com</a>
+* **GitHub Issues:** <a href="https://github.com/ggeonu-abi/D2RUO/issues" target="_blank" rel="noopener noreferrer">https://github.com/ggeonu-abi/D2RUO/issues</a>
+* **네이버 카페:** <a href="https://cafe.naver.com/dia2duo" target="_blank" rel="noopener noreferrer">https://cafe.naver.com/dia2duo</a>

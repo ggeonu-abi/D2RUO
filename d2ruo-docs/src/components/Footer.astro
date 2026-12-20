@@ -1,0 +1,62 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+
+const locale = Astro.locals.starlightRoute?.locale;
+const isEn = locale === 'en';
+const prefix = isEn ? '/en' : '';
+
+const labels = isEn
+  ? {
+      privacy: 'Privacy Policy',
+      terms: 'Terms of Service',
+      support: 'Contact & Support',
+      rankings: 'Live Rankings',
+      issues: 'GitHub Issues',
+      cafe: 'Naver Cafe',
+      emailLabel: 'Email',
+      disclaimer:
+        'DUO is an unofficial fan-made utility project and is not affiliated with, endorsed by, or sponsored by Blizzard Entertainment, Inc. Diablo II: Resurrected and related trademarks belong to Blizzard Entertainment, Inc.',
+    }
+  : {
+      privacy: '개인정보처리방침',
+      terms: '이용약관',
+      support: '문의 · 지원',
+      rankings: '실시간 랭킹',
+      issues: 'GitHub Issues',
+      cafe: '네이버 카페',
+      emailLabel: '문의 이메일',
+      disclaimer:
+        'DUO는 비공식 팬 제작 유틸리티 프로젝트이며 Blizzard Entertainment, Inc.와 제휴·후원·승인 관계가 없습니다. Diablo II: Resurrected 및 관련 상표는 Blizzard Entertainment, Inc.의 자산입니다.',
+    };
+---
+
+<Default><slot /></Default>
+
+<div class="duo-site-footer">
+  <nav class="duo-footer-links" aria-label="Footer">
+    <a href={`${prefix}/privacy/`}>{labels.privacy}</a>
+    <span class="duo-footer-sep" aria-hidden="true">·</span>
+    <a href={`${prefix}/terms/`}>{labels.terms}</a>
+    <span class="duo-footer-sep" aria-hidden="true">·</span>
+    <a href={`${prefix}/support/`}>{labels.support}</a>
+    <span class="duo-footer-sep" aria-hidden="true">·</span>
+    <a href="https://rank.d2rduo.com" target="_blank" rel="noopener noreferrer">{labels.rankings}</a>
+    <span class="duo-footer-sep" aria-hidden="true">·</span>
+    <a href="https://github.com/ggeonu-abi/D2RUO/issues" target="_blank" rel="noopener noreferrer">{labels.issues}</a>
+    {!isEn && (
+      <>
+        <span class="duo-footer-sep" aria-hidden="true">·</span>
+        <a href="https://cafe.naver.com/dia2duo" target="_blank" rel="noopener noreferrer">{labels.cafe}</a>
+      </>
+    )}
+  </nav>
+  <p class="duo-footer-meta">
+    <span>{labels.emailLabel}: <a href="mailto:miabohoja1@gmail.com">miabohoja1@gmail.com</a></span>
+    <span class="duo-footer-sep" aria-hidden="true">·</span>
+    <span>
+      <a href={`${prefix}/`}>DUO (D2RUO)</a> © 2026 by Vellen ·
+      <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a>
+    </span>
+  </p>
+  <p class="duo-footer-disclaimer">{labels.disclaimer}</p>
+</div>

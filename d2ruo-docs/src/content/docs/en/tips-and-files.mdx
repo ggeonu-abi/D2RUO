@@ -1,0 +1,34 @@
+---
+title: "Custom Tips & File Structure"
+description: "Customization tips for fonts and sounds, installation folder layout, and third-party license notices."
+tableOfContents: true
+---
+
+## <a id="custom-tips-en"></a>💡 Custom Tips
+* **Open Install Folder:** Right-click the DUO tray icon ➔ **`📂 Open Install Folder`** for quick access.
+* **Custom Fonts & Sounds:** Drop font files into `fonts/` or `.wav`/`.mp3` files into `sounds/` to select them in Settings.
+* **Backup & Sharing:** Use **`[🔗 Settings Share, Backup & Reset]`** in Settings, or copy the `profiles/` and `builds/` folders directly.
+
+---
+
+## <a id="files-en"></a>📂 File & Folder Descriptions
+
+Key user files and directories inside `%LocalAppData%\Programs\D2R Utility Overlay`. *(Do not delete bundled `.json` data files required by the app.)*
+
+| File / Folder | Description |
+| :--- | :--- |
+| `DUO.exe` | Main executable file |
+| `d2r_overlay_config.json` | Saved user preferences |
+| `d2r_stats.db` | Local SQLite database for region stats and item drop history |
+| `data/config_backups/` | Automatic and manual setting backup archives (up to 20 rotated) |
+| `profiles/` | Custom buff profiles and captured skill icons |
+| `builds/` | Build snapshot images and gear/skill setup data |
+| `sounds/` | Custom `.mp3` / `.wav` alert sounds |
+| `fonts/` | Custom user fonts |
+| `log/` | Operational logs (`.log`) and debug captures |
+
+> **📝 Log Files:** Right-click the tray icon ➔ **`📁 Open Log Folder`** to access `log/`. Attaching `app_debug.log` or `ocr_debug.log` when reporting issues helps diagnose problems quickly.
+
+> **⚖️ Third-Party Notices & Licenses**
+> * This program dynamically links **PySide6**, licensed under LGPLv3.
+> * On-screen text recognition (OCR) features interface with the Windows 11 Snipping Tool OCR engine.

@@ -1,12 +1,12 @@
-/* 현재 선택된 브라우저 언어(lang)에 따라 반대쪽 언어의 왼쪽 메뉴(TOC)를 완전히 숨김 */
+/* 레거시 단일 페이지 모드 호환: 반대 언어 메뉴 숨김 */
 html[lang="en"] .ko-menu { display: none !important; }
 html[lang="ko"] .en-menu { display: none !important; }
 
 /* 하위 메뉴(H3) 들여쓰기 시각적 보정 */
-.h3-item { 
-  opacity: 0.85; 
-  font-size: 0.9em !important; 
-  padding-left: 1.5rem !important; 
+.h3-item {
+  opacity: 0.85;
+  font-size: 0.9em !important;
+  padding-left: 1.5rem !important;
 }
 
 /* 헤더 로고 아이콘 비율 유지 */
@@ -14,24 +14,72 @@ html[lang="ko"] .en-menu { display: none !important; }
   flex-shrink: 0;
 }
 
+/* 글로벌 푸터 (개인정보처리방침 · 이용약관 · 문의 · 면책 고지) */
+.duo-site-footer {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--sl-color-hairline);
+  font-size: var(--sl-text-xs);
+  color: var(--sl-color-gray-3);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.duo-footer-links,
+.duo-footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.55rem;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.duo-footer-links a,
+.duo-footer-meta a {
+  color: var(--sl-color-gray-2);
+  text-decoration: none;
+}
+
+.duo-footer-links a:hover,
+.duo-footer-meta a:hover {
+  color: var(--sl-color-text-accent);
+  text-decoration: underline;
+}
+
+.duo-footer-sep {
+  opacity: 0.5;
+  user-select: none;
+}
+
+.duo-footer-disclaimer {
+  margin: 0;
+  font-size: var(--sl-text-xs);
+  color: var(--sl-color-gray-3);
+  line-height: 1.55;
+}
+
 /* 📱 모바일 화면(50rem 이하) 상단 헤더 우측 메뉴(언어/테마) 강제 표시 */
 @media (max-width: 50rem) {
-  /* 상단 헤더 영역(.right-group)을 숨기지 않고 다시 나타나게 함 */
   .right-group {
     display: flex !important;
     align-items: center;
   }
-  
-  /* 공간 확보를 위해 타이틀(D2RUO) 텍스트 크기와 줄바꿈 방지 설정 */
+
   .site-title {
     font-size: 1.1rem !important;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
   }
-  
-  /* 사이드바 하단 메뉴 안에 중복으로 생성되는 기본 언어/테마 버튼 숨김 */
+
   .mobile-preferences {
     display: none !important;
+  }
+
+  .duo-site-footer {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
   }
 }

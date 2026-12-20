@@ -1,0 +1,49 @@
+---
+title: "Getting Started & Requirements"
+description: "How to install DUO, configure d2tz.info API access, and check supported operating systems."
+tableOfContents: true
+---
+
+## <a id="getting-started-en"></a>🚀 Getting Started
+
+### 1. Download & Preparation
+1. Download and run `DUO_Setup.exe` from the <a href="https://github.com/ggeonu-abi/D2RUO/releases/latest/download/DUO_Setup.exe" target="_blank" rel="noopener noreferrer">Latest Release Installer</a>.
+   * **Default Install Path:** `%LocalAppData%\Programs\D2R Utility Overlay`
+   * **Security Verification:** Check the installer scan on the <a href="https://www.virustotal.com/gui/file/d5290c41104092fff538bd566a402d8f83dc15fa4cb610c51ecc824d76864267" target="_blank" rel="noopener noreferrer">VirusTotal Scan Report</a>.
+2. Log in to <a href="https://www.d2tz.info/login" target="_blank" rel="noopener noreferrer">d2tz.info</a> and copy your personal **API Key (Token)** from your User Profile page.
+
+> **💡 Keeping Your Settings on Update**
+> * **Auto-Update (Recommended):** Click **`⚡ Auto-Update`** when a new version banner appears to install and relaunch automatically while preserving all settings and profiles.
+> * **Manual Update:** Run the new installer without uninstalling; your configuration and profiles remain intact.
+
+![Auto-Update button display screen](/images/auto-update_eng.png)
+> When an update is available, the **`⚡ Auto-Update`** button appears at the top of the screen.
+
+### 2. Run & Configure
+1. Launch **Diablo 2: Resurrected**. *(Fullscreen Mode recommended)*
+2. Launch **D2R Utility Overlay** from your Desktop or Start Menu. *(Run as administrator if D2R runs as admin.)*
+3. Press **`Ctrl` + `Shift` + `S`** or right-click the system tray icon to open **`⚙️ Settings`**.
+4. Paste your **API Key (Token)** and customize language, fonts, and overlay positions.
+
+---
+
+## <a id="compatibility-en"></a>💻 System Requirements & Compatibility
+
+DUO is optimized for **Windows 11 (64-bit)**. Screen text recognition (OCR) features rely on the Windows 11 Snipping Tool OCR engine, so feature support differs by OS version.
+
+| Feature | Windows 11 (22H2+ Recommended) | Windows 10 | Notes |
+| :--- | :---: | :---: | :--- |
+| **Live Farming Ranking & Web Dashboard** | ✅ **Full Support** | ⚠️ Partial Support | Runs, HUD & web viewing supported (auto drop/Herald sync needs Win11) |
+| **Terror Zone & DClone Tracker** | ✅ Supported | ✅ Supported | Live API data feed |
+| **Item Dictionary (Text Search)** | ✅ Supported | ✅ Supported | Uniques/Runewords/Aliases/Drops/Gamble/Chronicle |
+| **Auto Item Tooltip / Drag OCR** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
+| **Item Shift Compare Overlay** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
+| **Custom Buff Timer** | ✅ Supported | ✅ Supported | Dual hotkeys (Wheel/Gamepad), multi-client, exclusive groups |
+| **Low Ammo / Arrow Alert** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool & D2R Show Ammo option |
+| **Region, Monster, Herald & Worldstone** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
+| **Gear & Build Snapshot Manager** | ✅ Supported | ✅ Supported | Slot capture & image merge (OCR search Win11 only) |
+| **Speedrun Timer & Run Planner** | ✅ Supported | ✅ Supported | Game enter/exit auto-sync |
+| **Relay Game Name OCR (`Shift`+`C`)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
+| **OBS Studio Dedicated Stream Canvas** | ✅ Supported | ✅ Supported | Window Capture supported (Compat Mode recommended on Win10) |
+
+> **💡 Note for Windows 10 Users:** Terror Zone/DClone overlays, Buff Timers, Speedrun Timer, and manual Item Search work normally. **Windows 11 is required** for automated on-screen OCR features (Item OCR, Shift Compare, Game Name Capture, and Monster/Herald/Worldstone detection).
