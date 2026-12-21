@@ -1,135 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://d2rduo.com/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/" />
   </url>
   <url>
     <loc>https://d2rduo.com/getting-started/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/getting-started/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/getting-started/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/getting-started/" />
   </url>
   <url>
     <loc>https://d2rduo.com/hotkeys/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/hotkeys/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/hotkeys/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/hotkeys/" />
   </url>
   <url>
     <loc>https://d2rduo.com/features/live-and-items/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/features/live-and-items/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/features/live-and-items/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/features/live-and-items/" />
   </url>
   <url>
     <loc>https://d2rduo.com/features/combat-and-farming/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/features/combat-and-farming/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/features/combat-and-farming/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/features/combat-and-farming/" />
   </url>
   <url>
     <loc>https://d2rduo.com/features/utilities-and-streaming/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/features/utilities-and-streaming/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/features/utilities-and-streaming/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/features/utilities-and-streaming/" />
   </url>
   <url>
     <loc>https://d2rduo.com/tips-and-files/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/tips-and-files/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/tips-and-files/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/tips-and-files/" />
   </url>
   <url>
     <loc>https://d2rduo.com/faq/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/faq/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/faq/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/faq/" />
   </url>
   <url>
     <loc>https://d2rduo.com/support/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/support/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/support/" />
-  </url>
-  <url>
-    <loc>https://d2rduo.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/" />
-  </url>
-  <url>
-    <loc>https://d2rduo.com/en/getting-started/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/getting-started/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/getting-started/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/getting-started/" />
-  </url>
-  <url>
-    <loc>https://d2rduo.com/en/hotkeys/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/hotkeys/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/hotkeys/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/hotkeys/" />
-  </url>
-  <url>
-    <loc>https://d2rduo.com/en/features/live-and-items/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/features/live-and-items/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/features/live-and-items/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/features/live-and-items/" />
-  </url>
-  <url>
-    <loc>https://d2rduo.com/en/features/combat-and-farming/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/features/combat-and-farming/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/features/combat-and-farming/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/features/combat-and-farming/" />
-  </url>
-  <url>
-    <loc>https://d2rduo.com/en/features/utilities-and-streaming/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/features/utilities-and-streaming/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/features/utilities-and-streaming/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/features/utilities-and-streaming/" />
-  </url>
-  <url>
-    <loc>https://d2rduo.com/en/tips-and-files/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/tips-and-files/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/tips-and-files/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/tips-and-files/" />
-  </url>
-  <url>
-    <loc>https://d2rduo.com/en/faq/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/faq/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/faq/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/faq/" />
-  </url>
-  <url>
-    <loc>https://d2rduo.com/en/support/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/support/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/support/" />
   </url>
   <url>
     <loc>https://d2rduo.com/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/privacy/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/privacy/" />
-  </url>
-  <url>
-    <loc>https://d2rduo.com/en/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/privacy/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/privacy/" />
   </url>
   <url>
     <loc>https://d2rduo.com/terms/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/terms/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/terms/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/terms/" />
+  </url>
+  <url>
+    <loc>https://d2rduo.com/en/</loc>
+  </url>
+  <url>
+    <loc>https://d2rduo.com/en/getting-started/</loc>
+  </url>
+  <url>
+    <loc>https://d2rduo.com/en/hotkeys/</loc>
+  </url>
+  <url>
+    <loc>https://d2rduo.com/en/features/live-and-items/</loc>
+  </url>
+  <url>
+    <loc>https://d2rduo.com/en/features/combat-and-farming/</loc>
+  </url>
+  <url>
+    <loc>https://d2rduo.com/en/features/utilities-and-streaming/</loc>
+  </url>
+  <url>
+    <loc>https://d2rduo.com/en/tips-and-files/</loc>
+  </url>
+  <url>
+    <loc>https://d2rduo.com/en/faq/</loc>
+  </url>
+  <url>
+    <loc>https://d2rduo.com/en/support/</loc>
+  </url>
+  <url>
+    <loc>https://d2rduo.com/en/privacy/</loc>
   </url>
   <url>
     <loc>https://d2rduo.com/en/terms/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://d2rduo.com/terms/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://d2rduo.com/en/terms/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://d2rduo.com/terms/" />
   </url>
 </urlset>
