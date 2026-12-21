@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://d2rduo.com/sitemap-index.xml
+Sitemap: https://d2rduo.com/sitemap.xml
