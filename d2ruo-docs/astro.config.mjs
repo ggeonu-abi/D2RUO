@@ -8,7 +8,7 @@ export default defineConfig({
     starlight({
       title: 'DUO',
       // --- AUTO-BRANDING-START ---
-      logo: { src: './src/assets/duo-logo.png', alt: 'DUO' },
+      logo: { src: './src/assets/duo-logo.webp', alt: 'DUO' },
       favicon: '/favicon.ico',
       head: [
         { tag: 'link', attrs: { rel: 'icon', type: 'image/png', sizes: '1024x1024', href: '/duo-icon.png' } },
