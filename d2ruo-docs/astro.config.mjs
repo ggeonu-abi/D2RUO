@@ -16,6 +16,7 @@ export default defineConfig({
         { tag: 'meta', attrs: { property: 'og:image', content: 'https://d2rduo.com/duo-og.jpg' } },
         { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary' } },
         { tag: 'meta', attrs: { name: 'twitter:image', content: 'https://d2rduo.com/duo-og.jpg' } },
+        { tag: 'script', content: "(function(){var SK=\"duo_docs_lang\",QP=\"lang\",RL=\"ko\",FL=\"en\",SL=[\"ko\", \"en\"];function nl(v){var s=String(v||\"\").trim().toLowerCase();if(!s)return \"\";for(var i=0;i<SL.length;i++){var c=SL[i];if(s===c||s.indexOf(c+\"-\")===0||s.indexOf(c+\"_\")===0)return c;}return \"\";}function ds(){var nav=typeof navigator!==\"undefined\"?navigator:{};var ls=Array.isArray(nav.languages)?nav.languages:[];for(var i=0;i<ls.length;i++){var m=nl(ls[i]);if(m)return m;}return nl(nav.language)||nl(nav.userLanguage)||FL;}function rs(){try{return nl(window.localStorage.getItem(SK));}catch(e){return \"\";}}function ws(l){try{if(l)window.localStorage.setItem(SK,l);}catch(e){}}function sp(q){if(!q)return \"\";try{var p=new URLSearchParams(q);p.delete(QP);var r=p.toString();return r?\"?\"+r:\"\";}catch(e){return \"\";}}function ep(p){var c=String(p||\"/\");for(var i=0;i<SL.length;i++){var l=SL[i];if(l===RL)continue;if(c===\"/\"+l||c.indexOf(\"/\"+l+\"/\")===0)return l;}return RL;}function eh(h){var s=String(h||\"\").trim();if(!s)return \"\";try{var u=new URL(s,window.location.origin);return ep(u.pathname);}catch(e){return ep(s.split(\"?\")[0].split(\"#\")[0]);}}function bp(p,t){var c=String(p||\"/\");for(var i=0;i<SL.length;i++){var l=SL[i];if(l===RL)continue;if(c===\"/\"+l){c=\"/\";break;}if(c.indexOf(\"/\"+l+\"/\")===0){c=c.slice(l.length+1);break;}}if(c===\"/index.html\")c=\"/\";if(!c||c.charAt(0)!==\"/\")c=\"/\"+c;if(t===RL)return c;return c===\"/\"?\"/\"+t+\"/\":\"/\"+t+c;}function bind(){if(typeof document===\"undefined\"||!document.addEventListener)return;document.addEventListener(\"change\",function(ev){var el=ev&&ev.target;if(!el||String(el.tagName||\"\").toUpperCase()!==\"SELECT\")return;if(typeof el.closest===\"function\"&&!el.closest(\"starlight-lang-select\"))return;var nl2=eh(el.value);if(nl2)ws(nl2);},true);}var loc=window.location||{};var pn=loc.pathname||\"/\";var sr=loc.search||\"\";var hs=loc.hash||\"\";var cur=ep(pn);var ql=\"\";try{ql=nl(new URLSearchParams(sr).get(QP));}catch(e){}if(ql){ws(ql);if(ql!==cur){loc.replace(bp(pn,ql)+sp(sr)+hs);return;}}else if(pn===\"/\"||pn===\"/index.html\"){var tg=rs()||ds();if(tg&&tg!==cur){loc.replace(bp(pn,tg)+sr+hs);return;}}bind();})();" },
         { tag: 'meta', attrs: { name: 'google-adsense-account', content: 'ca-pub-8669340869421850' } },
         ...(process.env.NODE_ENV === 'production' ? [
           { tag: 'script', attrs: { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=G-BCTPN16XME' } },
@@ -24,6 +25,7 @@ export default defineConfig({
       ],
       components: {
         Footer: './src/components/Footer.astro',
+        PageTitle: './src/components/PageTitle.astro',
       },
       // --- AUTO-BRANDING-END ---
       

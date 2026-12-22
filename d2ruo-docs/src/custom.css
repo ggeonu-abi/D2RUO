@@ -14,8 +14,19 @@ html[lang="ko"] .en-menu { display: none !important; }
   flex-shrink: 0;
 }
 
-/* 명시적 width/height 속성을 가진 문서 이미지 비율 유지 */
+/* 문서 상단 타이틀 하단 DUO 설명 서브타이틀 */
+.sl-container > .duo-page-subtitle,
+.duo-page-subtitle {
+  margin-top: 0.45rem;
+  margin-bottom: 0;
+  font-size: var(--sl-text-base);
+  line-height: 1.5;
+  color: var(--sl-color-gray-2);
+}
+
+/* 명시적 width/height 속성을 가진 문서 이미지 반응형 및 비율 유지 */
 .sl-markdown-content img {
+  max-width: 100%;
   height: auto;
 }
 
@@ -81,6 +92,10 @@ html[lang="ko"] .en-menu { display: none !important; }
 
   .mobile-preferences {
     display: none !important;
+  }
+
+  .duo-page-subtitle {
+    font-size: var(--sl-text-sm);
   }
 
   .duo-site-footer {

@@ -1,0 +1,10 @@
+---
+import Default from '@astrojs/starlight/components/PageTitle.astro';
+
+const locale = Astro.locals.starlightRoute?.locale;
+const isEn = locale === 'en';
+const subtitle = isEn ? "D2R Utility Overlay — Multi-purpose utility overlay for Diablo II: Resurrected" : "D2R Utility Overlay — 디아블로 2: 레저렉션 다기능 유틸리티 오버레이";
+---
+
+<Default><slot /></Default>
+{subtitle && <p class="duo-page-subtitle">{subtitle}</p>}
