@@ -9,23 +9,30 @@ body:
         Thanks for reporting a bug! Please check the [Official Docs (EN)](https://d2rduo.com/en/) / [공식 설명 문서 (KR)](https://d2rduo.com/) first.
         버그 제보 감사합니다! 등록 전 공식 설명 문서를 먼저 확인해 주세요.
 
-  - type: dropdown
+  - type: checkboxes
     id: area
     attributes:
-      label: "Affected Area / 발생 영역"
-      description: "Optional — select where the bug occurred. / 선택 사항 — 오류가 발생한 영역을 골라 주세요."
+      label: "Affected Area / 발생 영역 (해당 항목 체크 · 선택)"
+      description: "Select one or more areas where the bug occurred. / 오류가 발생한 영역을 선택해 주세요 (복수 선택 가능)."
       options:
-        - "Overlay & UI / 오버레이 및 UI"
-        - "Area & Run Detection / 사냥터·런 감지"
-        - "Item OCR & Evaluation / 아이템 OCR 및 평가"
-        - "Shift Item Compare / Shift 아이템 비교"
-        - "Live Ranking & Cloud Sync / 실시간 랭킹 및 클라우드 동기화"
-        - "Web Dashboard (rank.d2rduo.com) / 웹 대시보드"
-        - "Drop & Gamble Calculator / 드랍율·겜블 계산기"
-        - "Installation & Updater / 설치 및 자동 업데이트"
-        - "Other / 기타"
-    validations:
-      required: false
+        - label: "Overlay & UI / 오버레이 및 UI"
+          required: false
+        - label: "Area & Run Detection / 사냥터·런 감지"
+          required: false
+        - label: "Item OCR & Evaluation / 아이템 OCR 및 평가"
+          required: false
+        - label: "Shift Item Compare / Shift 아이템 비교"
+          required: false
+        - label: "Live Ranking & Cloud Sync / 실시간 랭킹 및 클라우드 동기화"
+          required: false
+        - label: "Web Dashboard (rank.d2rduo.com) / 웹 대시보드"
+          required: false
+        - label: "Drop & Gamble Calculator / 드랍율·겜블 계산기"
+          required: false
+        - label: "Installation & Updater / 설치 및 자동 업데이트"
+          required: false
+        - label: "Other / 기타"
+          required: false
 
   - type: checkboxes
     id: environment
