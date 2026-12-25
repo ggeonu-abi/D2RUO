@@ -1,0 +1,41 @@
+name: "✨ Feature Request / 기능 제안"
+description: "Suggest a new feature or improvement / 새로운 기능이나 개선 아이디어를 제안합니다."
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing your ideas to make DUO better!
+        DUO를 더 좋게 만들기 위한 아이디어를 공유해 주셔서 감사합니다!
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Category / 제안 분류"
+      description: "Optional — select the closest category. / 선택 사항 — 제안 내용과 가까운 분류를 골라 주세요."
+      options:
+        - "Overlay & Farming Tracker / 오버레이 및 파밍 추적"
+        - "Item Rules & Evaluation / 아이템 룰 및 평가"
+        - "Web Dashboard & Analytics / 웹 대시보드 및 통계"
+        - "Calculators & Reference DB / 계산기 및 사전"
+        - "UX & Performance / 사용성 및 성능"
+        - "Other / 기타"
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Feature Idea / 제안 내용"
+      description: "Describe what you would like added or improved, and why it would help. / 어떤 기능을 추가하거나 개선하면 좋을지, 왜 필요한지 적어 주세요."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "Additional Context or Examples / 참고 자료 또는 예시"
+      description: "Optional — add mockups, screenshots, or reference links if available. / 선택 사항 — 예시 이미지, 스크린샷, 참고 링크가 있다면 첨부해 주세요."
+    validations:
+      required: false

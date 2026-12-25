@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Official Docs / 공식 설명 문서"
+    url: https://d2rduo.com/
+    about: "Installation & usage guide (EN: https://d2rduo.com/en/) / 설치 및 사용 가이드"
+  - name: "Discord Community (English)"
+    url: https://discord.gg/NuvxWMWkeW
+    about: "Questions, live TZ/DClone/drops alerts, and English community support"
+  - name: "Naver Cafe / 네이버 카페 (한국어)"
+    url: https://cafe.naver.com/dia2duo
+    about: "한국어 질문, 팁 공유 및 커뮤니티 소통"
