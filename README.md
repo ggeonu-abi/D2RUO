@@ -143,11 +143,12 @@ DUO는 **Windows 11 (64-bit)** 환경에 최적화되어 있습니다. 화면 �
 | **화살/탄약 부족 알림** | ✅ **완벽 지원** | ⚠️ 미지원 | Windows 11 기본 캡처 도구 및 탄약 수 표시 옵션 필요 |
 | **지역·몬스터·전령·세계석 추적** | ✅ **완벽 지원** | ⚠️ 미지원 | Windows 11 기본 캡처 도구 필요 |
 | **장비 & 스킬 세팅 캡처 매니저** | ✅ 지원 | ✅ 지원 | 슬롯 캡처 및 합성 지원 (OCR 검색은 Win11 전용) |
-| **스피드런 타이머 & 런 플래너** | ✅ 지원 | ✅ 지원 | 방 입장/퇴장 자동 연동 |
+| **스피드런 타이머** | ✅ 지원 | ✅ 지원 | 방 입장/퇴장 자동 연동 |
+| **런 플래너 & 인게임 목표 HUD** | ✅ **완벽 지원** | ⚠️ 미지원 | 지역 자동 인식에 Windows 11 기본 캡처 도구 필요 |
 | **릴레이 방제 자동 캡처 (`Shift`+`C`)** | ✅ **완벽 지원** | ⚠️ 미지원 | Windows 11 기본 캡처 도구 필요 |
 | **OBS Studio 전용 방송 송출 캔버스** | ✅ 지원 | ✅ 지원 | 윈도우 캡처 지원 (Win10은 호환 모드 권장) |
 
-> **💡 Windows 10 사용자 안내:** 테러존/우버디아 오버레이, 버프 타이머, 스피드런 타이머, 아이템 텍스트 검색은 정상 동작합니다. 화면 문자 인식 기반 기능(아이템 OCR, Shift 비교, 방제 캡처, 전령·몬스터·세계석 인식)을 사용하려면 **Windows 11 환경이 필요**합니다.
+> **💡 Windows 10 사용자 안내:** 테러존/우버디아 오버레이, 버프 타이머, 스피드런 타이머, 아이템 텍스트 검색은 정상 동작합니다. 화면 문자 인식 기반 기능(아이템 OCR, Shift 비교, 방제 캡처, 런 플래너, 전령·몬스터·세계석 인식)을 사용하려면 **Windows 11 환경이 필요**합니다.
 
 ---
 
@@ -586,11 +587,12 @@ DUO is optimized for **Windows 11 (64-bit)**. Screen text recognition (OCR) feat
 | **Low Ammo / Arrow Alert** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool & D2R Show Ammo option |
 | **Region, Monster, Herald & Worldstone** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
 | **Gear & Build Snapshot Manager** | ✅ Supported | ✅ Supported | Slot capture & image merge (OCR search Win11 only) |
-| **Speedrun Timer & Run Planner** | ✅ Supported | ✅ Supported | Game enter/exit auto-sync |
+| **Speedrun Timer** | ✅ Supported | ✅ Supported | Game enter/exit auto-sync |
+| **Run Planner & In-Game Goal HUD** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool for area recognition |
 | **Relay Game Name OCR (`Shift`+`C`)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
 | **OBS Studio Dedicated Stream Canvas** | ✅ Supported | ✅ Supported | Window Capture supported (Compat Mode recommended on Win10) |
 
-> **💡 Note for Windows 10 Users:** Terror Zone/DClone overlays, Buff Timers, Speedrun Timer, and manual Item Search work normally. **Windows 11 is required** for automated on-screen OCR features (Item OCR, Shift Compare, Game Name Capture, and Monster/Herald/Worldstone detection).
+> **💡 Note for Windows 10 Users:** Terror Zone/DClone overlays, Buff Timers, Speedrun Timer, and manual Item Search work normally. **Windows 11 is required** for automated on-screen OCR features (Item OCR, Shift Compare, Game Name Capture, Run Planner, and Monster/Herald/Worldstone detection).
 
 ---
 
