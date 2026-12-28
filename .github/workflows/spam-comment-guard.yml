@@ -1,0 +1,209 @@
+name: Spam Comment Guard
+
+on:
+  issue_comment:
+    types: [created, edited]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  guard-comment:
+    runs-on: ubuntu-latest
+    # Skip bots and trusted repository maintainers/collaborators early
+    if: >-
+      github.event.comment.user.type != 'Bot' &&
+      !contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association)
+    steps:
+      - name: Detect and hide malicious spam comments
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const TRUSTED_ASSOCIATIONS = new Set(['OWNER', 'MEMBER', 'COLLABORATOR']);
+            const SPAM_LABEL = 'spam';
+            const SPAM_LABEL_COLOR = 'd73a4a';
+            const SPAM_LABEL_DESC = 'Suspicious or malicious spam comment detected';
+            const WARNING_MARKER = '<!-- spam-comment-guard-warning -->';
+
+            const WARNING_BODY = [
+              WARNING_MARKER,
+              '> ⚠️ **Security Warning / 보안 주의**',
+              '>',
+              '> A comment in this thread was automatically hidden as **spam** because it matched a suspicious remote-execution command pattern (e.g., PowerShell/terminal one-liner scams).',
+              '> **Do not run** any unverified PowerShell, CMD, or terminal commands posted by other users. Maintainers will never ask you to paste obfuscated shell commands to fix DUO.',
+              '>',
+              '> 이 이슈의 댓글 중 악성 원격 실행 명령어 패턴으로 의심되는 항목이 **자동으로 숨김(Spam)** 처리되었습니다.',
+              '> 공식 안내 외 다른 사용자가 남긴 PowerShell/CMD/터미널 명령어는 **절대 실행하지 마세요.** DUO 개발자는 문제 해결을 위해 난독화된 셸 명령어 실행을 요구하지 않습니다.',
+            ].join('\n');
+
+            function normalizeForDetection(rawText) {
+              if (typeof rawText !== 'string') return '';
+              // Remove zero-width / soft-hyphen obfuscation characters
+              let text = rawText.replace(/[\u200B-\u200D\uFEFF\u00AD]/g, '');
+              // Collapse PowerShell in-word backtick obfuscation (e.g. i`e`x -> iex)
+              let prev;
+              do {
+                prev = text;
+                text = text.replace(/([A-Za-z])`([A-Za-z])/g, '$1$2');
+              } while (text !== prev);
+              return text;
+            }
+
+            function detectMaliciousPatterns(rawText) {
+              if (!rawText || rawText.includes(WARNING_MARKER)) {
+                return [];
+              }
+              const text = normalizeForDetection(rawText);
+              const matchedRules = [];
+
+              // 1. PowerShell IEX / Invoke-Expression combined with remote fetch or obfuscation
+              const hasIex = /(?:\biex\b|\binvoke-expression\b)/i.test(text);
+              const hasPsFetchOrObf = /(?:\birm\b|\binvoke-restmethod\b|\biwr\b|\binvoke-webrequest\b|downloadstring|downloadfile|net\.webclient|frombase64string|\[char\]|\s-f\s*['"]|https?:\/\/)/i.test(text);
+              if (hasIex && hasPsFetchOrObf) {
+                matchedRules.push('ps_iex_remote_or_obfuscated');
+              }
+
+              // 2. PowerShell -EncodedCommand / -enc
+              if (/\b(?:powershell|pwsh)(?:\.exe)?\b[^\r\n]{0,160}\s-(?:e|en|enc|enco|encod|encode|encoded|encodedcommand)\s+[A-Za-z0-9+/=]{20,}/i.test(text)) {
+                matchedRules.push('ps_encoded_command');
+              }
+
+              // 3. PowerShell hidden / bypass flags combined with download or execution
+              if (/\b(?:powershell|pwsh)(?:\.exe)?\b[^\r\n]{0,160}(?:-w(?:indowstyle)?\s+hidden|-ep\s+bypass|-exec(?:utionpolicy)?\s+bypass)[^\r\n]{0,160}(?:\birm\b|\biwr\b|\biex\b|invoke-restmethod|invoke-webrequest|invoke-expression|downloadstring|https?:\/\/)/i.test(text)) {
+                matchedRules.push('ps_hidden_bypass_download');
+              }
+
+              // 4. curl / wget with arguments piped directly to a shell or script interpreter
+              if (/\b(?:curl|wget)\b[^\r\n|]*\S[^\r\n|]*\|\s*(?:sudo\s+)?(?:\/(?:usr\/)?bin\/)?(?:sh|bash|zsh|dash|ksh|ash|python[23]?|perl)\b/i.test(text)) {
+                matchedRules.push('unix_fetch_pipe_shell');
+              }
+
+              // 5. base64 decode piped directly into a shell
+              if (/\bbase64\b[^\r\n|]{0,80}(?:-d|--decode)[^\r\n|]{0,80}\|\s*(?:sudo\s+)?(?:sh|bash|zsh|powershell|pwsh)\b/i.test(text)) {
+                matchedRules.push('base64_pipe_shell');
+              }
+
+              // 6. Windows LOLBin remote payload execution
+              if (
+                /\bmshta(?:\.exe)?\s+(?:['"]?https?:\/\/|vbscript:|javascript:)/i.test(text) ||
+                /\bcertutil(?:\.exe)?\b[^\r\n]{0,120}-urlcache[^\r\n]{0,120}https?:\/\//i.test(text) ||
+                /\bregsvr32(?:\.exe)?\b[^\r\n]{0,120}\/i:https?:\/\//i.test(text) ||
+                /\bbitsadmin(?:\.exe)?\b[^\r\n]{0,120}\/transfer\b[^\r\n]{0,120}https?:\/\//i.test(text)
+              ) {
+                matchedRules.push('lolbin_remote_exec');
+              }
+
+              // 7. ClickFix social-engineering pattern (Win+R / Win+X + terminal + execution cue)
+              const hasWinShortcut = /\bwin\s*\+\s*[rx]\b/i.test(text);
+              const hasTerminalPrompt = /\b(?:powershell|pwsh|cmd|command prompt|terminal)\b/i.test(text);
+              const hasExecCue = /(?:\birm\b|\biex\b|\biwr\b|invoke-|mshta|certutil|curl|wget|cmd\s+\/c|frombase64|-enc(?:odedcommand)?|\s-f\s*['"]|https?:\/\/)/i.test(text);
+              if (hasWinShortcut && hasTerminalPrompt && hasExecCue) {
+                matchedRules.push('clickfix_social_engineering');
+              }
+
+              return matchedRules;
+            }
+
+            const comment = context.payload.comment;
+            const issue = context.payload.issue;
+            if (!comment || !issue) {
+              core.info('No comment or issue payload found; skipping.');
+              return;
+            }
+
+            if (comment.user?.type === 'Bot' || TRUSTED_ASSOCIATIONS.has(comment.author_association)) {
+              core.info(`Skipping trusted author (${comment.author_association}, type=${comment.user?.type}).`);
+              return;
+            }
+
+            const matchedRules = detectMaliciousPatterns(comment.body || '');
+            if (matchedRules.length === 0) {
+              core.info(`Comment ${comment.id} passed spam guard checks.`);
+              return;
+            }
+
+            core.warning(`Malicious/spam pattern detected in comment ${comment.id} (rules: ${matchedRules.join(', ')}).`);
+
+            const { owner, repo } = context.repo;
+            const issueNumber = issue.number;
+            let minimizeFailed = false;
+
+            // 1. Minimize (hide) the comment as SPAM via GraphQL
+            try {
+              await github.graphql(
+                `
+                mutation($subjectId: ID!) {
+                  minimizeComment(input: { subjectId: $subjectId, classifier: SPAM }) {
+                    minimizedComment {
+                      isMinimized
+                      minimizedReason
+                    }
+                  }
+                }
+                `,
+                { subjectId: comment.node_id }
+              );
+              core.info(`Minimized comment ${comment.id} as SPAM.`);
+            } catch (err) {
+              minimizeFailed = true;
+              core.error(`Failed to minimize comment ${comment.id}: ${err.message}`);
+            }
+
+            // 2. Ensure 'spam' label exists and attach it to the issue
+            try {
+              try {
+                await github.rest.issues.createLabel({
+                  owner,
+                  repo,
+                  name: SPAM_LABEL,
+                  color: SPAM_LABEL_COLOR,
+                  description: SPAM_LABEL_DESC,
+                });
+              } catch (labelErr) {
+                if (labelErr.status !== 422) {
+                  core.warning(`Could not create label '${SPAM_LABEL}': ${labelErr.message}`);
+                }
+              }
+
+              await github.rest.issues.addLabels({
+                owner,
+                repo,
+                issue_number: issueNumber,
+                labels: [SPAM_LABEL],
+              });
+              core.info(`Attached '${SPAM_LABEL}' label to #${issueNumber}.`);
+            } catch (err) {
+              core.warning(`Failed to attach '${SPAM_LABEL}' label to #${issueNumber}: ${err.message}`);
+            }
+
+            // 3. Post a single bilingual warning comment per issue (deduplicated via WARNING_MARKER)
+            try {
+              const existingComments = await github.paginate(github.rest.issues.listComments, {
+                owner,
+                repo,
+                issue_number: issueNumber,
+                per_page: 100,
+              });
+              const alreadyWarned = existingComments.some(
+                (c) => typeof c.body === 'string' && c.body.includes(WARNING_MARKER)
+              );
+
+              if (!alreadyWarned) {
+                await github.rest.issues.createComment({
+                  owner,
+                  repo,
+                  issue_number: issueNumber,
+                  body: WARNING_BODY,
+                });
+                core.info(`Posted security warning comment on #${issueNumber}.`);
+              } else {
+                core.info(`Security warning already exists on #${issueNumber}; skipping duplicate comment.`);
+              }
+            } catch (err) {
+              core.warning(`Failed to post warning comment on #${issueNumber}: ${err.message}`);
+            }
+
+            if (minimizeFailed) {
+              core.setFailed(`Comment ${comment.id} matched spam guard rules but could not be minimized.`);
+            }
