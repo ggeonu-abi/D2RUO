@@ -89,6 +89,7 @@ export default defineConfig({
           translations: { en: "External Links" },
           items: [
             { label: "실시간 랭킹 대시보드", translations: { en: "Live Farming Rankings" }, link: "https://rank.d2rduo.com", attrs: { target: '_blank', rel: 'noopener noreferrer' } },
+            { label: "유튜브 설명 영상", translations: { en: "YouTube Guide Videos" }, link: "https://www.youtube.com/playlist?list=PLXOw-EUMaVp4", attrs: { target: '_blank', rel: 'noopener noreferrer' } },
           ],
         }
       ],

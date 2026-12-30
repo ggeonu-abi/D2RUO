@@ -11,6 +11,7 @@ const labels = isEn
       terms: 'Terms of Service',
       support: 'Contact & Support',
       rankings: 'Live Rankings',
+      youtube: 'YouTube Guides',
       issues: 'GitHub Issues',
       cafe: 'Naver Cafe',
       emailLabel: 'Email',
@@ -22,6 +23,7 @@ const labels = isEn
       terms: '이용약관',
       support: '문의 · 지원',
       rankings: '실시간 랭킹',
+      youtube: '유튜브 설명 영상',
       issues: 'GitHub Issues',
       cafe: '네이버 카페',
       emailLabel: '문의 이메일',
@@ -41,6 +43,8 @@ const labels = isEn
     <a href={`${prefix}/support/`}>{labels.support}</a>
     <span class="duo-footer-sep" aria-hidden="true">·</span>
     <a href="https://rank.d2rduo.com" target="_blank" rel="noopener noreferrer">{labels.rankings}</a>
+    <span class="duo-footer-sep" aria-hidden="true">·</span>
+    <a href="https://www.youtube.com/playlist?list=PLXOw-EUMaVp4" target="_blank" rel="noopener noreferrer">{labels.youtube}</a>
     <span class="duo-footer-sep" aria-hidden="true">·</span>
     <a href="https://github.com/ggeonu-abi/D2RUO/issues" target="_blank" rel="noopener noreferrer">{labels.issues}</a>
     {!isEn && (
