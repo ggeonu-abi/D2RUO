@@ -17,6 +17,7 @@ export default defineConfig({
         { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary' } },
         { tag: 'meta', attrs: { name: 'twitter:image', content: 'https://docs.d2rduo.com/duo-og.jpg' } },
         { tag: 'meta', attrs: { name: 'google-adsense-account', content: 'ca-pub-8669340869421850' } },
+        { tag: 'meta', attrs: { name: 'naver-site-verification', content: 'eeef38e85aad8bf88417a9b6dcfbdb2e5916cc67' } },
         ...(process.env.NODE_ENV === 'production' ? [
           { tag: 'script', attrs: { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=G-BCTPN16XME' } },
           { tag: 'script', content: 'window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-BCTPN16XME");' },
