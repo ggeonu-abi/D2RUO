@@ -140,25 +140,25 @@
 
 ## <a id="compatibility-kr"></a>💻 시스템 요구 사양 및 OS 호환성
 
-DUO는 **Windows 11 (64-bit)** 환경에 최적화되어 있습니다. 화면 문자 인식(OCR) 기능은 Windows 11 기본 캡처 도구의 OCR 엔진을 사용하므로 OS 버전에 따라 지원 범위가 다릅니다.
+DUO는 **Windows 11 (64-bit)** 및 **Windows 10 (64-bit)** 환경을 지원합니다. Windows 11에서는 내장 고속 **OneOCR**을 기본 사용하고, Windows 10 이하 또는 OneOCR 사용 불가 환경에서는 오픈소스 **PaddleOCR ONNX** 엔진으로 자동 전환됩니다. (환경설정에서 직접 선택 가능)
 
 | 기능 구분 | Windows 11 (22H2 이상 권장) | Windows 10 | 비고 |
 | :--- | :---: | :---: | :--- |
-| **실시간 파밍 랭킹 & 웹 대시보드** | ✅ **완벽 지원** | ⚠️ 부분 지원 | 런/HUD/웹 조회 지원 (득템·전령 자동 집계는 Win11 필요) |
+| **실시간 파밍 랭킹 & 웹 대시보드** | ✅ **완벽 지원** | ✅ **지원** | Win10은 PaddleOCR ONNX 자동 폴백 사용 |
 | **테러존 & 우버디아 오버레이** | ✅ 지원 | ✅ 지원 | 실시간 API 데이터 수신 |
 | **아이템 사전 검색 (텍스트 검색)** | ✅ 지원 | ✅ 지원 | 유니크/룬워드/별칭/드랍율/겜블/연대기 지원 |
-| **아이템 툴팁/드래그 자동 인식 (OCR)** | ✅ **완벽 지원** | ⚠️ 미지원 | Windows 11 기본 캡처 도구 필요 |
-| **아이템 Shift 비교 요약 오버레이** | ✅ **완벽 지원** | ⚠️ 미지원 | Windows 11 기본 캡처 도구 필요 |
+| **아이템 툴팁/드래그 자동 인식 (OCR)** | ✅ **완벽 지원** | ✅ **지원** | Win10: 최초 1회 ONNX 모델 자동 다운로드 |
+| **아이템 Shift 비교 요약 오버레이** | ✅ **완벽 지원** | ✅ **지원** | Win10: 최초 1회 ONNX 모델 자동 다운로드 |
 | **사용자 맞춤 버프 타이머** | ✅ 지원 | ✅ 지원 | 주·보조 단축키(휠/패드) · 다클라 · 배타 그룹 |
-| **화살/탄약 부족 알림** | ✅ **완벽 지원** | ⚠️ 미지원 | Windows 11 기본 캡처 도구 및 탄약 수 표시 옵션 필요 |
-| **지역·몬스터·전령·세계석 추적** | ✅ **완벽 지원** | ⚠️ 미지원 | Windows 11 기본 캡처 도구 필요 |
-| **장비 & 스킬 세팅 캡처 매니저** | ✅ 지원 | ✅ 지원 | 슬롯 캡처 및 합성 지원 (OCR 검색은 Win11 전용) |
+| **화살/탄약 부족 알림** | ✅ **완벽 지원** | ✅ **지원** | 탄약 수 표시 옵션 필요 (Win10은 PaddleOCR 사용) |
+| **지역·몬스터·전령·세계석 추적** | ✅ **완벽 지원** | ✅ **지원** | Win10: 상시 감지는 OneOCR 대비 CPU 사용량 높을 수 있음 |
+| **장비 & 스킬 세팅 캡처 매니저** | ✅ 지원 | ✅ 지원 | 슬롯 캡처·합성 및 OCR 검색 지원 |
 | **스피드런 타이머** | ✅ 지원 | ✅ 지원 | 방 입장/퇴장 자동 연동 |
-| **런 플래너 & 인게임 목표 HUD** | ✅ **완벽 지원** | ⚠️ 미지원 | 지역 자동 인식에 Windows 11 기본 캡처 도구 필요 |
-| **릴레이 방제 자동 캡처 (`Shift`+`C`)** | ✅ **완벽 지원** | ⚠️ 미지원 | Windows 11 기본 캡처 도구 필요 |
+| **런 플래너 & 인게임 목표 HUD** | ✅ **완벽 지원** | ✅ **지원** | 지역 자동 인식 지원 (Win10은 PaddleOCR 사용) |
+| **릴레이 방제 자동 캡처 (`Shift`+`C`)** | ✅ **완벽 지원** | ✅ **지원** | Win10: 최초 1회 ONNX 모델 자동 다운로드 |
 | **OBS Studio 전용 방송 송출 캔버스** | ✅ 지원 | ✅ 지원 | 윈도우 캡처 지원 (Win10은 호환 모드 권장) |
 
-> **💡 Windows 10 사용자 안내:** 테러존/우버디아 오버레이, 버프 타이머, 스피드런 타이머, 아이템 텍스트 검색은 정상 동작합니다. 화면 문자 인식 기반 기능(아이템 OCR, Shift 비교, 방제 캡처, 런 플래너, 전령·몬스터·세계석 인식)을 사용하려면 **Windows 11 환경이 필요**합니다.
+> **💡 Windows 10 사용자 안내:** Windows 10에서도 모든 OCR 기능(아이템 OCR, Shift 비교, 방제 캡처, 런 플래너, 지역·몬스터·전령·세계석·탄약 인식)이 **PaddleOCR ONNX 자동 폴백**으로 동작합니다. 최초 사용 시 언어별 모델 파일이 R2 서버(`models.d2rduo.com`)에서 1회 자동 다운로드되어 로컬(`%LOCALAPPDATA%\D2R Utility Overlay\ocr_models`)에 캐시됩니다. 상시 감지 기능이 무겁다면 환경설정에서 필요 시 개별 감지를 꺼둘 수 있습니다.
 
 ---
 
@@ -594,25 +594,25 @@ From **Live Farming Rankings & Area Meta** to **Terror Zone / DClone tracking**,
 
 ## <a id="compatibility-en"></a>💻 System Requirements & Compatibility
 
-DUO is optimized for **Windows 11 (64-bit)**. Screen text recognition (OCR) features rely on the Windows 11 Snipping Tool OCR engine, so feature support differs by OS version.
+DUO supports both **Windows 11 (64-bit)** and **Windows 10 (64-bit)**. On Windows 11, it uses the built-in high-speed **OneOCR** engine by default; on Windows 10 or when OneOCR is unavailable, it automatically falls back to the open-source **PaddleOCR ONNX** engine. (Selectable in Settings.)
 
 | Feature | Windows 11 (22H2+ Recommended) | Windows 10 | Notes |
 | :--- | :---: | :---: | :--- |
-| **Live Farming Ranking & Web Dashboard** | ✅ **Full Support** | ⚠️ Partial Support | Runs, HUD & web viewing supported (auto drop/Herald sync needs Win11) |
+| **Live Farming Ranking & Web Dashboard** | ✅ **Full Support** | ✅ **Supported** | Win10 uses automatic PaddleOCR ONNX fallback |
 | **Terror Zone & DClone Tracker** | ✅ Supported | ✅ Supported | Live API data feed |
 | **Item Dictionary (Text Search)** | ✅ Supported | ✅ Supported | Uniques/Runewords/Aliases/Drops/Gamble/Chronicle |
-| **Auto Item Tooltip / Drag OCR** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
-| **Item Shift Compare Overlay** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
+| **Auto Item Tooltip / Drag OCR** | ✅ **Full Support** | ✅ **Supported** | Win10: ONNX model downloaded once on first use |
+| **Item Shift Compare Overlay** | ✅ **Full Support** | ✅ **Supported** | Win10: ONNX model downloaded once on first use |
 | **Custom Buff Timer** | ✅ Supported | ✅ Supported | Dual hotkeys (Wheel/Gamepad), multi-client, exclusive groups |
-| **Low Ammo / Arrow Alert** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool & D2R Show Ammo option |
-| **Region, Monster, Herald & Worldstone** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
-| **Gear & Build Snapshot Manager** | ✅ Supported | ✅ Supported | Slot capture & image merge (OCR search Win11 only) |
+| **Low Ammo / Arrow Alert** | ✅ **Full Support** | ✅ **Supported** | Requires D2R Show Ammo option (uses PaddleOCR on Win10) |
+| **Region, Monster, Herald & Worldstone** | ✅ **Full Support** | ✅ **Supported** | Win10: Continuous detection may use more CPU than OneOCR |
+| **Gear & Build Snapshot Manager** | ✅ Supported | ✅ Supported | Slot capture, merge & OCR search supported |
 | **Speedrun Timer** | ✅ Supported | ✅ Supported | Game enter/exit auto-sync |
-| **Run Planner & In-Game Goal HUD** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool for area recognition |
-| **Relay Game Name OCR (`Shift`+`C`)** | ✅ **Full Support** | ⚠️ Not Supported | Requires Windows 11 Snipping Tool |
+| **Run Planner & In-Game Goal HUD** | ✅ **Full Support** | ✅ **Supported** | Area auto-detection supported (uses PaddleOCR on Win10) |
+| **Relay Game Name OCR (`Shift`+`C`)** | ✅ **Full Support** | ✅ **Supported** | Win10: ONNX model downloaded once on first use |
 | **OBS Studio Dedicated Stream Canvas** | ✅ Supported | ✅ Supported | Window Capture supported (Compat Mode recommended on Win10) |
 
-> **💡 Note for Windows 10 Users:** Terror Zone/DClone overlays, Buff Timers, Speedrun Timer, and manual Item Search work normally. **Windows 11 is required** for automated on-screen OCR features (Item OCR, Shift Compare, Game Name Capture, Run Planner, and Monster/Herald/Worldstone detection).
+> **💡 Note for Windows 10 Users:** All OCR features (Item OCR, Shift Compare, Game Name Capture, Run Planner, Area/Monster/Herald/Worldstone/Ammo detection) work on Windows 10 via **automatic PaddleOCR ONNX fallback**. On first use, the language model is downloaded once from our R2 server (`models.d2rduo.com`) and cached locally (`%LOCALAPPDATA%\D2R Utility Overlay\ocr_models`). If continuous detection feels heavy on your PC, individual detectors can be toggled off in Settings.
 
 ---
 
